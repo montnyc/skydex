@@ -1552,6 +1552,10 @@
       "at": "2026-12-11T09:03:06Z",
       "sha": "a5a08ee"
     },
+    "roman-astrometric-noise-first-measurements": {
+      "at": "2026-12-12T20:17:39Z",
+      "sha": "1811deb"
+    },
     "roman-carina-orion-trapezium-quadruple-search-null": {
       "at": "2026-12-12T01:20:10Z",
       "sha": "c3858c9"
@@ -1935,6 +1939,10 @@
     "roman-ucd-candidate-variability-search-limits": {
       "at": "2026-12-12T12:10:08Z",
       "sha": "3ae0f77"
+    },
+    "roman-wd-candidate-within-visit-variability-search-limits": {
+      "at": "2026-12-12T20:17:45Z",
+      "sha": "6d99cc3"
     },
     "roman-wd-m6-binary-1440791069146031104": {
       "at": "2026-12-11T11:03:08Z",
