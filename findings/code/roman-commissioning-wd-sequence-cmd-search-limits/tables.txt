@@ -1,0 +1,230 @@
+### counts_by_tier.csv
+prog,tier,clean_n,real,shift_p07,shift_m07,shift_p14,scramble_mean,scramble_std,mean_shift_ctrl,excess_z,ratio_vs_meanctrl,tier_excess_pass
+1062,A,5888,678,1151,51,1186,160.65,8.014206136605173,601.0,2.1530566304191874,1.1281198003327788,False
+1062,B,11511,4474,6680,1050,6680,2828.3,25.363556532947037,3865.0,6.668993677899269,1.157567917205692,False
+1062,C,49340,16546,31377,1021,31202,11934.05,48.18140201364008,16199.0,1.9175953919796478,1.0214210753750232,False
+1084,A,20104,4033,15128,46,13786,3447.25,28.39520205950294,7587.0,-32.96965172087089,0.5315671543429551,False
+1084,B,10979,2829,7905,280,7440,2706.6,17.743731287415283,4092.5,-15.187109863401728,0.6912645082467929,False
+1084,C,17548,7427,12540,1306,10004,6528.5,18.08452377034021,6923.0,4.207310710493598,1.0728008088978767,False
+
+
+### cutflow.csv
+prog,parent_rows,clean_rows,frac_flag158_nonzero,frac_bit30,frac_bit0,kind,tier,n,inbox,matched
+1062,1338573.0,68297.0,0.0,0.0,0.0,,,,,
+1062,,,,,,extgauge,A,14996.0,82.0,
+1062,,,,,,extgauge,B,63948.0,777.0,
+1062,,,,,,extgauge,C,118044.0,4377.0,
+1062,,,,,,gaia_strict,,,4.0,4.0
+1084,3285788.0,59454.0,0.0,0.0,0.0,,,,,
+1084,,,,,,extgauge,A,29392.0,1050.0,
+1084,,,,,,extgauge,B,128951.0,9855.0,
+1084,,,,,,extgauge,C,231901.0,44615.0,
+1084,,,,,,gaia_strict,,,8.0,12.0
+
+
+### inventory.txt
+DATE inventory run (see file mtime)
+PROGRAM 1062 exposures_csv rows=96 filters={'F062': 16, 'F106': 16, 'F129': 16, 'F158': 16, 'F184': 16, 'F087': 16} dates=['2026-09-29', '2026-10-11'] quality={'OK': 96}
+PROGRAM 1084 exposures_csv rows=445 filters={'F158': 229, 'F184': 108, 'F129': 48, 'F106': 24, 'F087': 20, 'PRISM': 16} dates=['2026-10-01', '2026-10-03', '2026-10-05', '2026-10-07', '2026-10-10', '2026-10-14', '2026-10-29', '2026-11-06', '2026-11-07', '2026-12-01', '2026-12-06', '2026-12-07'] quality={'OK': 445}
+PROGRAM 1061 exposures_csv rows=126 filters={'F062': 36, 'GRISM': 18, 'F213': 18, 'F106': 18, 'F158': 18, 'F146': 18} dates=['2026-10-26', '2026-10-27', '2026-11-08'] quality={'OK': 126}
+MASTER work/highz/master/1062_0.parquet rows=669174 filters_from_cols=['f062', 'f087', 'f106', 'f129', 'f158', 'f184'] ncols=115
+ cols_sample=prog,cell,x,y,ra,dec,nseed,ncov_f062,ndet_f062,nsn5_f062,exp_f062,f2_f062,e2_f062,f4_f062,e4_f062,snmax_f062,t0_f062,t1_f062,tc0_f062,tc1_f062,r50_f062,fwhm_f062,ext_f062,psf_f062,flag_f062,ncov_f087,ndet_f087,nsn5_f087,exp_f087,f2_f087,e2_f087,f4_f087,e4_f087,snmax_f087,t0_f087,t1_f087,tc0_f087,tc1_f087,r50_f087,fwhm_f087,ext_f087,psf_f087,flag_f087,ncov_f106,ndet_f106,nsn5_f106,exp_f106,f2_f106,e2_f106,f4_f106,e4_f106,snmax_f106,t0_f106,t1_f106,tc0_f106,tc1_f106,r50_f106,fwhm_f106,ext_f106,psf_f106,flag_f106,ncov_f129,ndet_f129,nsn5_f129,exp_f129,f2_f129,e2_f129,f4_f129,e4_f129,snmax_f129,t0_f129,t1_f129,tc0_f129,tc1_f129,r50_f129,fwhm_f129,ext_f129,psf_f129,flag_f129,ncov_f158
+MASTER work/highz/master/1062_1.parquet rows=669399 filters_from_cols=['f062', 'f087', 'f106', 'f129', 'f158', 'f184'] ncols=115
+ cols_sample=prog,cell,x,y,ra,dec,nseed,ncov_f062,ndet_f062,nsn5_f062,exp_f062,f2_f062,e2_f062,f4_f062,e4_f062,snmax_f062,t0_f062,t1_f062,tc0_f062,tc1_f062,r50_f062,fwhm_f062,ext_f062,psf_f062,flag_f062,ncov_f087,ndet_f087,nsn5_f087,exp_f087,f2_f087,e2_f087,f4_f087,e4_f087,snmax_f087,t0_f087,t1_f087,tc0_f087,tc1_f087,r50_f087,fwhm_f087,ext_f087,psf_f087,flag_f087,ncov_f106,ndet_f106,nsn5_f106,exp_f106,f2_f106,e2_f106,f4_f106,e4_f106,snmax_f106,t0_f106,t1_f106,tc0_f106,tc1_f106,r50_f106,fwhm_f106,ext_f106,psf_f106,flag_f106,ncov_f129,ndet_f129,nsn5_f129,exp_f129,f2_f129,e2_f129,f4_f129,e4_f129,snmax_f129,t0_f129,t1_f129,tc0_f129,tc1_f129,r50_f129,fwhm_f129,ext_f129,psf_f129,flag_f129,ncov_f158
+MASTER work/highz/master/1084_0.parquet rows=823632 filters_from_cols=['f087', 'f106', 'f129', 'f158', 'f184'] ncols=97
+ cols_sample=prog,cell,x,y,ra,dec,nseed,ncov_f106,ndet_f106,nsn5_f106,exp_f106,f2_f106,e2_f106,f4_f106,e4_f106,snmax_f106,t0_f106,t1_f106,tc0_f106,tc1_f106,r50_f106,fwhm_f106,ext_f106,psf_f106,flag_f106,ncov_f129,ndet_f129,nsn5_f129,exp_f129,f2_f129,e2_f129,f4_f129,e4_f129,snmax_f129,t0_f129,t1_f129,tc0_f129,tc1_f129,r50_f129,fwhm_f129,ext_f129,psf_f129,flag_f129,ncov_f158,ndet_f158,nsn5_f158,exp_f158,f2_f158,e2_f158,f4_f158,e4_f158,snmax_f158,t0_f158,t1_f158,tc0_f158,tc1_f158,r50_f158,fwhm_f158,ext_f158,psf_f158,flag_f158,ncov_f184,ndet_f184,nsn5_f184,exp_f184,f2_f184,e2_f184,f4_f184,e4_f184,snmax_f184,t0_f184,t1_f184,tc0_f184,tc1_f184,r50_f184,fwhm_f184,ext_f184,psf_f184,flag_f184,ncov_f087
+MASTER work/highz/master/1084_1.parquet rows=819067 filters_from_cols=['f087', 'f106', 'f129', 'f158', 'f184'] ncols=97
+ cols_sample=prog,cell,x,y,ra,dec,nseed,ncov_f158,ndet_f158,nsn5_f158,exp_f158,f2_f158,e2_f158,f4_f158,e4_f158,snmax_f158,t0_f158,t1_f158,tc0_f158,tc1_f158,r50_f158,fwhm_f158,ext_f158,psf_f158,flag_f158,ncov_f087,ndet_f087,nsn5_f087,exp_f087,f2_f087,e2_f087,f4_f087,e4_f087,snmax_f087,t0_f087,t1_f087,tc0_f087,tc1_f087,r50_f087,fwhm_f087,ext_f087,psf_f087,flag_f087,ncov_f106,ndet_f106,nsn5_f106,exp_f106,f2_f106,e2_f106,f4_f106,e4_f106,snmax_f106,t0_f106,t1_f106,tc0_f106,tc1_f106,r50_f106,fwhm_f106,ext_f106,psf_f106,flag_f106,ncov_f129,ndet_f129,nsn5_f129,exp_f129,f2_f129,e2_f129,f4_f129,e4_f129,snmax_f129,t0_f129,t1_f129,tc0_f129,tc1_f129,r50_f129,fwhm_f129,ext_f129,psf_f129,flag_f129,ncov_f184
+MASTER work/highz/master/1084_2.parquet rows=837748 filters_from_cols=['f087', 'f106', 'f129', 'f158', 'f184'] ncols=97
+ cols_sample=prog,cell,x,y,ra,dec,nseed,ncov_f158,ndet_f158,nsn5_f158,exp_f158,f2_f158,e2_f158,f4_f158,e4_f158,snmax_f158,t0_f158,t1_f158,tc0_f158,tc1_f158,r50_f158,fwhm_f158,ext_f158,psf_f158,flag_f158,ncov_f106,ndet_f106,nsn5_f106,exp_f106,f2_f106,e2_f106,f4_f106,e4_f106,snmax_f106,t0_f106,t1_f106,tc0_f106,tc1_f106,r50_f106,fwhm_f106,ext_f106,psf_f106,flag_f106,ncov_f184,ndet_f184,nsn5_f184,exp_f184,f2_f184,e2_f184,f4_f184,e4_f184,snmax_f184,t0_f184,t1_f184,tc0_f184,tc1_f184,r50_f184,fwhm_f184,ext_f184,psf_f184,flag_f184,ncov_f087,ndet_f087,nsn5_f087,exp_f087,f2_f087,e2_f087,f4_f087,e4_f087,snmax_f087,t0_f087,t1_f087,tc0_f087,tc1_f087,r50_f087,fwhm_f087,ext_f087,psf_f087,flag_f087,ncov_f129
+MASTER work/highz/master/1084_3.parquet rows=805341 filters_from_cols=['f087', 'f106', 'f129', 'f158', 'f184'] ncols=97
+ cols_sample=prog,cell,x,y,ra,dec,nseed,ncov_f158,ndet_f158,nsn5_f158,exp_f158,f2_f158,e2_f158,f4_f158,e4_f158,snmax_f158,t0_f158,t1_f158,tc0_f158,tc1_f158,r50_f158,fwhm_f158,ext_f158,psf_f158,flag_f158,ncov_f106,ndet_f106,nsn5_f106,exp_f106,f2_f106,e2_f106,f4_f106,e4_f106,snmax_f106,t0_f106,t1_f106,tc0_f106,tc1_f106,r50_f106,fwhm_f106,ext_f106,psf_f106,flag_f106,ncov_f129,ndet_f129,nsn5_f129,exp_f129,f2_f129,e2_f129,f4_f129,e4_f129,snmax_f129,t0_f129,t1_f129,tc0_f129,tc1_f129,r50_f129,fwhm_f129,ext_f129,psf_f129,flag_f129,ncov_f184,ndet_f184,nsn5_f184,exp_f184,f2_f184,e2_f184,f4_f184,e4_f184,snmax_f184,t0_f184,t1_f184,tc0_f184,tc1_f184,r50_f184,fwhm_f184,ext_f184,psf_f184,flag_f184,ncov_f087
+MASTER work/pm/edfs1062/roman_master.parquet rows=1121310 filters_from_cols=['f062', 'f087', 'f106', 'f129', 'f158', 'f184'] ncols=117
+ cols_sample=rid,n,nexp,nep,xmed,ymed,xstd,ystd,sharp,ext,fwhm,ell,r50,nn,edge_min,edge_med,snmax,ndet,psfflag_max,wflag_max,xi,eta,ra,dec,n_f062,mag_f062,sn_f062,xstd_f062,ystd_f062,magstd_f062,ap2_f062,ap4_f062,kron_f062,sharp_f062,ext_f062,fwhm_f062,xi_f062,eta_f062,n_f087,mag_f087,sn_f087,xstd_f087,ystd_f087,magstd_f087,ap2_f087,ap4_f087,kron_f087,sharp_f087,ext_f087,fwhm_f087,xi_f087,eta_f087,n_f106,mag_f106,sn_f106,xstd_f106,ystd_f106,magstd_f106,ap2_f106,ap4_f106,kron_f106,sharp_f106,ext_f106,fwhm_f106,xi_f106,eta_f106,n_f129,mag_f129,sn_f129,xstd_f129,ystd_f129,magstd_f129,ap2_f129,ap4_f129,kron_f129,sharp_f129,ext_f129,fwhm_f129,xi_f129,eta_f129
+MASTER work/ucd/p1084_p00/master.parquet rows=3257839 filters_from_cols=['f087', 'f106', 'f129', 'f158', 'f184'] ncols=160
+ cols_sample=rid,n,xi,eta,ra,dec,mjd,nn,nexp,ndpos,nep,edge_min,imflag_or,frac_imflag0,frac_psfflag_le1,n_f087,nrow_f087,f_f087,e_f087,chi2_f087,snmax_f087,ap1_f087,ap2_f087,ap4_f087,ap8_f087,eap2_f087,eap4_f087,eap8_f087,kron_f087,sharp_f087,fwhm_f087,r50_f087,ell_f087,gof_f087,ext_f087,xi_f087,eta_f087,n_f106,nrow_f106,f_f106,e_f106,chi2_f106,snmax_f106,ap1_f106,ap2_f106,ap4_f106,ap8_f106,eap2_f106,eap4_f106,eap8_f106,kron_f106,sharp_f106,fwhm_f106,r50_f106,ell_f106,gof_f106,ext_f106,xi_f106,eta_f106,n_f129,nrow_f129,f_f129,e_f129,chi2_f129,snmax_f129,ap1_f129,ap2_f129,ap4_f129,ap8_f129,eap2_f129,eap4_f129,eap8_f129,kron_f129,sharp_f129,fwhm_f129,r50_f129,ell_f129,gof_f129,ext_f129,xi_f129
+MASTER work/pm/cosmos/roman_master.parquet rows=1076260 filters_from_cols=['f062', 'f158'] ncols=64
+ cols_sample=rid,n,nexp,nep,xmed,ymed,xstd,ystd,sharp,ext,fwhm,ell,r50,nn,edge_min,edge_med,snmax,ndet,psfflag_max,wflag_max,xi,eta,ra,dec,n_f062,mag_f062,sn_f062,xstd_f062,ystd_f062,magstd_f062,ap2_f062,ap4_f062,kron_f062,sharp_f062,ext_f062,fwhm_f062,xi_f062,eta_f062,n_f158,mag_f158,sn_f158,xstd_f158,ystd_f158,magstd_f158,ap2_f158,ap4_f158,kron_f158,sharp_f158,ext_f158,fwhm_f158,xi_f158,eta_f158,n_ep0,xi_ep0,eta_ep0,n_ep1,xi_ep1,eta_ep1,n_ep2,xi_ep2,eta_ep2,mjd,ra0,dec0
+NOTE L4 per-exposure parquet counts = exposures_csv rows x detectors on disk in bucket; inventory via exposures indexes above. keys.tsv exists check:
+ keys.tsv exists=True
+
+
+### pixel_1062.csv
+prog,ra,dec,sample_kind,m_f158,C1,tier,master_rid,master_sep,exp,det,status,l4_dmag_vs_parent,l4_image_flags,growth,growth_stars_median,growth_ratio_to_stars,centroid_off_px,latent_frac_of_pixel_f4,pixel_f4
+1062,58.49501859320981,-48.99213403692392,gaia_supported,21.260841369628903,-0.7972068786621094,A,899153,0.0097219867176698,r0106202002001005001_0001_f158,7,ok,-0.1729965209960937,0,1.137709208708095,1.145702095761317,0.9930235904404884,0.086478406198908,0.0,12455.26906619614
+1062,58.25372974460126,-49.23153345094619,gaia_supported,21.152549743652344,-0.0986175537109375,A,461042,0.0065472907566534,r0106201002001005001_0001_f158,9,ok,-0.1237297058105468,0,1.148846967946779,1.1639583913993317,0.9870172133607066,0.0639627639561784,0.0,12957.252962036398
+1062,59.15611376021042,-49.08083173713449,gaia_supported,20.924619674682617,-1.156259536743164,A,115892,0.0181562823210883,r0106202001001005002_0001_f158,4,ok,-0.165842056274414,526340,1.1259043571490708,1.7482072504159425,0.644033684725418,0.1025285016677816,0.0,16334.85369963268
+1062,58.59519290691968,-49.042904663892735,gaia_supported,20.799936294555664,-0.3469448089599609,A,457377,0.0102768204143948,r0106201002001005001_0001_f158,7,ok,-0.1202640533447265,4100,1.137284451481346,1.1511091203765118,0.9879901317343016,0.1176306362375033,0.0,17879.989302552647
+1062,58.63502363404816,-49.10866176349076,brightest_tierA_demo,18.030336380004883,-0.0567226409912109,A,896439,0.0154411121333874,r0106202002001005001_0001_f158,4,ok,-0.2054500579833984,6150,1.141128015384775,1.142132151180592,0.999120823457444,0.1320197080582789,1.0618328235084751e-08,241316.40822593533
+1062,58.6447739303257,-49.03800875081064,brightest_tierA_demo,18.048185348510746,0.2098140716552734,A,159307,0.0047850923786185,r0106201001001005002_0001_f158,9,ok,-0.4310970306396484,6,1.1520532652464148,1.1658906260678583,0.9881315103560684,0.064058158397397,0.0,301365.41875930724
+1062,58.563081054232455,-49.50506021595081,brightest_tierA_demo,18.056285858154297,0.2302055358886718,A,55204,0.0189543236310541,r0106201001001005001_0001_f158,11,ok,-0.2499275207519531,14342,1.151054275651816,1.15789889321991,0.994088760591989,0.1158002933003343,8.345560722241867e-09,249276.30940816912
+1062,58.67909110792986,-49.30474927267822,brightest_tierA_demo,18.06401634216309,-0.1337871551513672,A,446318,0.0230072546117884,r0106201002001005001_0001_f158,1,ok,-0.1428489685058593,4102,1.1397577437539712,1.1527182060039909,0.9887566083518816,0.1174460475930777,0.0,225512.61841199908
+1062,58.1540079039837,-49.159501069334745,brightest_tierA_demo,18.07432174682617,-0.1257877349853515,A,461030,0.0080853091691089,r0106201002001005001_0001_f158,9,ok,-0.2318267822265625,1073741830,1.1537188854434306,1.1639583913993317,0.9912028591128668,0.0242861860738114,1.0238062584793471e-08,239353.8356759304
+
+
+### skydex_tierA_counts_1062.csv (finding_id,n_rows; distinct queries in summary.txt)
+finding_id,n_rows
+roman-white-dwarf-infrared-excess-search,7
+roman-euclid-edfs-faint-proper-motion-candidates,4
+roman-commissioning-merging-galaxy-candidates,2
+roman-ucd-candidate-variability-search-limits,1
+roman-commissioning-dust-lane-edge-on-search-limits,1
+
+
+### pixel_1084.csv
+prog,ra,dec,sample_kind,m_f158,C1,tier,master_rid,master_sep,exp,det,status,l4_dmag_vs_parent,l4_image_flags,growth,growth_stars_median,growth_ratio_to_stars,centroid_off_px,latent_frac_of_pixel_f4,pixel_f4
+1084,266.4955448465799,73.12624141531887,gaia_supported,21.17154693603516,-0.3496475219726562,A,1567075.0,0.0163895909717015,r0108410002001001002_0003,8.0,ok,-0.0943241119384765,4.0,1.1348317973246609,1.1525363737500636,0.9846385963787012,0.1175719161544341,0.0,12144.51158425899
+1084,263.81224469040234,72.94371629293467,gaia_supported,20.613609313964844,-0.6107940673828125,A,512404.0,0.020063948403282,r0108404003001008001_0003,1.0,ok,-0.1445579528808593,6148.0,1.1292799412317758,1.1514754889946506,0.9807242551187488,0.1106631947282478,0.0,21877.020760781128
+1084,263.75564298893227,73.21521401976342,gaia_supported,21.949928283691406,-0.483612060546875,A,134200.0,0.0108743146636952,r0108402002001001001_0004,10.0,ok,-0.0735340118408203,524292.0,1.1495067482401626,1.133268471492039,1.0143287112953427,0.122777512098403,0.0,6047.562514636569
+1084,261.47029923079174,72.98278840325749,gaia_supported,,,,,,,,no_det_f158,,,,,,,,
+1084,265.2410186819208,73.73531035734091,gaia_supported,20.904842376708984,-0.3616809844970703,A,1438852.0,0.0566805180914003,r0108410002001001001_0001,12.0,ok,-0.0784187316894531,6148.0,1.5439251117576114,1.1611999504300698,1.329594538120496,0.9919987272647494,0.0,20291.79816954433
+1084,263.6859566599041,72.69516130659588,gaia_supported,21.432640075683597,-0.565521240234375,A,1673858.0,0.0140002336614602,r0108410002001001004_0001,4.0,ok,-0.0782184600830078,4.0,1.164130089917475,4.094255829950119,0.2843325229951881,0.0812817901594469,1.211536290877197e-06,9471.395666478164
+1084,262.9635529500992,72.8794112124816,gaia_supported,20.16949844360352,-0.3889541625976562,A,1115100.0,0.0206546125762182,r0108408002001001001_0008,16.0,ok,-0.0686664581298828,4.0,1.1307019904907571,1.1502949206940976,0.9829670375389314,0.1854748872587709,0.000131791451269,29734.74131457048
+1084,265.778650734305,73.62186269841816,gaia_supported,21.381771087646484,-0.394083023071289,A,1368078.0,0.0075617256618191,r0108410002001001001_0001,2.0,ok,-0.0700111389160156,0.0,1.125449137757098,1.1366030014905428,0.9901866670079018,0.1338099002255606,0.0,9776.695788289522
+1084,262.4648558586736,72.73150941113576,brightest_tierA_demo,18.001697540283203,-0.0454730987548828,A,1720111.0,0.0074450045689405,r0108410002001001004_0001,14.0,ok,-0.2800025939941406,1073745926.0,1.1226770096436771,1.1401720851126498,0.9846557588127198,0.1385287400011782,0.0,269247.6817291852
+1084,264.42460456662855,73.5923826976476,brightest_tierA_demo,18.002887725830078,0.0636215209960937,A,1468389.0,0.0081046561577421,r0108410002001001001_0001,17.0,ok,-0.2653160095214844,6.0,1.1419205586277037,2.266790486439006,0.5037609631146782,0.1053589641357415,0.0,262907.23795582715
+1084,265.7867697746846,73.32769567433175,brightest_tierA_demo,18.01730728149414,-0.0009880065917968,A,1533289.0,0.005917915483491,r0108410002001001002_0003,3.0,ok,-0.2625503540039062,4102.0,1.1375560107902778,1.1315005599473649,1.0053516993780318,0.0226592558689854,0.0,264509.15351345745
+1084,265.0034406236905,73.25482594286973,brightest_tierA_demo,18.022972106933597,-0.4334793090820312,A,126891.0,0.005622945143029,r0108402002001001001_0004,6.0,ok,-0.5911865234375,1073747974.0,1.1520329574646813,1.1611495282975186,0.9921486676688368,0.0605223485211771,0.0,360541.9103621577
+1084,265.68473574748674,73.31392714148,brightest_tierA_demo,18.02312660217285,0.0768413543701171,A,1533247.0,0.0135869139547372,r0108410002001001002_0003,3.0,ok,-0.3329143524169922,1073745926.0,1.128623762649895,1.1315005599473649,0.997457537893217,0.0122500112286399,0.0,282712.22697565914
+
+
+### skydex_tierA_counts_1084.csv (finding_id,n_rows; distinct queries in summary.txt)
+finding_id,n_rows
+roman-commissioning-grism-emission-line-candidates,101
+roman-pfac-t-dwarf-candidates,34
+roman-white-dwarf-infrared-excess-search,13
+roman-commissioning-tde-search-null,5
+roman-pfac-edfs-z7-dropout-candidates,4
+roman-j173931p725738-transient,2
+roman-j174023p730300-transient,2
+roman-commissioning-prism-test-grism-candidates,2
+roman-pfac-grism-prism-line-synthesis,2
+roman-j173416p731800-lens-candidate,1
+
+
+### simbad_pixel_sample.csv
+prog,ra,dec,sample_kind,simbad_n5,simbad
+1062,58.49501859320981,-48.99213403692392,gaia_supported,1,"0.5as ""GALEX J035358.8-485931"",""WD?"",58.49498957725001,-48.99198611686,2.023,-19.233,3.7271"
+1062,58.25372974460126,-49.23153345094619,gaia_supported,1,"3.0as ""Gaia DR3 4829996835261265280"",""WD?"",58.252720668353334,-49.232053205262226,88.327,70.011,4.9936"
+1062,59.15611376021042,-49.08083173713449,gaia_supported,1,"0.7as ""GALEX J035637.3-490450"",""WD?"",59.15594627910999,-49.08065916148,14.253,-23.126,3.0427"
+1062,58.59519290691968,-49.042904663892735,gaia_supported,1,"2.6as ""Gaia DR3 4830012228424129792"",""WD?"",58.59604942207001,-49.04246063851,-76.179,-59.36,8.7735"
+1062,58.63502363404816,-49.10866176349076,brightest_tierA_demo,0,no rows within 5 arcsec
+1062,58.6447739303257,-49.03800875081064,brightest_tierA_demo,0,no rows within 5 arcsec
+1062,58.563081054232455,-49.50506021595081,brightest_tierA_demo,0,no rows within 5 arcsec
+1062,58.67909110792986,-49.30474927267822,brightest_tierA_demo,0,no rows within 5 arcsec
+1062,58.1540079039837,-49.159501069334745,brightest_tierA_demo,0,no rows within 5 arcsec
+1084,266.4955448465799,73.12624141531887,gaia_supported,1,"1.3as ""Gaia DR3 1651647540741980416"",""WD?"",266.49569596553,73.1258827511,-5.56,48.397,4.6428"
+1084,263.81224469040234,72.94371629293467,gaia_supported,1,"0.8as ""Gaia DR3 1652288109343847552"",""WD*"",263.81282310524,72.94384207804,-23.401,-16.285,4.0587"
+1084,263.75564298893227,73.21521401976342,gaia_supported,0,no rows within 5 arcsec
+1084,261.47029923079174,72.98278840325749,gaia_supported,1,"1.9as ""Gaia DR3 1652161528067321856"",""WD*"",261.46961320858,72.98326235614,26.3,-63.074,8.947"
+1084,265.2410186819208,73.73531035734091,gaia_supported,1,"1.2as ""Gaia DR3 1652396445598834432"",""WD?"",265.24039500941996,73.73559874556,21.35,-39.673,5.5883"
+1084,263.6859566599041,72.69516130659588,gaia_supported,1,"0.5as ""Gaia DR3 1652268696091010432"",""WD?"",263.68551819216,72.69512514815,17.032,5.783,3.9337"
+1084,262.9635529500992,72.8794112124816,gaia_supported,0,no rows within 5 arcsec
+1084,265.778650734305,73.62186269841816,gaia_supported,1,"0.5as ""Gaia DR3 1652380777558107136"",""WD?"",265.77881711958247,73.62174483389026,-6.062,16.762,3.8475"
+1084,262.4648558586736,72.73150941113576,brightest_tierA_demo,0,no rows within 5 arcsec
+1084,264.42460456662855,73.5923826976476,brightest_tierA_demo,0,no rows within 5 arcsec
+1084,265.7867697746846,73.32769567433175,brightest_tierA_demo,0,no rows within 5 arcsec
+1084,265.0034406236905,73.25482594286973,brightest_tierA_demo,0,no rows within 5 arcsec
+1084,265.68473574748674,73.31392714148,brightest_tierA_demo,0,no rows within 5 arcsec
+
+
+### simbad_log.txt
+CONTROL https://simbad.harvard.edu/simbad/sim-tap/sync KIC8462852 cone30as rows=5 [(1.0730509473724237, '"TYC 3162-665-1","*",301.5643860504275,44.4568863525439,-10.375,-10.273,2.2545')]
+
+
+### pm_edfs_compare.csv
+name,ra_roman,dec_roman,cls,F158,C1,C2,inbox_1062
+Roman J035529.39-492212.9,58.8724638,-49.370254,white-dwarf candidate,22.058,0.157,-0.2620000000000004,True
+Roman J035605.09-492712.5,59.0212085,-49.4534781,white-dwarf candidate,22.681,0.2479999999999975,-0.2439999999999997,True
+Roman J035338.86-492854.2,58.4119041,-49.4817155,halo subdwarf or cool white dwarf,20.38,1.16,0.0600000000000022,False
+Roman J035403.36-490331.8,58.5139915,-49.0588248,halo subdwarf or cool white dwarf,20.293,1.5340000000000025,0.0899999999999998,False
+Roman J035409.23-493703.0,58.5384475,-49.6174988,halo subdwarf or cool white dwarf,19.917,1.6609999999999978,0.0869999999999997,False
+Roman J035445.78-494200.3,58.6907519,-49.7000796,M dwarf,19.627,2.628,0.1159999999999996,False
+Roman J035556.40-493032.0,58.9850004,-49.5088815,M dwarf,19.306,2.6209999999999987,0.1310000000000002,False
+Roman J035442.04-494852.8,58.6751578,-49.8146694,M dwarf,18.836,3.115000000000002,0.2130000000000009,False
+Roman J035632.75-485409.6,59.1364443,-48.9026757,M dwarf,18.298,3.181000000000001,0.3300000000000018,False
+Roman J035354.31-494005.0,58.4762784,-49.6680545,M dwarf,18.783,3.5509999999999984,0.3309999999999995,False
+Roman J035318.39-491711.0,58.3266177,-49.2863862,M dwarf,19.95,2.603999999999999,0.0899999999999998,False
+Roman J035511.91-491313.0,58.7996205,-49.2202828,M dwarf,18.629,3.3840000000000003,0.232999999999997,False
+Roman J035419.67-485849.8,58.5819668,-48.980502,none (motion not confirmed),25.963,0.9800000000000004,0.1499999999999985,False
+Roman J035728.30-492742.5,59.3679176,-49.4617968,none (motion not confirmed),19.059,2.0410000000000004,0.2119999999999997,False
+Roman J035335.97-491054.2,58.39987,-49.1817139,none (motion not confirmed),23.551,1.9150000000000027,0.6780000000000008,False
+
+
+### summary.txt
+COUNTS BY TIER (real vs shifted controls; frozen sec7 excess = real-mean(+-0.7 control) >=3 sigma_poisson AND real/mean>=1.5)
+ prog1062 tierA clean_n=5888 real=678 shift+0.7=1151 shift-0.7=51 shift+1.4(red gauge)=1186 scramble_mean=160.7 excess_z=2.15 ratio_vs_meanctrl=1.13 TIER_EXCESS_PASS=False
+ prog1062 tierB clean_n=11511 real=4474 shift+0.7=6680 shift-0.7=1050 shift+1.4(red gauge)=6680 scramble_mean=2828.3 excess_z=6.67 ratio_vs_meanctrl=1.16 TIER_EXCESS_PASS=False
+ prog1062 tierC clean_n=49340 real=16546 shift+0.7=31377 shift-0.7=1021 shift+1.4(red gauge)=31202 scramble_mean=11934.0 excess_z=1.92 ratio_vs_meanctrl=1.02 TIER_EXCESS_PASS=False
+ prog1084 tierA clean_n=20104 real=4033 shift+0.7=15128 shift-0.7=46 shift+1.4(red gauge)=13786 scramble_mean=3447.2 excess_z=-32.97 ratio_vs_meanctrl=0.53 TIER_EXCESS_PASS=False
+ prog1084 tierB clean_n=10979 real=2829 shift+0.7=7905 shift-0.7=280 shift+1.4(red gauge)=7440 scramble_mean=2706.6 excess_z=-15.19 ratio_vs_meanctrl=0.69 TIER_EXCESS_PASS=False
+ prog1084 tierC clean_n=17548 real=7427 shift+0.7=12540 shift-0.7=1306 shift+1.4(red gauge)=10004 scramble_mean=6528.5 excess_z=4.21 ratio_vs_meanctrl=1.07 TIER_EXCESS_PASS=False
+
+CUTFLOW / extgauge / gaia strict rows:
+ prog  parent_rows  clean_rows  frac_flag158_nonzero  frac_bit30  frac_bit0        kind tier        n   inbox  matched
+ 1062    1338573.0     68297.0                   0.0         0.0        0.0         NaN  NaN      NaN     NaN      NaN
+ 1062          NaN         NaN                   NaN         NaN        NaN    extgauge    A  14996.0    82.0      NaN
+ 1062          NaN         NaN                   NaN         NaN        NaN    extgauge    B  63948.0   777.0      NaN
+ 1062          NaN         NaN                   NaN         NaN        NaN    extgauge    C 118044.0  4377.0      NaN
+ 1062          NaN         NaN                   NaN         NaN        NaN gaia_strict  NaN      NaN     4.0      4.0
+ 1084    3285788.0     59454.0                   0.0         0.0        0.0         NaN  NaN      NaN     NaN      NaN
+ 1084          NaN         NaN                   NaN         NaN        NaN    extgauge    A  29392.0  1050.0      NaN
+ 1084          NaN         NaN                   NaN         NaN        NaN    extgauge    B 128951.0  9855.0      NaN
+ 1084          NaN         NaN                   NaN         NaN        NaN    extgauge    C 231901.0 44615.0      NaN
+ 1084          NaN         NaN                   NaN         NaN        NaN gaia_strict  NaN      NaN     8.0     12.0
+
+pixel_1062.csv n=9 status={'ok': 9}
+ growth quantiles=[1.126 1.138 1.141 1.151 1.154] centroid_off_px max=0.132 (0.015 arcsec)
+ growth/stars ratio quantiles=[0.644 0.988 0.989 0.993 0.999]
+ L4 dmag vs parent: n=9 median=-0.173 p90=-0.123 max=-0.120; L4 sep px max=0.00
+ latent_frac_of_pixel_f4 max=1.06e-08; latent_est max=0.0 nJy
+ pixel growth/centroid outliers (growth>1.30 or cent>2.7px): n=0
+
+pixel_1084.csv n=13 status={'ok': 12, 'no_det_f158': 1}
+ growth quantiles=[1.123 1.129 1.136 1.15  1.544] centroid_off_px max=0.992 (0.109 arcsec)
+ growth/stars ratio quantiles=[0.284 0.982 0.987 0.999 1.33 ]
+ L4 dmag vs parent: n=12 median=-0.119 p90=-0.070 max=-0.069; L4 sep px max=0.00
+ latent_frac_of_pixel_f4 max=1.32e-04; latent_est max=3.9 nJy
+ pixel growth/centroid outliers (growth>1.30 or cent>2.7px): n=1
+        ra      dec    sample_kind   growth  centroid_off_px  growth_ratio_to_stars
+265.241019 73.73531 gaia_supported 1.543925         0.991999               1.329595
+
+GAIA prog1062 TierAB n=5152 nn<0.5as(duplicate-ish)=563 nn<1as=1578 gaia_support_rows=5 unique_gaia_ids=4 gaia_refute=7 gaia_match=371
+ SKYDEX TierA 2as matches rows=15 distinct_queries=11 by_finding={'roman-white-dwarf-infrared-excess-search': 7, 'roman-euclid-edfs-faint-proper-motion-candidates': 4, 'roman-commissioning-merging-galaxy-candidates': 2, 'roman-ucd-candidate-variability-search-limits': 1, 'roman-commissioning-dust-lane-edge-on-search-limits': 1}
+
+GAIA prog1084 TierAB n=6862 nn<0.5as(duplicate-ish)=895 nn<1as=1251 gaia_support_rows=9 unique_gaia_ids=8 gaia_refute=25 gaia_match=1772
+ SKYDEX TierA 2as matches rows=166 distinct_queries=154 by_finding={'roman-commissioning-grism-emission-line-candidates': 101, 'roman-pfac-t-dwarf-candidates': 34, 'roman-white-dwarf-infrared-excess-search': 13, 'roman-commissioning-tde-search-null': 5, 'roman-pfac-edfs-z7-dropout-candidates': 4, 'roman-j173931p725738-transient': 2, 'roman-j174023p730300-transient': 2, 'roman-commissioning-prism-test-grism-candidates': 2, 'roman-pfac-grism-prism-line-synthesis': 2, 'roman-j173416p731800-lens-candidate': 1}
+
+SIMBAD pixel sample n=22 with_row=10 by_kind={'brightest_tierA_demo': 0, 'gaia_supported': 10}
+ prog         ra        dec          sample_kind  simbad_n5                                                                                                 simbad
+ 1062  58.495019 -48.992134       gaia_supported          1            0.5as "GALEX J035358.8-485931","WD?",58.49498957725001,-48.99198611686,2.023,-19.233,3.7271
+ 1062  58.253730 -49.231533       gaia_supported          1 3.0as "Gaia DR3 4829996835261265280","WD?",58.252720668353334,-49.232053205262226,88.327,70.011,4.9936
+ 1062  59.156114 -49.080832       gaia_supported          1           0.7as "GALEX J035637.3-490450","WD?",59.15594627910999,-49.08065916148,14.253,-23.126,3.0427
+ 1062  58.595193 -49.042905       gaia_supported          1     2.6as "Gaia DR3 4830012228424129792","WD?",58.59604942207001,-49.04246063851,-76.179,-59.36,8.7735
+ 1062  58.635024 -49.108662 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1062  58.644774 -49.038009 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1062  58.563081 -49.505060 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1062  58.679091 -49.304749 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1062  58.154008 -49.159501 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1084 266.495545  73.126241       gaia_supported          1           1.3as "Gaia DR3 1651647540741980416","WD?",266.49569596553,73.1258827511,-5.56,48.397,4.6428
+ 1084 263.812245  72.943716       gaia_supported          1       0.8as "Gaia DR3 1652288109343847552","WD*",263.81282310524,72.94384207804,-23.401,-16.285,4.0587
+ 1084 263.755643  73.215214       gaia_supported          0                                                                                no rows within 5 arcsec
+ 1084 261.470299  72.982788       gaia_supported          1           1.9as "Gaia DR3 1652161528067321856","WD*",261.46961320858,72.98326235614,26.3,-63.074,8.947
+ 1084 265.241019  73.735310       gaia_supported          1      1.2as "Gaia DR3 1652396445598834432","WD?",265.24039500941996,73.73559874556,21.35,-39.673,5.5883
+ 1084 263.685957  72.695161       gaia_supported          1          0.5as "Gaia DR3 1652268696091010432","WD?",263.68551819216,72.69512514815,17.032,5.783,3.9337
+ 1084 262.963553  72.879411       gaia_supported          0                                                                                no rows within 5 arcsec
+ 1084 265.778651  73.621863       gaia_supported          1   0.5as "Gaia DR3 1652380777558107136","WD?",265.77881711958247,73.62174483389026,-6.062,16.762,3.8475
+ 1084 262.464856  72.731509 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1084 264.424605  73.592383 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1084 265.786770  73.327696 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1084 265.003441  73.254826 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+ 1084 265.684736  73.313927 brightest_tierA_demo          0                                                                                no rows within 5 arcsec
+
+pm edfs1062 candidates rows=15 cols=['name', 'short', 'ra_roman', 'dec_roman', 't_roman', 'ra_euclid', 'dec_euclid', 't_euclid', 'pmx', 'pmy', 'pm', 'pm_err', 'S', 'VIS', 'Y_E', 'J_E', 'H_E', 'F062', 'F087', 'F106']
+                     name short  ra_roman  dec_roman  t_roman  ra_euclid  dec_euclid  t_euclid     pmx     pmy     pm  pm_err     S    VIS    Y_E    J_E    H_E   F062   F087   F106   F129   F158   F184  dr10_r  dr10_z dr10_type  pmx_f062_f087  pmy_f062_f087  pmx_f129_f184  pmy_f129_f184  band_change band_test  nisp_pmx  nisp_pmy  nisp_err  nisp_test  dr10_span_yr dr10_catalogue_test  decam_dx_mas  decam_dy_mas  decam_epoch_eff  decam_pmx  decam_pmy  decam_pm_err  decam_ratio decam_pixel_test     vhs_test  further_epoch_fail  vhs_epoch  vhs_pmx  vhs_pmy  vhs_pm_err              vhs_note  roman_only_pmx  roman_only_pmy  roman_only_err  roman_dates_days  comb_pmx  comb_pmy  comb_err  comb_pm                                                        comb_from  comb_chi2  comb_dof    status status_reason  VIS_F158  VIS_J_E   r_z  H_VIS   T_bb  T_bb_lo  T_bb_hi  bb_rms_mag  d_if_wd_pc  vtan_if_wd_kms  M_VIS_min_600kms                               cls  dist_pc  vtan_kms  vtan_1mag_fainter_kms  vtan_2mag_fainter_kms                                                                                                                                                  dist_assumption                                                               catwise gaia_dr3                             skydex                                                                                                                                                                                            simbad                                                                                           vizier_wd_ucd_catalogues                                                             des_dr2  gaia_epoch  gaia_pmx  gaia_pmy  gaia_pm_err gaia_test
+Roman J035529.39-492212.9   B48 58.872464 -49.370254  2026.76  58.872498  -49.370219   2024.68 -35.313 -62.098 71.437   9.688 7.374 22.094 21.775 21.855 22.062 22.215 21.866 21.796 21.873 22.058 22.269  22.094  21.734       PSF        -35.721        -60.203        -34.700        -59.331        1.939      pass   -40.835   -62.512     5.305 consistent         5.163            on track       386.975       663.465         2016.272    -36.895    -63.256         5.854        1.095         on track not detected               False        NaN      NaN      NaN         NaN                   NaN         -51.505          -17.94         163.682            12.623   -36.472   -62.947     5.011   72.749                      Euclid VIS to Roman + DECam pixels to Roman      0.030         2 candidate           NaN     0.036    0.240 0.359 21.404 5100.0   5050.0   5175.0       0.029     310.065         106.921            10.389             white-dwarf candidate  310.065   106.921                    NaN                    NaN blackbody fit to the six Roman bands with the radius of a 0.6 Msun white dwarf (0.0127 Rsun) assumed; about 20% farther for 0.4 Msun and 30% nearer for 0.9 Msun                                                                  none     none 0 match(es) in 0 Skydex finding(s) cone of 6.9 arcsec: none (query date (UTC): 2026-12-11 22:56); not among the 26 proper-motion stars, white dwarfs, brown dwarfs and low-mass stars SIMBAD lists in the field (nearest 516 arcsec) no row returned in two runs, but the mirror's control cones were inconsistent between runs: treated as not checked no rows returned in 2 tries (the mirror sent the table header only)         NaN       NaN       NaN          NaN       NaN
+Roman J035605.09-492712.5   B57 59.021209 -49.453478  2026.76  59.021188  -49.453510   2024.68  20.837  57.809 61.449  11.104 5.534 22.742 22.350 22.353 22.561 22.929 22.508 22.437 22.500 22.681 22.884  22.788  22.308       PSF         20.251         57.710         21.160         58.582        0.595      pass    15.192    66.721     5.806 consistent         5.086            on track      -256.979      -623.120         2016.272     24.501     59.410         6.216        1.116         on track not detected               False        NaN      NaN      NaN         NaN                   NaN          21.991           48.90         163.682            12.623    23.627    59.028     5.424   63.581                      Euclid VIS to Roman + DECam pixels to Roman      0.099         2 candidate           NaN     0.060    0.389 0.480 21.758 4950.0   4875.0   5000.0       0.032     399.191         120.305            10.605             white-dwarf candidate  399.191   120.305                    NaN                    NaN blackbody fit to the six Roman bands with the radius of a 0.6 Msun white dwarf (0.0127 Rsun) assumed; about 20% farther for 0.4 Msun and 30% nearer for 0.9 Msun                                                                  none     none 0 match(es) in 0 Skydex finding(s) cone of 6.7 arcsec: none (query date (UTC): 2026-12-11 22:56); not among the 26 proper-motion stars, white dwarfs, brown dwarfs and low-mass stars SIMBAD lists in the field (nearest 123 arcsec) no row returned in two runs, but the mirror's control cones were inconsistent between runs: treated as not checked no rows returned in 2 tries (the mirror sent the table header only)         NaN       NaN       NaN          NaN       NaN
+Roman J035338.86-492854.2    B2 58.411904 -49.481715  2026.76  58.411867  -49.481704   2024.68  56.585  -8.878 57.278   8.823 6.492 21.221 20.358 20.209 20.340 21.540 20.714 20.440 20.359 20.380 20.530  21.455  20.566       PSF         54.055        -13.491         55.444         -8.618        5.261      pass    43.218   -15.312     5.443 consistent         5.141            on track      -486.215       115.996         2016.272     46.357    -11.059         4.838        0.886         on track     on track               False   2011.848   43.187   -10.06       4.171 J 19.39 Ks nan (Vega)         114.038          -25.47         163.730            12.619    45.907   -10.303     2.974   47.049 Euclid VIS to Roman + DECam pixels to Roman + VISTA VHS to Roman      1.953         4 candidate           NaN     0.840    1.012 0.889 19.584 3750.0   3725.0   3775.0       0.026     100.106          22.325             8.615 halo subdwarf or cool white dwarf 3899.889   869.732                548.764                346.246                                                                                  solar-metallicity M_r from r-z (DR10), +-1 mag; nearer and slower if metal-poor J035338.80-492857.2 W1 17.65 W2 17.22 pm (220, -73)+/-(68, 65) mas/yr     none 0 match(es) in 0 Skydex finding(s) cone of 6.5 arcsec: none (query date (UTC): 2026-12-11 22:56); not among the 26 proper-motion stars, white dwarfs, brown dwarfs and low-mass stars SIMBAD lists in the field (nearest 829 arcsec) no row returned in two runs, but the mirror's control cones were inconsistent between runs: treated as not checked no rows returned in 2 tries (the mirror sent the table header only)         NaN       NaN       NaN          NaN       NaN
+FIG work/muse_wdseq/figs/cmd_1062.png bytes=47720 clean_subsample=92109
+FIG work/muse_wdseq/figs/cmd_1084.png bytes=49405 clean_subsample=108146
+
