@@ -1,0 +1,221 @@
+{
+ "tic": 435235950,
+ "duo_analysis": {
+  "tic": 435235950,
+  "s1": 56,
+  "t1": 2850.5608096623737,
+  "s2": 83,
+  "t2": 3576.058155099532,
+  "dur_h": 6.192211651126453,
+  "fit1": {
+   "t0": 2850.5608096623737,
+   "tiefe": 0.02484822995476657,
+   "tiefe_err": 0.0009402393459617347,
+   "T14_h": 5.620990850783897,
+   "T14_err_h": 0.2052534920929456,
+   "f23": 0.524462979426597,
+   "f23_err": 0.043002056534304216,
+   "chi2": 1.128714862048636
+  },
+  "spoc_tiefe_snr1": [
+   0.022675039790290064,
+   23.602861252875353
+  ],
+  "pix1": {
+   "diff_off_px": 0.28083700833295205,
+   "diff_peak_pix_off": 0.28083700833295205,
+   "ap_depth": -0.0009202958005319951
+  },
+  "eigen_tiefe_snr1": [
+   0.026738488044825703,
+   52.84574755126887
+  ],
+  "fit2": {
+   "t0": 3576.058155099532,
+   "tiefe": 0.02597024248607444,
+   "tiefe_err": 0.0006875680835269308,
+   "T14_h": 6.198766193745212,
+   "T14_err_h": 0.12899685227615662,
+   "f23": 0.45341996208809937,
+   "f23_err": 0.029697161288265973,
+   "chi2": 1.358066354127565
+  },
+  "pix2": {
+   "diff_off_px": 0.20646064776005837,
+   "diff_peak_pix_off": 0.526304525358815,
+   "ap_depth": 0.015342611089558091
+  },
+  "eigen_tiefe_snr2": [
+   0.024577091153315855,
+   67.92153430319111
+  ],
+  "tiefen_diff_sigma": 0.9632517493605629,
+  "dauer_diff_sigma": 2.3833299689733685,
+  "dT_d": 725.4973454371584,
+  "n_erlaubt": 28,
+  "P_erlaubt_d": [
+   725.497,
+   362.749,
+   241.832,
+   181.374,
+   145.099,
+   120.916,
+   103.642,
+   90.687,
+   80.611,
+   72.55,
+   65.954,
+   60.458,
+   "..."
+  ],
+  "P_max_d": 725.5,
+  "P_min_erlaubt_d": 25.91,
+  "sekundaer_max_snr": 3.08
+ },
+ "star": {
+  "tmag": 12.6504,
+  "ra": 351.891422971,
+  "dec": 14.5691918714,
+  "rad": 0.769273,
+  "teff": 4597.0,
+  "logg": 4.52744
+ },
+ "known_check": {
+  "tic": 435235950,
+  "datum": "2026-12-11",
+  "exofop_tois": [],
+  "exofop_ctois": [],
+  "exofop_planeten": "",
+  "k2": "",
+  "kontamination": "0.010858",
+  "namen": "TIC 435235950, 2MASS J23273393+1434092, APASS 42755846, Gaia DR2 2813440493572665088, Gaia DR3 2813440493572665088, SDSS DR9 1237652943171878973, UCAC4 523-151273, WISE J232733.93+143408.7",
+  "ra": 351.891408443701,
+  "dec": 14.5690371581181,
+  "exofop_beobachtungen": {
+   "imaging": 0,
+   "spektren": 0,
+   "zeitreihen": 0,
+   "dateien": 0
+  },
+  "toi_60as": [],
+  "ctoi_60as": [],
+  "nea_60as": [],
+  "skydex": [],
+  "gaia": {
+   "source_id": 2813440493572665088,
+   "G": 13.347147,
+   "ruwe": 1.3118639,
+   "nss": 0,
+   "var": "VARIABLE",
+   "plx": 4.447238383661698,
+   "bp_rp": 1.3897676,
+   "nss_two_body_orbit": [],
+   "vari_classifier_result": [
+    "SOLAR_LIKE"
+   ],
+   "vari_eclipsing_binary": []
+  }
+ },
+ "pipeline": {
+  "search": {
+   "sectors_searched": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    91,
+    92
+   ],
+   "light_curves": 502409,
+   "stars": 440130,
+   "selection": "QLP FFI light curves, stars in only 1-2 QLP sectors (S1-S98), Tmag 12-13.5, TIC radius <= 2.5 Rsun and log g >= 3.8 (unknown allowed), ecliptic latitude > 0",
+   "events_after_automatic_cuts": 5982,
+   "common_mode_clusters_removed": 948,
+   "events_to_inspection": 1065,
+   "inspected": 166
+  },
+  "injection_recovery_qlp": {
+   "S91-92": [
+    {
+     "tiefe_ppm": "300-1000",
+     "n": 5195,
+     "wiedergefunden": 0.005
+    },
+    {
+     "tiefe_ppm": "1000-2000",
+     "n": 2958,
+     "wiedergefunden": 0.004
+    },
+    {
+     "tiefe_ppm": "2000-4000",
+     "n": 3111,
+     "wiedergefunden": 0.01
+    },
+    {
+     "tiefe_ppm": "4000-10000",
+     "n": 4077,
+     "wiedergefunden": 0.141
+    },
+    {
+     "tiefe_ppm": "10000-20000",
+     "n": 2996,
+     "wiedergefunden": 0.47
+    }
+   ],
+   "S82-86": [
+    {
+     "tiefe_ppm": "300-1000",
+     "n": 3280,
+     "wiedergefunden": 0.002
+    },
+    {
+     "tiefe_ppm": "1000-2000",
+     "n": 1929,
+     "wiedergefunden": 0.003
+    },
+    {
+     "tiefe_ppm": "2000-4000",
+     "n": 1937,
+     "wiedergefunden": 0.039
+    },
+    {
+     "tiefe_ppm": "4000-10000",
+     "n": 2535,
+     "wiedergefunden": 0.395
+    },
+    {
+     "tiefe_ppm": "10000-20000",
+     "n": 1907,
+     "wiedergefunden": 0.847
+    }
+   ]
+  },
+  "toi_recovery_qlp": [
+   {
+    "erwartetes_snr": "7.5-10",
+    "n": 200,
+    "recall_roh": 0.295,
+    "recall_nach_filtern": 0.25
+   },
+   {
+    "erwartetes_snr": "10-20",
+    "n": 312,
+    "recall_roh": 0.872,
+    "recall_nach_filtern": 0.814
+   },
+   {
+    "erwartetes_snr": "20-inf",
+    "n": 90,
+    "recall_roh": 0.944,
+    "recall_nach_filtern": 0.878
+   }
+  ],
+  "mirrored_flux_control": {
+   "light_curves": 48842,
+   "events_after_automatic_cuts": 1845,
+   "real_data_same_number_of_light_curves": 84,
+   "note": "mirrored flux turns flares, asteroid crossings and scattered light into dips; the control is not clean, so candidates rest on individual vetting"
+  }
+ }
+}

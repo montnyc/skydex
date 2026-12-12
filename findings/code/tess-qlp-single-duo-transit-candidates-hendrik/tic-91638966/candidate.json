@@ -1,0 +1,459 @@
+{
+ "tic": 91638966,
+ "gaia_dr3": "4953642797616088192",
+ "ra": 39.7296872,
+ "dec": -36.823204,
+ "star": {
+  "ra": 39.7296872339726,
+  "dec": -36.8232039789472,
+  "Tmag": 12.5257,
+  "rad": 1.48365,
+  "e_rad": 0.071407,
+  "mass": 1.12,
+  "e_mass": 0.146456,
+  "Teff": 6045.0,
+  "e_Teff": 130.166,
+  "logg": 4.14462,
+  "contratio": 0.000672820141,
+  "gaia": "4953642797616088192",
+  "d": 701.839
+ },
+ "ephemeris": {
+  "T0_btjd": 1384.7937,
+  "e_T0": 0.0035,
+  "P_days": 32.22733,
+  "e_P": 7e-05,
+  "cycles": [
+   0,
+   23,
+   87
+  ],
+  "residuals_min": [
+   1.8,
+   -0.6,
+   0.3
+  ],
+  "method": "weighted straight line through 3 mid-times"
+ },
+ "fits_per_event": {
+  "3": {
+   "QLP:S3": {
+    "t0": 1384.79313,
+    "e_t0": 0.00968,
+    "depth": 0.00369,
+    "e_depth": 0.00059,
+    "T14_h": 5.62982,
+    "e_T14_h": 0.78763
+   },
+   "TGLC:S3": {
+    "t0": 1384.80253,
+    "e_t0": 0.00802,
+    "depth": 0.00471,
+    "e_depth": 0.00063,
+    "T14_h": 4.9949,
+    "e_T14_h": 0.55202
+   },
+   "TESScut:S3": {
+    "t0": 1384.78334,
+    "e_t0": 0.01221,
+    "depth": 0.00419,
+    "e_depth": 0.001,
+    "T14_h": 4.58186,
+    "e_T14_h": 1.03853
+   }
+  },
+  "30": {
+   "QLP:S30": {
+    "t0": 2126.02226,
+    "e_t0": 0.01038,
+    "depth": 0.00379,
+    "e_depth": 0.00095,
+    "T14_h": 3.83968,
+    "e_T14_h": 0.46222
+   },
+   "TESS-SPOC:S30": {
+    "t0": 2126.02129,
+    "e_t0": 0.00357,
+    "depth": 0.00421,
+    "e_depth": 0.0005,
+    "T14_h": 4.08776,
+    "e_T14_h": 0.15486
+   },
+   "TESScut:S30": {
+    "t0": 2126.02418,
+    "e_t0": 0.00673,
+    "depth": 0.00418,
+    "e_depth": 0.00073,
+    "T14_h": 4.18429,
+    "e_T14_h": 0.31297
+   }
+  },
+  "104": {
+   "QLP:S104": {
+    "t0": 4188.57382,
+    "e_t0": 0.0,
+    "depth": 0.00358,
+    "e_depth": 0.0003,
+    "T14_h": 4.42097,
+    "e_T14_h": 0.0
+   },
+   "TESScut:S104": {
+    "t0": 4188.57134,
+    "e_t0": 0.00577,
+    "depth": 0.00358,
+    "e_depth": 0.00033,
+    "T14_h": 4.87992,
+    "e_T14_h": 0.38731
+   }
+  }
+ },
+ "depth_ppt_median": 3.99,
+ "e_depth_ppt": 0.98,
+ "T14_h": 4.5,
+ "e_T14_h": 0.97,
+ "rp_rearth": 10.2,
+ "e_rp": 1.3,
+ "box_snr_per_event": {
+  "S3": {
+   "QLP": 6.2,
+   "TGLC": 9.0,
+   "TESScut": 4.4
+  },
+  "S30": {
+   "QLP": 5.8,
+   "TESS-SPOC": 11.0,
+   "TESScut": 7.6
+  },
+  "S104": {
+   "QLP": 8.7,
+   "TESScut": 7.6
+  }
+ },
+ "aliases": "P/2 .. P/12 each put 5-59 predicted transits into QLP/TESS-SPOC data with no dip (all > 3 sigma below 4 ppt except at most one per alias); periods longer than P do not fit the 3 mid-times within 0.08 d; 13.48 d (non-alias fit) excluded by flat data in S3 and S30",
+ "secondary_phase_0p5": {
+  "n": 7,
+  "depth": -2.3936083426995048e-05,
+  "err": 0.0001555916162680684,
+  "items": [
+   [
+    "QLP",
+    3,
+    1400.885,
+    0.01
+   ],
+   [
+    "QLP",
+    4,
+    1433.113,
+    0.4
+   ],
+   [
+    "QLP",
+    97,
+    3979.085,
+    -0.83
+   ],
+   [
+    "TESS-SPOC",
+    3,
+    1400.885,
+    -0.3
+   ],
+   [
+    "TESS-SPOC",
+    4,
+    1433.113,
+    0.43
+   ],
+   [
+    "TESScut",
+    3,
+    1400.885,
+    -0.53
+   ],
+   [
+    "TESScut",
+    30,
+    2142.118,
+    0.45
+   ]
+  ]
+ },
+ "pixel": [
+  {
+   "sector": 3,
+   "x0": 7.472116661627165,
+   "y0": 7.833252864723383,
+   "diff_cx": 7.02587027936981,
+   "diff_cy": 7.830600055263383,
+   "img_cx": 8.079964460935246,
+   "img_cy": 8.171397785880417,
+   "offset_px": 1.1078166079292306,
+   "offset_target_px": 0.44625426729142714,
+   "max_pix": [
+    7,
+    8
+   ],
+   "max_pix_dist": 0.500698261739481,
+   "max_pix_snr": 3.804639656223406,
+   "ap_depth": 0.0033210642555007164,
+   "n_in": 7,
+   "dump_dist_d": 2.9738736749225154,
+   "stray_frac": 0.0,
+   "bkg_in": 83.6738521030971,
+   "bkg_oot": 83.73453140258789,
+   "bkg_z": -0.4628753141665022
+  },
+  {
+   "sector": 30,
+   "x0": 7.106981994431623,
+   "y0": 7.92938948685215,
+   "diff_cx": 7.142760820921643,
+   "diff_cy": 7.721109339348705,
+   "img_cx": 7.5768688181394745,
+   "img_cy": 8.32740812536007,
+   "offset_px": 0.7456862417715182,
+   "offset_target_px": 0.21133088810928674,
+   "max_pix": [
+    7,
+    8
+   ],
+   "max_pix_dist": 0.12818342989470363,
+   "max_pix_snr": 6.301820207321688,
+   "ap_depth": 0.004246409504140014,
+   "n_in": 22,
+   "dump_dist_d": 3.4739429807200395,
+   "stray_frac": 0.0,
+   "bkg_in": 106.1525747125799,
+   "bkg_oot": 105.59266662597656,
+   "bkg_z": 0.019854900986526952
+  },
+  {
+   "sector": 104,
+   "x0": 7.970793747500322,
+   "y0": 7.581471000715034,
+   "diff_cx": 7.78464072124626,
+   "diff_cy": 7.662005403995673,
+   "img_cx": 7.834248550768045,
+   "img_cy": 6.928830671191165,
+   "offset_px": 0.7348510907475228,
+   "offset_target_px": 0.20282687024976287,
+   "max_pix": [
+    8,
+    7
+   ],
+   "max_pix_dist": 0.5822040276892783,
+   "max_pix_snr": 5.665484291745729,
+   "ap_depth": 0.003981635121478755,
+   "n_in": 65,
+   "dump_dist_d": 3.418974215428534,
+   "stray_frac": 0.0,
+   "bkg_in": 107.57608325664813,
+   "bkg_oot": 107.6794662475586,
+   "bkg_z": -0.40681080680971743
+  }
+ ],
+ "local_differential_test": "3x3-px apertures on 5-8 other stars in a 41x41-px TESScut cutout: no dip at any of the 3 times (median -0.5, -0.1, -0.1 ppt; none > 3 sigma). Target with the same 3x3 aperture: 1.4 ppt (2.2 sigma) in S3, 5.0 ppt (11 sigma) in S30, 3.6 ppt (8.8 sigma) in S104.",
+ "common_mode_S3": "In the S3 run, the 0.2-d bin at BTJD 1384.8 holds 386 events (SNR>=7) against a median of 41: early sector 3 has elevated systematics. The S3 event of this star was found in the vetting stage, not in the S3 search.",
+ "asteroids": [
+  {
+   "status": "ok",
+   "n_feld": 0,
+   "nah": []
+  },
+  {
+   "status": "ok",
+   "n_feld": 0,
+   "nah": []
+  },
+  {
+   "status": "ok",
+   "n_feld": 0,
+   "nah": []
+  }
+ ],
+ "known": {
+  "toi": [],
+  "toi_nachbar": [],
+  "ctoi": [],
+  "ctoi_nachbar": [],
+  "nea": [],
+  "pht": false,
+  "tess_eb": false
+ },
+ "gaia": {
+  "n": 1,
+  "source_id": 4953642797616088192,
+  "G": 12.927524,
+  "ruwe": 0.90316105,
+  "nss": 0,
+  "gaia_eb": false,
+  "gaia_nss_orbit": [],
+  "neighbours": []
+ },
+ "search": {
+  "found_in": "S104 single-event search, 202199 QLP light curves (dwarfs Tmag 12-13.5, ecliptic latitude < 0)",
+  "event_snr_s104": 10.7,
+  "other_events_found_in": "QLP of all sectors (S3, S4, S30, S97, S104) and TGLC / TESS-SPOC / own TESScut in the event sectors"
+ },
+ "calibration": {
+  "n_lc": 2517279,
+  "sektoren": [
+   {
+    "sektor": "cal1",
+    "n_lc": 216433,
+    "recall_transit_snr10": 0.729,
+    "recall_toi_snr10": 0.944,
+    "n_toi": 72
+   },
+   {
+    "sektor": "cal100",
+    "n_lc": 279708,
+    "recall_transit_snr10": 0.889,
+    "recall_toi_snr10": 0.946,
+    "n_toi": 56
+   },
+   {
+    "sektor": "cal101",
+    "n_lc": 267014,
+    "recall_transit_snr10": 0.829,
+    "recall_toi_snr10": 0.941,
+    "n_toi": 51
+   },
+   {
+    "sektor": "cal102",
+    "n_lc": 266128,
+    "recall_transit_snr10": 0.765,
+    "recall_toi_snr10": 0.98,
+    "n_toi": 51
+   },
+   {
+    "sektor": "cal103",
+    "n_lc": 236263,
+    "recall_transit_snr10": 0.717,
+    "recall_toi_snr10": 0.949,
+    "n_toi": 39
+   },
+   {
+    "sektor": "cal104",
+    "n_lc": 202199,
+    "recall_transit_snr10": 0.625,
+    "recall_toi_snr10": 0.947,
+    "n_toi": 38
+   },
+   {
+    "sektor": "cal2",
+    "n_lc": 185716,
+    "recall_transit_snr10": 0.754,
+    "recall_toi_snr10": 0.971,
+    "n_toi": 68
+   },
+   {
+    "sektor": "cal27",
+    "n_lc": 119116,
+    "recall_transit_snr10": 0.681,
+    "recall_toi_snr10": 0.882,
+    "n_toi": 17
+   },
+   {
+    "sektor": "cal3",
+    "n_lc": 119480,
+    "recall_transit_snr10": 0.849,
+    "recall_toi_snr10": 0.976,
+    "n_toi": 42
+   },
+   {
+    "sektor": "cal97",
+    "n_lc": 140597,
+    "recall_transit_snr10": 0.551,
+    "recall_toi_snr10": 0.902,
+    "n_toi": 41
+   },
+   {
+    "sektor": "cal98",
+    "n_lc": 196845,
+    "recall_transit_snr10": 0.571,
+    "recall_toi_snr10": 0.9,
+    "n_toi": 40
+   },
+   {
+    "sektor": "cal99",
+    "n_lc": 287780,
+    "recall_transit_snr10": 0.906,
+    "recall_toi_snr10": 0.953,
+    "n_toi": 43
+   }
+  ],
+  "injektion": {
+   "n": 199309,
+   "bins_snr_erwartet": [
+    3.0,
+    5.0,
+    7.5,
+    10.0,
+    15.0,
+    20.0,
+    30.0,
+    50.0,
+    100.0
+   ],
+   "wiederfindung": [
+    0.002,
+    0.034,
+    0.238,
+    0.595,
+    0.7,
+    0.705,
+    0.704,
+    0.709
+   ],
+   "n_bin": [
+    21419,
+    16540,
+    11648,
+    16105,
+    10862,
+    14142,
+    13877,
+    8445
+   ],
+   "gesamt_snr_ge15": 0.705,
+   "bemerkung": "Verluste bei hohem SNR v. a. durch maskierte St\u00f6rzeitfenster (Segmentr\u00e4nder, Streulicht)."
+  },
+  "toi_recall": {
+   "n_transite": 8943,
+   "wiederfindung": [
+    0.007,
+    0.098,
+    0.391,
+    0.689,
+    0.726,
+    0.793,
+    0.747,
+    0.635
+   ],
+   "n_bin": [
+    1120,
+    962,
+    767,
+    840,
+    621,
+    594,
+    273,
+    63
+   ],
+   "pro_transit_snr_ge10": 0.73,
+   "n_transite_snr_ge10": 2394,
+   "pro_toi_snr_ge10": 0.948,
+   "n_toi_snr_ge10": 325,
+   "pro_transit_snr_ge10_P_gt10d": 0.815,
+   "n_P_gt10d": 151,
+   "bemerkung": "Nur TOIs ohne FP/FA/EB-Einstufung; Transite in maskierten St\u00f6rfenstern ausgenommen; bei kurzen Perioden werden nur die 8 st\u00e4rksten Ereignisse je LC gespeichert (Recall pro Transit untersch\u00e4tzt)."
+  },
+  "nullkontrolle": {
+   "bestandene_ereignisse_pro_1000_LC_echt": 37.1,
+   "bestandene_ereignisse_pro_1000_LC_invertiert": 25.81,
+   "bemerkung": "Invertierte LC liefern v. a. Asteroiden-Durchg\u00e4nge (Aufhellungen) und Restsystematik; daher ist die Nullrate eine obere Schranke f\u00fcr Fehlalarme vor der Nachpr\u00fcfung, nicht f\u00fcr die Endkandidaten."
+  }
+ }
+}
