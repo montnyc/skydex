@@ -1,0 +1,140 @@
+{
+  "elg": "ELG-38",
+  "name": "J094605.4+812320.7",
+  "ra": 146.522541,
+  "dec": 81.389092,
+  "l": 130.342,
+  "b": 32.878,
+  "sep_as": 1.2837,
+  "pa_deg": 322.74,
+  "dz": 0.0005,
+  "z_mean": 0.9316,
+  "A": {
+    "gaia": {
+      "source_id": 1144725646149849600,
+      "ra": 146.5232617550224,
+      "dec": 81.38895018704666,
+      "l": 130.34194104743946,
+      "b": 32.87758264329953,
+      "phot_g_mean_mag": 20.291754,
+      "phot_bp_mean_mag": 19.958473,
+      "phot_rp_mean_mag": 19.38778,
+      "bp_rp": 0.57069397,
+      "phot_g_n_obs": 476,
+      "parallax": -0.5777492446244255,
+      "parallax_error": 0.38631523,
+      "pmra": 0.41032954552103584,
+      "pmra_error": 0.3029905,
+      "pmdec": 0.22479868175193965,
+      "pmdec_error": 0.2834519,
+      "ruwe": 1.093176,
+      "astrometric_excess_noise": 1.713104,
+      "astrometric_gof_al": 2.880061,
+      "ipd_frac_multi_peak": 0,
+      "classprob_dsc_combmod_quasar": 0.99986315,
+      "classprob_dsc_combmod_galaxy": 0.000118109776,
+      "classprob_dsc_combmod_star": 1.8697609e-05
+    },
+    "qso": {
+      "source_id": 1144725646149849600,
+      "redshift_qsoc": 0.93138486,
+      "redshift_qsoc_lower": 0.92309904,
+      "redshift_qsoc_upper": 0.9397064,
+      "zscore_qsoc": 0.8688912,
+      "classlabel_dsc": "quasar",
+      "vari_best_class_name": "AGN"
+    }
+  },
+  "B": {
+    "gaia": {
+      "source_id": 1144725641860316160,
+      "ra": 146.5218198072376,
+      "dec": 81.38923399571419,
+      "l": 130.34184704716645,
+      "b": 32.87723490036914,
+      "phot_g_mean_mag": 20.699776,
+      "phot_bp_mean_mag": 20.066795,
+      "phot_rp_mean_mag": 19.563017,
+      "bp_rp": 0.50377846,
+      "phot_g_n_obs": 351,
+      "parallax": -0.1732129650025296,
+      "parallax_error": 0.55562466,
+      "pmra": -0.21857919658601552,
+      "pmra_error": 0.29840544,
+      "pmdec": -0.615240942547627,
+      "pmdec_error": 0.39271593,
+      "ruwe": 0.9710241,
+      "astrometric_excess_noise": 0.0,
+      "astrometric_gof_al": -0.7686812,
+      "ipd_frac_multi_peak": 0,
+      "classprob_dsc_combmod_quasar": 0.9643331,
+      "classprob_dsc_combmod_galaxy": 0.0008067798,
+      "classprob_dsc_combmod_star": 0.034860075
+    },
+    "qso": {
+      "source_id": 1144725641860316160,
+      "redshift_qsoc": 0.93190634,
+      "redshift_qsoc_lower": 0.9189486,
+      "redshift_qsoc_upper": 0.94495153,
+      "zscore_qsoc": 0.9074949,
+      "classlabel_dsc": "quasar",
+      "vari_best_class_name": "AGN"
+    }
+  },
+  "physics": {
+    "z_s": 0.9316,
+    "z_l_fid": 0.391,
+    "kpc_per_as": 7.87,
+    "r_proj_kpc": 10.1,
+    "theta_E_as": 0.642,
+    "sigma_v_kms_fid": 208.0,
+    "log10_M_Ein_Msun_fid": 11.03
+  },
+  "field_2p5deg": {
+    "n_qso_tot": 1553,
+    "n_qso_zmatch": 22.185714285714287,
+    "z_halfwin": 0.02,
+    "p_chance_any_qso": 3.159607051419536e-05,
+    "p_chance_zmatch_qso": 4.513724359170766e-07
+  },
+  "catwise": [
+    {
+      "source_id": "1459p817_b0-003902",
+      "ra": "146.5225712",
+      "dec": "81.3890968",
+      "w1mpro": "15.085",
+      "w1sigmpro": "0.015",
+      "w2mpro": "14.308",
+      "w2sigmpro": "0.014",
+      "w1snr": "72.4",
+      "w2snr": "75.8"
+    }
+  ],
+  "cutout_layer": "ls-dr10",
+  "novelty_audit": {
+    "simbad_15494_lenses": 0,
+    "ned_cone": 0,
+    "arxiv_exact": 0,
+    "openalex_exact": 0,
+    "vizier_9_lens_catalogs": 0,
+    "milliquas_v8": 0,
+    "skydex_526_live_findings": 0,
+    "catalogs_checked": [
+      "Lemon+2019",
+      "Lemon+2020",
+      "Lemon+2023",
+      "Dawes+2023",
+      "He+2023",
+      "Storfer+2024",
+      "Ducourant+2018",
+      "Delchambre+2019",
+      "GaiaGraL+2022",
+      "Milliquas v8",
+      "SIMBAD",
+      "NED",
+      "arXiv",
+      "OpenAlex",
+      "SkyDex"
+    ]
+  }
+}
