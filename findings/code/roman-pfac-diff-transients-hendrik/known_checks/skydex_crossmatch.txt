@@ -1,0 +1,30 @@
+Skydex 0a06bb5af28e9ddf9234008bbc746751a9b7e3a8 (Fri Dec 11 17:56:57 2026 +0000), refs: 405 (main + 404 PR-Koepfe), Dateien 2958, Koordinatenpaare 554805
+T23855     265.18971 +73.01161  <30": keine  ID: keine
+T16725     263.37899 +73.34269  <30": [(21.3, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt'), (21.3, 'pr/386', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt')]  ID: keine
+T20586     264.62783 +72.91905  <30": keine  ID: keine
+T23390     265.39113 +73.21857  <30": keine  ID: keine
+T07334     265.10821 +72.89675  <30": [(26.8, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt'), (26.8, 'pr/386', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt')]  ID: keine
+T11921     263.02213 +72.98182  <30": [(8.8, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt'), (8.8, 'pr/386', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt'), (29.9, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt'), (29.9, 'pr/386', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt')]  ID: keine
+T24310     264.25298 +73.02713  <30": keine  ID: keine
+T24299     265.59632 +73.16964  <30": keine  ID: keine
+T23515     263.12494 +72.92135  <30": [(21.4, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt'), (21.4, 'pr/386', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt')]  ID: keine
+T19176     265.02440 +72.84098  <30": keine  ID: keine
+T21149     264.97595 +73.02868  <30": keine  ID: keine
+T20601     264.50396 +72.87598  <30": keine  ID: keine
+T21105     264.31288 +72.84249  <30": keine  ID: keine
+T23347     264.78120 +73.30798  <30": keine  ID: keine
+T23437     264.23489 +73.07886  <30": keine  ID: keine
+T23884     263.27295 +73.34477  <30": keine  ID: keine
+T20719     263.03983 +73.05539  <30": [(0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/pfac_transients.csv'), (0.0, 'origin/main', 'findings/code/roman-wfi-transients-hendrik/catalog.csv'), (0.0, 'origin/main', 'findings/code/roman-wfi-transients-hendrik/known_checks/tns_queries.csv'), (0.0, 'origin/main', 'findings/roman-pfac-sn-r1.md'), (0.0, 'origin/main', 'findings/roman-wfi-transients-hendrik.md')]  ID: keine
+J2892      294.51972 +46.38377  <30": keine  ID: keine
+P9971      265.11443 +73.19025  <30": [(0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv'), (0.0, 'origin/main', 'findings/roman-pfac-t-dwarf-candidates.md'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv')]  ID: keine
+P1064      263.73136 +73.16078  <30": [(0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv'), (0.0, 'origin/main', 'findings/roman-pfac-t-dwarf-candidates.md'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv')]  ID: keine
+P215       264.40592 +73.12157  <30": [(0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/stage1_edgefix.csv'), (0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv'), (0.0, 'origin/main', 'findings/roman-pfac-t-dwarf-candidates.md'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv')]  ID: [('origin/main', 'findings/code/euclid-dr1-lens-candidates/catalog.csv'), ('origin/main', 'findings/euclid-dr1-lens-candidates.md'), ('origin/main', 'findings/followups/euclid-dr1-lens-candidates/code/star-contamination-check/tables/catwise.csv')]
+P492       264.80448 +73.05609  <30": [(0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv'), (0.0, 'origin/main', 'findings/roman-pfac-t-dwarf-candidates.md'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv')]  ID: keine
+P10133     265.48356 +73.06806  <30": [(0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv'), (0.0, 'origin/main', 'findings/roman-pfac-t-dwarf-candidates.md'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv')]  ID: keine
+P496       264.68078 +73.04257  <30": [(0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv'), (0.0, 'origin/main', 'findings/roman-pfac-t-dwarf-candidates.md'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/catalog.csv'), (0.0, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/stage2.csv')]  ID: keine
+P1040      263.80873 +73.18017  <30": [(13.8, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/pfac_transients.csv'), (13.8, 'origin/main', 'findings/roman-pfac-sn-r1.md'), (13.8, 'pr/273', 'findings/code/roman-pfac-t-dwarf-candidates/pfac_transients.csv'), (29.4, 'origin/main', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt'), (29.4, 'pr/386', 'findings/code/roman-pfac-t-dwarf-candidates/spec_s11_field_models.txt')]  ID: keine
+J4495      294.25073 +46.69944  <30": keine  ID: keine
+U00001     294.33580 +46.67459  <30": keine  ID: keine
+U00002     294.41120 +46.51642  <30": keine  ID: keine
+U00018     294.18959 +46.61164  <30": keine  ID: keine
