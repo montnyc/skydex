@@ -1,0 +1,171 @@
+### targets.csv (tier,role counts)
+    tier    role   n
+      C1  target  59
+      C2  target   3
+CTL_COSF control  14
+ CTL_KEP control 249
+ ENS_COS control 307
+      K1  target 158
+
+### epoch_inventory.csv (COSMOS)
+     field  visit filt  n_exp      mjd_min      mjd_max  span_min  median_cadence_s
+cosmos1049      0 f062      8 61337.445008 61337.454644 13.877175        113.595000
+cosmos1049      0 f158      8 61337.456429 61337.465743 13.412750        110.473000
+cosmos1049      1 f062      8 61356.038338 61356.047469 13.148658        110.473000
+cosmos1049      1 f158      8 61356.053554 61356.083030 42.445433        110.473000
+cosmos1049      2 f062      8 61382.115796 61382.124459 12.474717        104.617999
+cosmos1049      2 f158      8 61382.126243 61382.134910 12.479908        104.696001
+
+### jitter.csv
+   source filt    n  mad_sigma  median_dy   jitter
+pm_cosmos f062 1147   0.035992   0.067592 0.000000
+pm_cosmos f158 2492   0.033634   0.075252 0.000000
+pm_kepler f146  559   0.034706   0.004588 0.034401
+
+### offsets.csv summary by action
+   source                              action  n_cells
+pm_cosmos                                none       48
+pm_kepler insufficient_ensemble_no_correction      402
+pm_kepler                                none        2
+
+### screen_passers_primary.csv (targets)
+                                           note
+no primary-screen passes among C1/C2/K1 targets
+
+### screen_passers_secondary.csv (targets, deduplicated filt/pooled)
+    group  n       chi2  dof             p  frac_range  n_dev_same  maxdev_sigma  primary_pass  secondary_pass  ls_period_min  ls_power  ls_A_sampled  ls_phase_cov  ls_fap  span_min  med_cadence_s                     target_id tier   role                      name    source  visit
+filt:f146  2 268.448295    1  2.472294e-60    0.415591           1     11.721807         False            True            NaN       NaN           NaN           NaN     NaN  2.110275     126.616500 kep_Roman J185701.25+455614.0   K1 target Roman J185701.25+455614.0 pm_kepler      0
+   pooled  2 268.448295    1  2.472294e-60    0.415591           1     11.721807         False            True            NaN       NaN           NaN           NaN     NaN  2.110275     126.616500 kep_Roman J185701.25+455614.0   K1 target Roman J185701.25+455614.0 pm_kepler      0
+filt:f146  3 284.035661    2  2.101067e-62    0.376221           1     13.647087         False            True            NaN       NaN           NaN           NaN     NaN 47.892950    1436.788500 kep_Roman J185834.14+460552.2   K1 target Roman J185834.14+460552.2 pm_kepler      0
+   pooled  3 284.035661    2  2.101067e-62    0.376221           1     13.647087         False            True            NaN       NaN           NaN           NaN     NaN 47.892950    1436.788500 kep_Roman J185834.14+460552.2   K1 target Roman J185834.14+460552.2 pm_kepler      0
+filt:f146  2  42.306726    1  7.802377e-11    0.165769           1      4.622178         False            True            NaN       NaN           NaN           NaN     NaN  1.893033     113.582001 kep_Roman J192059.92+511523.9   K1 target Roman J192059.92+511523.9 pm_kepler      0
+   pooled  2  42.306726    1  7.802377e-11    0.165769           1      4.622178         False            True            NaN       NaN           NaN           NaN     NaN  1.893033     113.582001 kep_Roman J192059.92+511523.9   K1 target Roman J192059.92+511523.9 pm_kepler      0
+filt:f146  2 147.853552    1  5.106744e-34    0.313647           1      8.674292         False            True            NaN       NaN           NaN           NaN     NaN  2.046542     122.792501 kep_Roman J192245.93+504553.4   K1 target Roman J192245.93+504553.4 pm_kepler      0
+   pooled  2 147.853552    1  5.106744e-34    0.313647           1      8.674292         False            True            NaN       NaN           NaN           NaN     NaN  2.046542     122.792501 kep_Roman J192245.93+504553.4   K1 target Roman J192245.93+504553.4 pm_kepler      0
+filt:f146  2 522.289164    1 1.344331e-115    0.599848           1     16.764345         False            True            NaN       NaN           NaN           NaN     NaN  1.907325     114.439501 kep_Roman J192540.53+415105.1   K1 target Roman J192540.53+415105.1 pm_kepler      0
+   pooled  2 522.289164    1 1.344331e-115    0.599848           1     16.764345         False            True            NaN       NaN           NaN           NaN     NaN  1.907325     114.439501 kep_Roman J192540.53+415105.1   K1 target Roman J192540.53+415105.1 pm_kepler      0
+filt:f146  2 564.718065    1 7.912046e-125    0.611551           1     17.391577         False            True            NaN       NaN           NaN           NaN     NaN  2.154508     129.270500 kep_Roman J192734.48+411755.2   K1 target Roman J192734.48+411755.2 pm_kepler      0
+   pooled  2 564.718065    1 7.912046e-125    0.611551           1     17.391577         False            True            NaN       NaN           NaN           NaN     NaN  2.154508     129.270500 kep_Roman J192734.48+411755.2   K1 target Roman J192734.48+411755.2 pm_kepler      0
+filt:f146  2  42.296506    1  7.843258e-11    0.164609           1      4.598809         False            True            NaN       NaN           NaN           NaN     NaN  1.838392     110.303500 kep_Roman J193346.32+411037.1   K1 target Roman J193346.32+411037.1 pm_kepler      0
+   pooled  2  42.296506    1  7.843258e-11    0.164609           1      4.598809         False            True            NaN       NaN           NaN           NaN     NaN  1.838392     110.303500 kep_Roman J193346.32+411037.1   K1 target Roman J193346.32+411037.1 pm_kepler      0
+
+### vetting.csv (catalogue vetting of passers)
+                    target_id  visit            label  n        base_p  base_primary  base_secondary      half0_p      half1_p  half0_pass  half1_pass  flag_excl_n        flag_p  flag_pass      uncorr_p  uncorr_pass  ls_power  ls_scramble_p                                           filt_detail
+                    ens_93724      2          primary  8  1.990001e-33          True            True 1.639502e-17 3.442534e-19       False       False            6  7.955993e-19      False  1.990001e-33         True  0.521261       0.822355 f062:n=4,p=4.4e-34,sec=True;f158:n=4,p=0.11,sec=False
+kep_Roman J185701.25+455614.0      0 secondary_target  2  2.472294e-60         False            True          NaN          NaN       False       False            2  2.472294e-60       True  2.472294e-60         True       NaN            NaN                           f146:n=2,p=2.5e-60,sec=True
+kep_Roman J185834.14+460552.2      0 secondary_target  3  2.101067e-62         False            True 7.411101e-43          NaN        True       False            2  9.310020e-53       True  2.101067e-62         True       NaN            NaN                           f146:n=3,p=2.1e-62,sec=True
+kep_Roman J192059.92+511523.9      0 secondary_target  2  7.802377e-11         False            True          NaN          NaN       False       False            2  7.802377e-11       True  7.802377e-11         True       NaN            NaN                           f146:n=2,p=7.8e-11,sec=True
+kep_Roman J192245.93+504553.4      0 secondary_target  2  5.106744e-34         False            True          NaN          NaN       False       False            2  5.106744e-34       True  5.106744e-34         True       NaN            NaN                           f146:n=2,p=5.1e-34,sec=True
+kep_Roman J192540.53+415105.1      0 secondary_target  2 1.344331e-115         False            True          NaN          NaN       False       False            2 1.344331e-115       True 1.344331e-115         True       NaN            NaN                          f146:n=2,p=1.3e-115,sec=True
+kep_Roman J192734.48+411755.2      0 secondary_target  2 7.912046e-125         False            True          NaN          NaN       False       False            2 7.912046e-125       True 7.912046e-125         True       NaN            NaN                          f146:n=2,p=7.9e-125,sec=True
+kep_Roman J193346.32+411037.1      0 secondary_target  2  7.843258e-11         False            True          NaN          NaN       False       False            2  7.843258e-11       True  7.843258e-11         True       NaN            NaN                           f146:n=2,p=7.8e-11,sec=True
+
+### vet_pixel.csv (pixel spot-checks)
+                    target_id    tier   kind  visit filt                            exp          mjd  det           x           y  match_sep_arcsec     cat_flux   pixel_aper   pixel_peak      cent_x      cent_y
+kep_Roman J185701.25+455614.0      K1 kepler      0 f146      r0108701007001001019_0001 61322.806375    2  623.487915  214.410934          0.021049 13211.628906 33927.306320  3609.088790  623.682539  214.392648
+kep_Roman J185701.25+455614.0      K1 kepler      0 f146      r0108701007001001019_0002 61322.807841    3 2150.746338 3107.447266          0.006885 32002.046875 38218.245742  4240.424388 2150.945092 3107.404254
+kep_Roman J185834.14+460552.2      K1 kepler      0 f146      r0108701007001001010_0002 61322.777318   18  464.523621 4015.596924          0.048442 17405.027344 41332.675545  3129.266531  464.812374 4015.898822
+kep_Roman J185834.14+460552.2      K1 kepler      0 f146      r0108701007001001020_0001 61322.809300    8 2499.581543 1216.149658          0.002447 57635.476562 53840.801884 11731.290830 2499.594457 1216.193555
+kep_Roman J185834.14+460552.2      K1 kepler      0 f146      r0108701007001001020_0002 61322.810577    9 3972.485107 4010.628662          0.005784 53466.445312 49016.403270  9204.433141 3972.433609 4010.677905
+kep_Roman J192059.92+511523.9      K1 kepler      0 f146      r0108701018001001006_0001 61323.242898   17 1773.480835 2672.363037          0.005089 17535.031250 17058.056956  2211.984219 1773.611482 2672.455683
+kep_Roman J192059.92+511523.9      K1 kepler      0 f146      r0108701018001001006_0002 61323.244213   17 3298.132080 1128.622681          0.008213 24503.759766 23101.877295  5122.465140 3298.256913 1128.719892
+kep_Roman J192245.93+504553.4      K1 kepler      0 f146      r0108701018001001005_0001 61323.239816   11 3288.414795 2033.928955          0.047032 14779.627930 18767.227247  6529.831562 3288.294237 2034.145020
+kep_Roman J192245.93+504553.4      K1 kepler      0 f146      r0108701018001001005_0002 61323.241238    2  352.234009  448.082428          0.003243 28287.507812 27706.554601  6962.126123  352.258992  448.137233
+kep_Roman J192540.53+415105.1      K1 kepler      0 f146      r0108701012001001017_0001 61323.023402   13 1202.154297 3409.059814          0.006547 19818.779297 18359.116032  5088.647687 1202.314749 3409.152429
+kep_Roman J192540.53+415105.1      K1 kepler      0 f146      r0108701012001001017_0002 61323.024727   13 2708.489746 1876.727905          0.019831  4957.042969 17249.564315  1572.007889 2708.210758 1876.728411
+kep_Roman J192734.48+411755.2      K1 kepler      0 f146      r0108701012001001016_0001 61323.020161    4 1189.155884  676.614624          0.011070 29940.521484 30534.959359  5422.068874 1188.987072  676.789796
+kep_Roman J192734.48+411755.2      K1 kepler      0 f146      r0108701012001001016_0002 61323.021657    5 2696.473145 4013.778320          0.012732  7216.871094 19674.114356  1294.317450 2696.216827 4014.062591
+kep_Roman J193346.32+411037.1      K1 kepler      0 f146      r0108701012001001003_0001 61322.943549   14 3713.257812 2882.957764          0.002852 30036.292969 28071.502941  7588.901649 3713.314596 2883.132537
+kep_Roman J193346.32+411037.1      K1 kepler      0 f146      r0108701012001001003_0002 61322.944825   11  772.501831 2195.048340          0.010099 21545.492188 23052.956178  5142.692608  772.683277 2195.201086
+                    ens_93724 ENS_COS cosmos      2 f062 r0104903003001001002_0001_f062 61382.120856    3 2857.403076 3397.586182          0.000000 21075.983107 19131.820252  4374.214837 2857.365802 3397.624281
+                    ens_93724 ENS_COS cosmos      2 f062 r0104903003001001002_0002_f062 61382.122033    6  249.595551 2481.764160          0.000000 20297.753196 18365.909887  4810.794744  249.649208 2481.814817
+                    ens_93724 ENS_COS cosmos      2 f062 r0104903003001001002_0003_f062 61382.123245    6  257.009399  495.613373          0.000000 27438.379560 17603.986652  5274.218600  257.049533  495.385295
+                    ens_93724 ENS_COS cosmos      2 f062 r0104903003001001002_0004_f062 61382.124459    3 2857.880371 1412.736694          0.000000 22588.853851 20832.086077  7663.461329 2857.919474 1412.755622
+                    ens_93724 ENS_COS cosmos      2 f158 r0104903003001002001_0001_f158 61382.126243    3 2857.396973 3397.281250          0.000000 21805.075094 20060.303717  4056.407443 2857.377511 3397.276577
+                    ens_93724 ENS_COS cosmos      2 f158 r0104903003001002001_0002_f158 61382.127420    6  249.978226 2481.454102          0.000000 22144.434152 20295.678172  4220.508402  249.979573 2481.451396
+                    ens_93724 ENS_COS cosmos      2 f158 r0104903003001002001_0003_f158 61382.128632    6  257.343170  495.195099          0.000000 22390.051073 19007.789693  4300.089014  257.327989  495.051431
+                    ens_93724 ENS_COS cosmos      2 f158 r0104903003001002001_0004_f158 61382.129844    3 2858.125488 1412.497192          0.000000 22543.779782 21065.172176  4150.423117 2858.125720 1412.424291
+                   ens_223666 ENS_COS cosmos      2 f062 r0104903003001001002_0004_f062 61382.124459   10  762.936646 2181.932617          0.000000  2422.006266 16450.480233 15172.357170  762.991544 2182.002470
+                   ens_223666 ENS_COS cosmos      2 f158 r0104903003001002001_0001_f158 61382.126243   10  779.169373 4071.735596          0.000000   715.212539   353.437351   163.069247  779.084716 4071.570062
+                   ens_223666 ENS_COS cosmos      2 f158 r0104903003001002001_0002_f158 61382.127420   10 2636.091064 4068.375244          0.000000   630.778027   366.064194   154.110821 2636.247564 4068.412271
+                   ens_223666 ENS_COS cosmos      2 f158 r0104903003001002001_0003_f158 61382.128632   10 2623.690674 2178.503418          0.000000   674.733437   465.069442   123.219142 2623.587211 2178.912878
+                   ens_223666 ENS_COS cosmos      2 f158 r0104903003001002001_0004_f158 61382.129844   10  762.857117 2181.775879          0.000000  2920.208215 20521.686432 18859.555346  762.999977 2181.978648
+
+### vet_latent.csv summary (max latent fraction of deviation per passer)
+                    target_id  max_latent_frac  n
+                   ens_223666         0.000178 10
+                    ens_93724         0.000000 16
+kep_Roman J185701.25+455614.0         0.000000  4
+kep_Roman J185834.14+460552.2         0.000000  6
+kep_Roman J192059.92+511523.9         0.000000  4
+kep_Roman J192245.93+504553.4         0.000000  4
+kep_Roman J192540.53+415105.1         0.000056  4
+kep_Roman J192734.48+411755.2         0.000000  4
+kep_Roman J193346.32+411037.1         0.000000  4
+
+### injections.csv
+   source kind  amplitude  period_min  n_stars  n_primary_testable_groups  n_primary_recovered  n_secondary_recovered_groups  n_stars_recovered_any
+pm_cosmos sine       0.05           5      307                        186                    0                             0                      0
+pm_cosmos sine       0.10           5      307                        186                    0                             0                      0
+pm_cosmos sine       0.20           5      307                        186                   59                           174                     83
+pm_cosmos sine       0.40           5      307                        186                  129                           407                    174
+pm_cosmos sine       0.05          15      307                        186                    0                             0                      0
+pm_cosmos sine       0.10          15      307                        186                    0                             0                      0
+pm_cosmos sine       0.20          15      307                        186                   62                           128                     68
+pm_cosmos sine       0.40          15      307                        186                  130                           308                    143
+pm_cosmos sine       0.05          45      307                        186                    0                             0                      0
+pm_cosmos sine       0.10          45      307                        186                    0                             0                      0
+pm_cosmos sine       0.20          45      307                        186                   32                            72                     46
+pm_cosmos sine       0.40          45      307                        186                  107                           236                    122
+pm_cosmos sine       0.05         120      307                        186                    0                             0                      0
+pm_cosmos sine       0.10         120      307                        186                    0                             0                      0
+pm_cosmos sine       0.20         120      307                        186                    3                             8                      9
+pm_cosmos sine       0.40         120      307                        186                   41                            98                     65
+pm_cosmos sine       0.05         360      307                        186                    0                             0                      0
+pm_cosmos sine       0.10         360      307                        186                    0                             0                      0
+pm_cosmos sine       0.20         360      307                        186                    0                             0                      0
+pm_cosmos sine       0.40         360      307                        186                    8                            11                     12
+pm_cosmos  box       0.20           5      307                        186                    0                             0                      0
+pm_cosmos  box       0.40           5      307                        186                   71                           231                    115
+pm_cosmos  box       0.20          15      307                        186                    0                             0                      0
+pm_cosmos  box       0.40          15      307                        186                   89                           182                    101
+pm_cosmos  box       0.20          45      307                        186                    0                             0                      0
+pm_cosmos  box       0.40          45      307                        186                   70                           155                     91
+pm_cosmos  box       0.20         120      307                        186                    0                             0                      0
+pm_cosmos  box       0.40         120      307                        186                   39                            90                     68
+pm_cosmos  box       0.20         360      307                        186                    0                             0                      0
+pm_cosmos  box       0.40         360      307                        186                   11                            28                     25
+pm_kepler sine       0.05           5      244                          0                    0                             0                      0
+pm_kepler sine       0.10           5      244                          0                    0                             0                      0
+pm_kepler sine       0.20           5      244                          0                    0                            37                     37
+pm_kepler sine       0.40           5      244                          0                    0                           171                    163
+pm_kepler sine       0.05          15      244                          0                    0                             0                      0
+pm_kepler sine       0.10          15      244                          0                    0                             0                      0
+pm_kepler sine       0.20          15      244                          0                    0                            14                     14
+pm_kepler sine       0.40          15      244                          0                    0                            36                     36
+pm_kepler sine       0.05          45      244                          0                    0                             0                      0
+pm_kepler sine       0.10          45      244                          0                    0                             0                      0
+pm_kepler sine       0.20          45      244                          0                    0                             4                      4
+pm_kepler sine       0.40          45      244                          0                    0                            13                     13
+pm_kepler sine       0.05         120      244                          0                    0                             0                      0
+pm_kepler sine       0.10         120      244                          0                    0                             0                      0
+pm_kepler sine       0.20         120      244                          0                    0                             3                      3
+pm_kepler sine       0.40         120      244                          0                    0                             7                      7
+pm_kepler sine       0.05         360      244                          0                    0                             0                      0
+pm_kepler sine       0.10         360      244                          0                    0                             0                      0
+pm_kepler sine       0.20         360      244                          0                    0                             4                      4
+pm_kepler sine       0.40         360      244                          0                    0                             9                      9
+pm_kepler  box       0.20           5      244                          0                    0                             0                      0
+pm_kepler  box       0.40           5      244                          0                    0                           128                    123
+pm_kepler  box       0.20          15      244                          0                    0                             0                      0
+pm_kepler  box       0.40          15      244                          0                    0                            54                     54
+pm_kepler  box       0.20          45      244                          0                    0                             0                      0
+pm_kepler  box       0.40          45      244                          0                    0                            25                     24
+pm_kepler  box       0.20         120      244                          0                    0                             0                      0
+pm_kepler  box       0.40         120      244                          0                    0                            13                     13
+pm_kepler  box       0.20         360      244                          0                    0                             0                      0
+pm_kepler  box       0.40         360      244                          0                    0                             9                      9
+
+### scrambles.csv summary (186 COSMOS ensemble pooled groups x 5 time scrambles)
+ n_groups  median_real_power  median_scr_max5  frac_real_beats_all5
+      186           0.793824          0.90578              0.150538
