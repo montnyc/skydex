@@ -1,0 +1,9 @@
+SIMBAD CONTROL OK via Harvard TAP: NGC 6543 returned 1 row(s): NGC  6543 (PN)
+Skydex match.py rc 0
+skydex commit: 1c822697b48f63bc536472e5e9cbb53243e26d50 2026-12-12T19:47:59Z
+15 query position(s), radius 10.0 arcsec: 0 match(es) in 0 Skydex finding(s)
+
+
+--- skydex_matches.csv ---
+FAIL [Errno 2] No such file or directory: 'work/muse_voids/skydex_matches.csv'
+DESI: 1084 local table in work/highz/spec, 2 arcsec; other fields not checked. NED: not checked.
