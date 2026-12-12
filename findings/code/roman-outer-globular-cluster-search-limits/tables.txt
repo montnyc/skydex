@@ -1,0 +1,403 @@
+### results/summary_outer_all.csv
+target,dist_mpc,peak,ka_arcsec_per_kpc,n_point,n_gcbox_all,max_r_kpc_sample,searched_radius_kpc,cov_35_250,A_35_250,n_35_250,cov_35_120,A_35_120,n_35_120,cov_ctrl,A_ctrl,n_ctrl,expected_35_250,excess_35_250,sigma_35_250,nsig_35_250,expected_35_120,excess_35_120,sigma_35_120,n_peak1,excess_peak1,sigma_peak1,sb_bright_excess,sb_faint_excess,offsetB_n,offsetB_tries,offsetB_mean,offsetB_sd,real_core_corr,scramble_mean,scramble_sd,use_fallback,n_35_70,cov_35_70,A_35_70,n_ctrl_A2,A_ctrl_A2,cov_ctrl_A2,expected_A2,excess_A2,sigma_A2,n_peak1_A2,excess_peak1_A2,sigma_peak1_A2,offsetF_n,offsetF_tries,offsetF_mean,offsetF_sd,real_F_corr,crit_i_A2,crit_ii_A2,crit_iii_A2,passed_A2,crit_i,crit_ii,crit_iii,passed_all
+NGC1433,9.04,21.28084215237682,22.816924778761063,11666,1463,100.33851594946266,35.0,0.0337105506541551,3378417.053161775,943,0.1568134577270749,3379076.694143705,943,0.0,0.0,0,,,,,,,,612,,,,,0,0,,,6013.514488286066,623.46,16.34976127891631,True,678,0.4275173611111111,2569657.21277046,265,813474.8843097717,0.0523547933275273,837.0991834148161,-159.09918341481614,57.639250347793975,448,-70.05383426426363,45.65590918903565,0,150,,,1585.9005076142132,False,False,False,False,False,False,False,False
+NGC3213,21.984,23.210533576897284,9.382505458515285,14808,2171,317.4277551084435,70.0,0.2377923953819455,4029663.725209354,1618,0.4496785420795668,1638476.8601552388,713,0.0028775472093168,89528.74652759673,28,1260.2721324941429,357.72786750585715,241.54191058558217,1.4810177937178668,512.4315246634807,200.56847533651933,100.45433707997084,933,257.8542147352806,176.97774461980893,195.97084294705613,2446.7861816117447,0,0,,,1585.57710292932,1527.84,25.598437452313373,True,251,0.6878472222222223,699096.0614012255,462,939984.1185470044,0.3577745025792189,343.6040822334545,-92.6040822334545,22.5066495863031,133,-73.01370298412746,16.918006323688015,12,41,388.7967285250426,12.769199613036347,364.90661282180713,False,False,False,False,False,False,False,False
+NGC7145,23.6,23.36456001485053,8.740042372881357,14045,4681,302.0865494363763,120.0,0.3155370578210084,4639921.580967247,3844,0.7160261058738216,2263895.778271747,1868,0.00010752018833,2902.815864094944,0,0.0,3844.0,62.0,62.0,0.0,1868.0,43.22036556994862,2433,2433.0,49.3254498205541,1207.0,1314.0,0,0,,,2608.8434271824995,3499.04,26.213378730903727,True,666,0.9521701388888888,839747.7518294796,1202,1424639.2621727895,0.624891122278057,708.5139547253406,-42.51395472534057,32.91854546666742,428,-30.58889914834856,26.425619006452,12,52,743.0755077091894,46.93872200850447,699.4548272404048,False,False,False,False,True,True,False,False
+PGC028923,27.79,23.719442733886854,7.422274199352285,6536,2143,263.47801978164017,180.0,0.4788151956170202,5077794.326132424,2034,0.8791255051638976,2004589.1032853988,885,0.0,0.0,0,,,,,,,,1511,,,,,0,0,,,1006.6822027134876,2205.24,19.69415120884205,True,275,1.0,636035.2782138052,610,1368286.4180953056,0.8322035218949665,283.55285456279154,-8.552854562791538,20.169455129335415,197,-16.361902039871012,17.209860706533394,12,28,252.5788079482817,27.86156239790864,275.0,False,False,False,False,False,False,False,False
+
+### results/limits_outer.csv
+target,dist_mpc,peak,use_fallback,control_used,signal_range,searched_radius_kpc,cov_signal,cov_ctrl,n_signal,expected_signal,excess_signal,sigma_pois,offset_n,offset_sd,sigma_cons,recovery_window,N_95_headline,SN_95_headline,N_95_coveredarea,N_95_extrap,SN_95_coveredarea,SN_95_extrap,headline_is_coveredarea,crit_i,crit_ii,crit_iii,passed_all,excess_35_250,sigma_35_250,excess_A2,sigma_A2
+NGC1433,9.04,21.28084215237682,True,70-120kpc A2 fallback,35-70 kpc,35.0,0.4275173611111111,0.0523547933275273,678,837.0991834148161,-159.09918341481614,57.639250347793975,0,,57.639250347793975,0.999141942611051,120.27629245590722,2.8587753743507625,120.27629245590722,281.3366272268124,2.8587753743507625,6.686922296958534,True,False,False,False,False,,,-159.09918341481614,57.639250347793975
+NGC3213,21.984,23.210533576897284,True,70-120kpc A2 fallback,35-70 kpc,70.0,0.6878472222222223,0.3577745025792189,251,343.6040822334545,-92.6040822334545,22.5066495863031,12,12.769199613036347,22.5066495863031,0.9929266593339322,47.25878773256117,3.8307391224229663,47.25878773256117,68.70535520937716,3.8307391224229663,5.569171465208552,True,False,False,False,False,357.72786750585715,241.54191058558217,-92.6040822334545,22.5066495863031
+NGC7145,23.6,23.36456001485053,True,70-120kpc A2 fallback,35-70 kpc,120.0,0.9521701388888888,0.624891122278057,666,708.5139547253406,-42.51395472534057,32.91854546666742,12,46.93872200850447,46.93872200850447,0.9440191122296532,103.66672366937641,1.0019345969345679,103.66672366937641,108.8741596017154,1.0019345969345679,1.0522642498574366,True,False,False,False,False,3844.0,62.0,-42.51395472534057,32.91854546666742
+PGC028923,27.79,23.71944273388685,True,70-120kpc A2 fallback,35-70 kpc,180.0,1.0,0.8322035218949665,275,283.55285456279154,-8.552854562791538,20.16945512933541,12,27.86156239790864,27.86156239790864,0.7017185944024193,82.78113584351618,7.591566157378318,82.78113584351618,82.78113584351618,7.591566157378318,7.591566157378318,True,False,False,False,False,,,-8.552854562791538,20.16945512933541
+
+### results/NGC1433_offsetsF_outer.csv
+cx_kpc,cy_kpc,covfrac,n,ncorr
+
+### results/NGC1433_offsets_outer.csv
+cx_kpc,cy_kpc,covfrac,n,ncorr
+
+### results/NGC1433_outer_bins.csv
+target,bin_kpc,lo,hi,n,covfrac,A_cov,A_geom,n_ctrl,A_ctrl,expected,excess,sigma,nsig
+NGC1433,35-70,35,70,678,0.4275173611111111,2569657.21277046,6010649.967739229,0,0.0,,,,
+NGC1433,70-120,70,120,265,0.0523547933275273,813474.8843097717,15537734.610482357,0,0.0,,,,
+NGC1433,120-180,120,180,0,0.0,0.0,29439918.209334984,0,0.0,,,,
+NGC1433,180-250,180,250,0,0.0,0.0,49230085.450054646,0,0.0,,,,
+NGC1433,250-300,250,300,0,0.0,0.0,44977652.819817394,0,0.0,,,,
+NGC1433,35-120,35,120,943,0.15681345772707497,3379076.6941437055,21548384.57822159,0,0.0,,,,
+NGC1433,35-250,35,250,943,0.033710550654155104,3378417.053161775,100218388.23761122,0,0.0,,,,
+
+### results/NGC3213_offsetsF_outer.csv
+cx_kpc,cy_kpc,covfrac,n,ncorr
+16.63133408896855,-216.3476726534456,0.7443556790552275,301,404.376574895007
+69.56564705310912,-176.78691589975975,1.0,365,365.0
+33.2077535647931,-138.81514285890975,1.0,390,390.0
+20.73456340117242,-155.6850933109798,1.0,393,393.0
+95.09598233034316,-143.1693772148892,0.7403645833333333,291,393.0495954977136
+5.801481311862287,-171.6511449958686,0.9413858978812087,361,383.4771700027673
+-36.660400293363,-142.26414814059947,0.7440750065109819,287,385.7138023567844
+-12.48751329562497,-185.10461834101895,0.7255991663772143,280,385.88798468166584
+48.4981414885065,-134.1653954448931,0.9775173611111111,398,407.15389397034016
+-13.32821539941902,-165.71886236046083,0.8367630459321004,333,397.9621251426792
+17.280614852743767,-179.09038425466855,0.9721257381035081,357,367.2364448414471
+72.09340003245495,-152.81682983330566,0.9421875,370,392.70315091210614
+
+### results/NGC3213_offsets_outer.csv
+cx_kpc,cy_kpc,covfrac,n,ncorr
+
+### results/NGC3213_outer_bins.csv
+target,bin_kpc,lo,hi,n,covfrac,A_cov,A_geom,n_ctrl,A_ctrl,expected,excess,sigma,nsig
+NGC3213,35-70,35,70,251,0.6878472222222223,699096.0614012255,1016353.6884581168,28,89528.74652759673,218.6413914909501,32.3586085090499,44.25254555757172,0.7312259238726044
+NGC3213,70-120,70,120,462,0.3577745025792189,939984.1185470045,2627308.85451758,28,89528.74652759673,293.97882065961096,168.02117934038904,59.569751131526395,2.820578836554285
+NGC3213,120-180,120,180,423,0.22221436151397242,1106196.1760967735,4978058.882243837,28,89528.74652759673,345.9614272736663,77.03857272633371,68.53917262653324,1.1240079180137366
+NGC3213,180-250,180,250,482,0.15438718957566527,1285183.9146217383,8324420.686418861,28,89528.74652759673,401.9396116343085,80.0603883656915,79.06856233691354,1.0125438733102512
+NGC3213,250-300,250,300,388,0.11407733271590646,867600.065733352,7605367.736761411,28,89528.74652759673,271.34080150497516,116.65919849502484,54.931720786992315,2.123712798792377
+NGC3213,35-120,35,120,713,0.44967854207956687,1638476.8601552388,3643662.542975697,28,89528.74652759673,512.4315246634807,200.56847533651933,100.45433707997084,1.9966133983528105
+NGC3213,35-250,35,250,1618,0.23779239538194552,4029663.725209354,16946142.111638393,28,89528.74652759673,1260.2721324941429,357.72786750585715,241.54191058558217,1.4810177937178668
+
+### results/NGC7145_offsetsF_outer.csv
+cx_kpc,cy_kpc,covfrac,n,ncorr
+175.47037510556345,9.262813057221399,0.6497915943035776,479,737.1594280368836
+173.95801266333007,-71.97940584841999,0.9912318777671673,738,744.5281135049921
+95.09598233034318,-143.16937721488924,0.5666782427504775,392,691.7505745365406
+141.48838380502016,39.58889501119663,0.5503559645771835,362,657.7561129515697
+159.29495951950042,-116.27347437988652,0.9584997395381143,748,780.3862318840578
+207.7802948343793,-41.76726517592384,0.8552083333333333,719,840.7308160779537
+48.49814148850649,-134.16539544489308,0.5011286681715575,369,736.3378378378378
+185.78387966419243,13.008951422813082,0.5797013370376801,424,731.4111127751985
+211.3137044008932,-3.521499342933408,0.5734872818821078,442,770.7232818649711
+144.28044399851842,-162.63912926088494,0.6346587949296753,454,715.3450068399454
+144.17665611158787,-158.56312592049792,0.6716728882715514,490,729.521778467106
+121.75218730041422,-76.26417113429399,0.9958326098280952,778,781.2557977332169
+
+### results/NGC7145_offsets_outer.csv
+cx_kpc,cy_kpc,covfrac,n,ncorr
+
+### results/NGC7145_outer_bins.csv
+target,bin_kpc,lo,hi,n,covfrac,A_cov,A_geom,n_ctrl,A_ctrl,expected,excess,sigma,nsig
+NGC7145,35-70,35,70,666,0.9521701388888889,839747.7518294796,881930.3583804909,0,2902.815864094944,0.0,666.0,25.80697580112788,25.80697580112788
+NGC7145,70-120,70,120,1202,0.624891122278057,1424639.2621727895,2279819.974044806,0,2902.815864094944,0.0,1202.0,34.66987164671943,34.669871646719436
+NGC7145,120-180,120,180,1002,0.28215422709586135,1218810.0177366047,4319658.89819016,0,2902.815864094944,0.0,1002.0,31.654383582688826,31.65438358268883
+NGC7145,180-250,180,250,974,0.16026061388107377,1157631.2623390004,7223429.601973544,0,2902.815864094944,0.0,974.0,31.20897306865447,31.20897306865447
+NGC7145,250-300,250,300,602,0.09072702014355175,598751.0525782056,6599478.872234962,0,2902.815864094944,0.0,602.0,24.535688292770594,24.535688292770594
+NGC7145,35-120,35,120,1868,0.7160261058738216,2263895.778271747,3161750.3324252972,0,2902.815864094944,0.0,1868.0,43.22036556994862,43.22036556994862
+NGC7145,35-250,35,250,3844,0.31553705782100844,4639921.580967247,14704838.832589002,0,2902.815864094944,0.0,3844.0,62.0,62.0
+
+### results/PGC028923_offsetsF_outer.csv
+cx_kpc,cy_kpc,covfrac,n,ncorr
+69.56564705310912,-176.78691589975975,0.7971379623097854,167,209.49949431099876
+33.2077535647931,-138.81514285890975,0.9621082333971581,235,244.2552634335393
+-75.75479945380347,154.84659928081956,0.5982061876448654,156,260.7796495956873
+20.734563401172412,-155.68509331097974,0.7879673485840976,216,274.1230336360149
+173.9580126633301,-71.97940584841997,0.7539050690315429,158,209.57545782649382
+95.09598233034316,-143.1693772148892,1.0,252,252.0
+5.801481311862287,-171.6511449958686,0.6021364506701602,172,285.649539748954
+-142.5878492799212,60.85488356539977,0.6554469414491585,177,270.044741697417
+-86.13108968378917,162.4241139640204,0.5292754207396957,128,241.84006092916985
+159.29495951950042,-116.27347437988652,0.8288823944371662,183,220.7792097264438
+-36.66040029336299,-142.26414814059947,0.6029426584702207,166,275.31639645662716
+-138.64565345006153,-41.329380443443476,0.5364305149652323,154,287.0828480180349
+
+### results/PGC028923_offsets_outer.csv
+cx_kpc,cy_kpc,covfrac,n,ncorr
+
+### results/PGC028923_outer_bins.csv
+target,bin_kpc,lo,hi,n,covfrac,A_cov,A_geom,n_ctrl,A_ctrl,expected,excess,sigma,nsig
+PGC028923,35-70,35,70,275,1.0,636035.2782138052,636035.2782138052,0,0.0,,,,
+PGC028923,70-120,70,120,610,0.8322035218949665,1368286.4180953056,1644172.8280356866,0,0.0,,,,
+PGC028923,120-180,120,180,778,0.6352694709168584,1979038.9943281997,3115274.8320676167,0,0.0,,,,
+PGC028923,180-250,180,250,371,0.21004274554119787,1094203.358509477,5209431.802513072,0,0.0,,,,
+PGC028923,250-300,250,300,2,0.006335754640839387,30154.69260033168,4759447.660103306,0,0.0,,,,
+PGC028923,35-120,35,120,885,0.8791255051638976,2004589.1032853988,2280208.1062494917,0,0.0,,,,
+PGC028923,35-250,35,250,2034,0.47881519561702024,5077794.326132424,10604914.74083018,0,0.0,,,,
+
+### RULES.md
+# muse_gc_outer RULES - frozen 2026-12-12 (before any outer-region GC counts in this search)
+
+Outer globular-cluster (GC) excess at 35-250 kpc around the four wave-2
+muse_gc targets, beyond the parent aperture. Parent (read-only audit,
+work/muse_gc/RULES.md + HANDOFF.md + results/summary_all.csv + limits.csv,
+2026-12-12): primary aperture 2-35 kpc, bins 2-5/5-10/10-20/20-35 kpc,
+0-2 kpc reported separately and never used for a pass; Background A was the
+50-90 kpc annulus (now inside the outer signal region, so it cannot serve
+as background here); Background B offset centres for the 2-35 kpc aperture;
+Controls C (colour permutation diagnostic) and D (magnitude sidebands).
+Parent sample build radius: max(90-kpc angle, 55 arcmin), capped at
+75 arcmin. For NGC 1433 that is 55 arcmin = 144 kpc, i.e. the parent
+matched sample does NOT reach 250 kpc; the other three targets reach
+250 kpc inside 55 arcmin. This search therefore rebuilds/extended matched
+samples with the identical builder logic and cuts (code copied from
+code/muse_gc/01_build_sample.py, build radius changed only, see section 4).
+No outer-region (r >= 35 kpc) GC-box count for this search had been
+computed or inspected when this file was frozen; the parent 50-90 kpc
+annulus aggregate counts were already published in the parent summary and
+are cited only as the parent boundary, not as outer results.
+
+Skydex index check (match.py as-is, no rebuild; index at
+work/skydex_index/, checked 2026-12-12 before counting): no outer-GC
+entry for these targets; the parent entry
+roman-globular-cluster-search-limits (PR 739) is the inner-aperture search
+this extends. Folders only: code/muse_gc_outer/, work/muse_gc_outer/,
+skydex/muse_gc_outer/. No git/PRs/submissions; read-only public queries.
+
+## 1. Targets, distances, magnitude windows (identical to parent)
+
+| target | prog | ra, dec (J2000) | dist Mpc (method, parent host table) | M_B | DM | GCLF peak F158 | primary window |
+|---|---|---|---|---|---|---|---|
+| NGC 1433 | 1089 | 55.506354, -47.222014 | 9.04 (NED-D) | -19.06 | 29.78 | 21.28 | 19.78-22.78 |
+| NGC 3213 | 1020 | 155.322197, 19.651721 | 21.984 (CF3-Z) | -17.73 | 31.71 | 23.21 | 21.71-24.71 |
+| NGC 7145 | 1020 | 328.334196, -47.882563 | 23.60 (NED-D) | -20.04 | 31.86 | 23.36 | 21.86-24.86 |
+| PGC 028923 | 1049 | 150.043203, 2.155949 | 27.79 (CF3-Z) | -17.59 | 32.22 | 23.72 | 22.22-25.22 |
+
+Peak = DM + M_F158,peak(-8.5); primary window peak +-1.5 mag (GCLF fraction
+0.789 for sigma=1.2 mag), exactly as parent. Distances/identity caveats
+inherited unchanged: PGC 028923 is CF3-Z only with no SIMBAD name
+confirmation in the parent check; +-10% distance error shifts the window
+by +-0.21 mag (parent section 1). NOTE: NGC 1433 here is the 1089 galaxy
+at 9.04 Mpc, NOT Abell 3128 (z~0.06, compactgal notes); no cluster
+distance is used anywhere in this search.
+Visit/filter sets identical to parent section 1 (one set per target:
+NGC1433 1089 epoch 05033; NGC3213 1020 visit 03002; NGC7145 1020 visits
+05017/05018/05037/05038/05057/05058/05077; PGC028923 1049 epoch 01001
+F062+F158 only).
+
+## 2. Matched point-source sample and GC box (identical to parent)
+
+Family-L cells, 100 px unique-area inset, F158 seeds matched within
+0.35 arcsec, aper02 fluxes (AB = 31.4 - 2.5 log10(nJy)). Point-like cuts
+UNCHANGED from parent section 2: S/N(aper02) >= 8 F158 and >= 5 F062;
+fluxfrac_radius_50 <= 0.22 arcsec F158 and <= 0.20 F062; |sharpness| <= 2.0
+F158; ellipticity <= 0.5 F158; is_extended == False F158;
+nn_distance >= 0.8 arcsec F158. Image/psf flags recorded, NOT used as cuts.
+GC box (primary): 0.7 <= F062-F158 <= 2.8 AND F158 mag in the section-1
+primary window. No other cut is added, removed, or re-tuned in this
+search; if the extended build calibration contradicts the parent
+bright-star loci, a dated amendment is written before outer counts.
+
+## 3. Radial design: signal, background, controls (frozen before counts)
+
+Physical radii at the section-1 distances; arcsec/kpc = 206265/(dist_kpc):
+NGC1433 22.82, NGC3213 9.38, NGC7145 8.74, PGC028923 7.42.
+- Signal (primary outer aperture): 35-250 kpc, coverage-corrected.
+  Sub-bins reported: 35-70, 70-120, 120-180, 180-250 kpc; also the
+  combined 35-120 kpc (best-covered core of the outer region).
+- Buffer: 250-300 kpc is reported for profile context only; it is in
+  neither signal nor background.
+- Background A-prime (primary control): 300-450 kpc annulus around the
+  same centre, scaled by covered area ratio (section 4). Same-area,
+  same-field annulus, as in the parent design but relocated outside the
+  signal region.
+- Background B-prime (offset centres, secondary): annulus 35-120 kpc
+  around offset centres: RNG seed 20261212, displacement 370-600 kpc at
+  uniform azimuth from the target, kept only if (a) covered fraction of
+  the 35-120 kpc annulus >= 0.8 (section 4 grid) and (b) centre distance
+  from target > 370 kpc (so the offset annulus does not overlap the
+  target 35-250 kpc signal annulus by construction: 370-120=250);
+  max 300 tries, first 12 kept in RNG order. Counts coverage-corrected
+  to the full annulus area. If fewer than 8 usable centres, B-prime is
+  reported as FAILED for that target (not a pass), exactly as the parent
+  reported the NGC 1433 offset failure.
+- Control C (diagnostic only, as in parent): 50 colour permutations
+  (seed 20261212) of F062-F158 among point sources at r < 450 kpc;
+  GC-box count in 35-250 kpc recomputed. Diagnostic only, never a pass.
+- Control D (magnitude sidebands): adjacent 1.5-mag windows
+  (peak-3.0 to peak-1.5 and peak+1.5 to peak+3.0), same colour/cuts,
+  excess in 35-250 kpc vs Background A-prime. Reported per target.
+Per-bin and per-aperture errors: Poisson,
+sigma^2 = N_in + N_ctrl*(A_in/A_ctrl)^2 (covered areas), as in parent.
+
+## 4. Coverage areas and searched radius (frozen method)
+
+Coverage proxy identical in spirit to parent section 4: a grid point is
+covered if >= 2 F158 catalogue sources (all radii in the build) lie
+within 20 arcsec. Grid step = max(8 arcsec, 1 kpc angle) so the relative
+resolution matches the parent (~1-2 kpc); one grid to the largest needed
+radius per target, binned simultaneously. Covered fractions are reported
+for every signal bin, the 35-250 and 35-120 apertures, and the
+300-450 kpc control annulus. The searched radius per target is stated
+honestly as the largest bin with covered fraction >= 0.5; bins below
+that coverage are still tabulated but flagged low-coverage and excluded
+from any pass claim. Extended build radius = 450-kpc angle + 6 arcmin
+(no 75-arcmin cap), family-L cells with cached catalogues only;
+if the programme footprint/cache does not extend there, the covered
+fraction says so.
+
+## 5. Pass/fail (frozen)
+
+A credible OUTER GC system around a target requires ALL of:
+(i) 35-250 kpc excess over A-prime >= 5 sigma (Poisson, section 3);
+(ii) peak+-1.0 mag excess in 35-250 kpc >= 3 sigma over A-prime;
+(iii) B-prime: real coverage-corrected 35-120 kpc count exceeds
+      mean + 3 sd of the offset distribution (requires >= 8 offsets;
+      otherwise this criterion FAILS as not established).
+If any criterion fails, the outcome is a stated limit, not a candidate
+list. No individual GC candidate is claimed from counts alone in any
+case; individual box members are tabulated for provenance only. If (i)-
+(iii) all passed, the top box members by closeness to the GCLF peak
+would be pixel-checked in L3 F158/F062 and latent-tested before any
+claim (parent section 5 procedure); that branch is not expected and
+no pixel claim is made without it.
+
+## 6. Sensitivity and S_N-style limits (frozen formula, parent section 6)
+
+Catalogue-level injection recovery in the +-1.5 mag window is inherited
+from the parent (20000 injected/target): NGC1433 0.999, NGC3213 0.993,
+NGC7145 0.944, PGC028923 0.702. It measures field completeness of a
+catalogued point source; the outer annuli lie on field sky, not on the
+bright galaxy body, so the parent inner-galaxy point-cut caveat (losses
+inside 2-10 kpc, parent diagnostic: e.g. NGC7145 r50 pass 2.8% inner vs
+56.1% annulus) does NOT apply at 35-250 kpc - stated explicitly:
+outer limits apply to GCs at 35-250 kpc passing the point cuts as
+catalogued in the field, with the inherited point-source completeness
+caveats (S/N, r50, sharpness, ellipticity, nn_distance cuts and the
++-0.7 mag GCLF-peak uncertainty, factor ~2 for the far targets).
+95% limit per target: N_GC(35-250) < (max(excess,0) + 1.645*sigma_cons)
+ / (recovery_window x coverage_35_250 x 0.789), sigma_cons = larger of
+Poisson sigma and (if >= 8 offsets) the offset sd scaled to the
+35-250 aperture by area ratio sqrt(A_signal/A_B-aperture)... reported
+both ways; S_N(35-250) = N x 10^{0.4(M_B+15)} with parent M_B values as
+M_V proxy (parent convention, stated). Also reported: the limit inside
+the actually covered area only (no coverage extrapolation), and the
+35-120 kpc limit. A limit is quoted only with its covered fraction;
+if coverage_35_250 < 0.3 the extrapolated limit is flagged as
+coverage-dominated and the covered-area limit is the headline.
+
+## 7. Sequence
+
+01_build_outer.py (extended build + calibration prints, no outer counts)
+-> 02_analyse_outer.py (all section-3 counts/controls) -> 03_limits_fig.py
+(limits table + radial-profile figure) -> draft staging + offline
+validator. Amendments appended below with date and reason BEFORE any
+count they affect.
+
+Amendments: none at freeze time.
+Clarification 2026-12-12 (before any outer count; replaces the sigma_cons
+wording in section 6): sigma_cons for the 35-250 kpc limit =
+max(Poisson sigma, offset_sd_Bprime * sqrt(A_35_250/A_35_120) in covered
+areas) if >= 8 B-prime offsets exist, else the Poisson sigma with the
+offset failure stated; for the 35-120 kpc limit sigma_cons =
+max(Poisson sigma, offset_sd_Bprime) when available.
+
+## Amendment A1 - 2026-12-12 (coverage-driven, before any valid outer excess)
+
+Trigger (coverage metadata only): the first analyse pass found the
+300-450 kpc control annulus essentially uncovered for NGC 1433
+(covered fraction 0.000, control count 0) and NGC 3213 (0.003);
+the chain was stopped at that point, before any valid A-prime excess
+existed (all NGC 1433 A-prime excesses were NaN). Reason: the 1020
+targets sit in single/few WFI pointings (field radius about 90 kpc at
+their distances), so a 300-450 kpc annulus around the same centre is
+largely outside the footprint. This is a geometry fact from the
+coverage grid; no excess value informed the choice below.
+
+Fallback control A2 (applied mechanically per target: used as the
+primary control iff A-prime covered fraction < 0.10 or control count
+< 20; otherwise A-prime remains primary and A2 is reported alongside):
+signal = 35-70 kpc bin; control = adjacent 70-120 kpc annulus around
+the same centre, scaled by covered area (parent-style adjacent annulus;
+contamination caveat: if a real GC halo extends past 70 kpc the A2
+control contains some signal, biasing the excess low - stated in the
+draft). B-prime fallback for A2 targets: offset centres displaced
+140-220 kpc, annulus 35-70 kpc, coverage >= 0.5, seed 20261212, max
+150 tries, first 12 kept, >= 8 required for criterion (iii); if fewer,
+criterion (iii) fails as not established. Pass thresholds unchanged
+(5 sigma primary, 3 sigma peak+-1 mag on the same signal/control pair,
+offset mean+3 sd). Limits: fallback headline is the covered-area
+35-70 kpc limit (no extrapolation); extrapolated value also tabulated.
+Searched radius definition unchanged. The 35-250 kpc / A-prime results
+are still reported per target where coverage allows, as a secondary
+extent test, with covered fractions stated.
+
+### sample/NGC1433_calibration.txt
+CALIBRATION NGC1433 (bright-star morphology, computed before radial counts)
+bright sample n=2387
+ r50_158: median=0.1352 p16=0.1291 p84=0.5888 p95=0.9481 (units as catalogue)
+ sharpness_158: median=0.479 p16=0.394 p84=0.554 p5=0.301 p95=0.619
+ ellipticity_158: median=0.073 p84=0.306 p95=0.510
+ is_extended frac_158=0.368
+ r50_062: median=0.1042 p16=0.0976 p84=0.5306 p95=0.9195 (units as catalogue)
+ sharpness_062: median=0.511 p16=0.408 p84=0.612 p5=0.296 p95=0.695
+ ellipticity_062: median=0.054 p84=0.304 p95=0.521
+ is_extended frac_062=0.340
+ r50_106: median=0.1164 p16=0.1112 p84=0.5519 p95=0.9108 (units as catalogue)
+ sharpness_106: median=0.510 p16=0.407 p84=0.596 p5=0.311 p95=0.657
+ ellipticity_106: median=0.058 p84=0.293 p95=0.493
+ is_extended frac_106=0.357
+ r50_129: median=0.1242 p16=0.1186 p84=0.5467 p95=0.8952 (units as catalogue)
+ sharpness_129: median=0.501 p16=0.408 p84=0.583 p5=0.304 p95=0.646
+ ellipticity_129: median=0.063 p84=0.286 p95=0.470
+ is_extended frac_129=0.351
+ r50_184: median=0.1654 p16=0.1547 p84=0.5637 p95=0.9005 (units as catalogue)
+ sharpness_184: median=0.471 p16=0.393 p84=0.548 p5=0.317 p95=0.611
+ ellipticity_184: median=0.082 p84=0.272 p95=0.443
+ is_extended frac_184=0.344
+ err_vs_flux_158 (lo,hi,n,median_err_nJy): [(np.float64(0.0), np.float64(10.0), 36, 12.848094940185547), (np.float64(10.0), np.float64(30.0), 167, 11.825937271118164), (np.float64(30.0), np.float64(100.0), 53838, 12.57908296585083), (np.float64(100.0), np.float64(300.0), 114557, 14.562691688537598), (np.float64(300.0), np.float64(1000.0), 59144, 15.76152753829956), (np.float64(1000.0), np.float64(3000.0), 16768, 20.763309478759766), (np.float64(3000.0), np.float64(10000.0), 7194, 30.368593215942383), (np.float64(10000.0), np.float64(1000000000.0), 3820, 71.88745498657227)]
+ err_vs_flux_062 (lo,hi,n,median_err_nJy): [(np.float64(10.0), np.float64(30.0), 25, 18.767045974731445), (np.float64(30.0), np.float64(100.0), 8903, 16.339977264404297), (np.float64(100.0), np.float64(300.0), 45304, 20.204920768737793), (np.float64(300.0), np.float64(1000.0), 15426, 23.726386070251465), (np.float64(1000.0), np.float64(3000.0), 3679, 31.1938533782959), (np.float64(3000.0), np.float64(10000.0), 1471, 47.184669494628906), (np.float64(10000.0), np.float64(1000000000.0), 1466, 171.11595153808594)]
+
+### sample/NGC3213_calibration.txt
+CALIBRATION NGC3213 (bright-star morphology, computed before radial counts)
+bright sample n=2137
+ r50_158: median=0.1637 p16=0.1297 p84=0.7379 p95=1.1651 (units as catalogue)
+ sharpness_158: median=0.474 p16=0.362 p84=0.581 p5=0.201 p95=0.684
+ ellipticity_158: median=0.087 p84=0.392 p95=0.574
+ is_extended frac_158=0.481
+ r50_062: median=0.1073 p16=0.0995 p84=0.7065 p95=1.1201 (units as catalogue)
+ sharpness_062: median=0.506 p16=0.387 p84=0.619 p5=0.268 p95=0.704
+ ellipticity_062: median=0.069 p84=0.388 p95=0.563
+ is_extended frac_062=0.439
+ r50_106: median=0.1249 p16=0.1116 p84=0.6801 p95=1.0705 (units as catalogue)
+ sharpness_106: median=0.494 p16=0.365 p84=0.612 p5=0.224 p95=0.719
+ ellipticity_106: median=0.075 p84=0.374 p95=0.564
+ is_extended frac_106=0.463
+ r50_129: median=0.1345 p16=0.1196 p84=0.6823 p95=1.0339 (units as catalogue)
+ sharpness_129: median=0.494 p16=0.373 p84=0.605 p5=0.241 p95=0.695
+ ellipticity_129: median=0.080 p84=0.367 p95=0.543
+ is_extended frac_129=0.463
+ r50_184: median=0.1780 p16=0.1565 p84=0.6990 p95=1.0645 (units as catalogue)
+ sharpness_184: median=0.469 p16=0.368 p84=0.562 p5=0.255 p95=0.642
+ ellipticity_184: median=0.097 p84=0.324 p95=0.503
+ is_extended frac_184=0.451
+ err_vs_flux_158 (lo,hi,n,median_err_nJy): [(np.float64(10.0), np.float64(30.0), 97, 13.120206832885742), (np.float64(30.0), np.float64(100.0), 34292, 13.644493579864502), (np.float64(100.0), np.float64(300.0), 85163, 18.778284072875977), (np.float64(300.0), np.float64(1000.0), 41695, 19.59650421142578), (np.float64(1000.0), np.float64(3000.0), 13809, 21.603694915771484), (np.float64(3000.0), np.float64(10000.0), 6004, 28.076476097106934), (np.float64(10000.0), np.float64(1000000000.0), 3278, 61.5184440612793)]
+ err_vs_flux_062 (lo,hi,n,median_err_nJy): [(np.float64(0.0), np.float64(10.0), 32, 13.896368503570557), (np.float64(10.0), np.float64(30.0), 378, 10.261544704437256), (np.float64(30.0), np.float64(100.0), 41998, 10.616054058074951), (np.float64(100.0), np.float64(300.0), 48928, 14.418426036834717), (np.float64(300.0), np.float64(1000.0), 14053, 15.231075286865234), (np.float64(1000.0), np.float64(3000.0), 3624, 17.748533248901367), (np.float64(3000.0), np.float64(10000.0), 1416, 24.583410263061523), (np.float64(10000.0), np.float64(1000000000.0), 1309, 60.94761276245117)]
+
+### sample/NGC7145_calibration.txt
+CALIBRATION NGC7145 (bright-star morphology, computed before radial counts)
+bright sample n=3612
+ r50_158: median=0.1317 p16=0.1262 p84=0.5223 p95=0.9097 (units as catalogue)
+ sharpness_158: median=0.481 p16=0.348 p84=0.614 p5=0.238 p95=0.703
+ ellipticity_158: median=0.052 p84=0.247 p95=0.495
+ is_extended frac_158=0.258
+ r50_062: median=0.1025 p16=0.0979 p84=0.3966 p95=0.8279 (units as catalogue)
+ sharpness_062: median=0.503 p16=0.364 p84=0.660 p5=0.250 p95=0.756
+ ellipticity_062: median=0.046 p84=0.198 p95=0.453
+ is_extended frac_062=0.222
+ r50_106: median=0.1133 p16=0.1082 p84=0.4229 p95=0.7794 (units as catalogue)
+ sharpness_106: median=0.502 p16=0.348 p84=0.650 p5=0.234 p95=0.743
+ ellipticity_106: median=0.048 p84=0.209 p95=0.440
+ is_extended frac_106=0.240
+ r50_129: median=0.1204 p16=0.1164 p84=0.4299 p95=0.7662 (units as catalogue)
+ sharpness_129: median=0.492 p16=0.358 p84=0.633 p5=0.230 p95=0.725
+ ellipticity_129: median=0.046 p84=0.203 p95=0.431
+ is_extended frac_129=0.233
+ r50_184: median=0.1583 p16=0.1510 p84=0.4533 p95=0.7991 (units as catalogue)
+ sharpness_184: median=0.469 p16=0.349 p84=0.603 p5=0.253 p95=0.687
+ ellipticity_184: median=0.065 p84=0.200 p95=0.406
+ is_extended frac_184=0.233
+ err_vs_flux_158 (lo,hi,n,median_err_nJy): [(np.float64(10.0), np.float64(30.0), 51, 17.618738174438477), (np.float64(30.0), np.float64(100.0), 5152, 21.688777923583984), (np.float64(100.0), np.float64(300.0), 100979, 30.467636108398438), (np.float64(300.0), np.float64(1000.0), 51628, 33.48651885986328), (np.float64(1000.0), np.float64(3000.0), 15891, 41.34540939331055), (np.float64(3000.0), np.float64(10000.0), 7460, 58.19650650024414), (np.float64(10000.0), np.float64(1000000000.0), 5363, 126.77558898925781)]
+ err_vs_flux_062 (lo,hi,n,median_err_nJy): [(np.float64(30.0), np.float64(100.0), 6242, 16.636411666870117), (np.float64(100.0), np.float64(300.0), 40223, 23.19256019592285), (np.float64(300.0), np.float64(1000.0), 14249, 26.450881958007812), (np.float64(1000.0), np.float64(3000.0), 4289, 34.298892974853516), (np.float64(3000.0), np.float64(10000.0), 2212, 51.431766510009766), (np.float64(10000.0), np.float64(1000000000.0), 2262, 132.57313537597656)]
+
+### sample/PGC028923_calibration.txt
+CALIBRATION PGC028923 (bright-star morphology, computed before radial counts)
+bright sample n=2386
+ r50_158: median=0.1327 p16=0.1264 p84=0.5725 p95=0.9516 (units as catalogue)
+ sharpness_158: median=0.481 p16=0.387 p84=0.567 p5=0.286 p95=0.631
+ ellipticity_158: median=0.054 p84=0.305 p95=0.496
+ is_extended frac_158=0.363
+ r50_062: median=0.1035 p16=0.0984 p84=0.5713 p95=0.9850 (units as catalogue)
+ sharpness_062: median=0.504 p16=0.396 p84=0.606 p5=0.282 p95=0.670
+ ellipticity_062: median=0.057 p84=0.298 p95=0.516
+ is_extended frac_062=0.353
+ err_vs_flux_158 (lo,hi,n,median_err_nJy): [(np.float64(30.0), np.float64(100.0), 140, 36.100433349609375), (np.float64(100.0), np.float64(300.0), 29700, 42.42481231689453), (np.float64(300.0), np.float64(1000.0), 50091, 54.20610046386719), (np.float64(1000.0), np.float64(3000.0), 13253, 58.573753356933594), (np.float64(3000.0), np.float64(10000.0), 6174, 71.83546829223633), (np.float64(10000.0), np.float64(1000000000.0), 3730, 144.69142150878906)]
+ err_vs_flux_062 (lo,hi,n,median_err_nJy): [(np.float64(30.0), np.float64(100.0), 235, 28.6135196685791), (np.float64(100.0), np.float64(300.0), 20480, 31.60836696624756), (np.float64(300.0), np.float64(1000.0), 15437, 41.83892059326172), (np.float64(1000.0), np.float64(3000.0), 3580, 47.49050712585449), (np.float64(3000.0), np.float64(10000.0), 1591, 60.56844711303711), (np.float64(10000.0), np.float64(1000000000.0), 1528, 160.18309020996094)]
+
