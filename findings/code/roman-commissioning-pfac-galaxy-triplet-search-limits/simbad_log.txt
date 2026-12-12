@@ -1,0 +1,162 @@
+control NGC6543 2026-12-12: [{'main_id': 'NGC  6543', 'ra': '269.63918316137', 'dec': '66.632986315', 'otype': 'PN'}]
+skydex_matches.csv---
+query,sep_arcsec,finding_id,origin,label,kind,discoverer,date,reported_to,source_file
+1405590,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,25,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1405590,3.49,roman-commissioning-pfac-galaxy-pair-search-limits,table,26,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1405608,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,26,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1405608,3.49,roman-commissioning-pfac-galaxy-pair-search-limits,table,25,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1405608,8.95,roman-commissioning-pfac-galaxy-pair-search-limits,table,29,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1405649,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,28,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1405654,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,29,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1405654,8.95,roman-commissioning-pfac-galaxy-pair-search-limits,table,26,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1721886,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,37,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1721886,4.03,roman-commissioning-pfac-galaxy-pair-search-limits,table,39,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1721913,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,38,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1721917,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,39,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+1721917,4.03,roman-commissioning-pfac-galaxy-pair-search-limits,table,37,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021695,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,8,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021695,3.25,roman-commissioning-pfac-galaxy-pair-search-limits,table,11,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021722,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,10,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021722,8.15,roman-commissioning-pfac-galaxy-pair-search-limits,table,13,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021735,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,11,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021735,3.25,roman-commissioning-pfac-galaxy-pair-search-limits,table,8,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021760,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,12,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021765,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,13,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2021765,8.15,roman-commissioning-pfac-galaxy-pair-search-limits,table,10,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177383,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,80,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177383,6.32,roman-commissioning-pfac-galaxy-pair-search-limits,table,81,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177383,8.5,roman-commissioning-pfac-galaxy-pair-search-limits,table,82,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177396,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,81,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177396,5.9,roman-commissioning-pfac-galaxy-pair-search-limits,table,82,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177396,6.32,roman-commissioning-pfac-galaxy-pair-search-limits,table,80,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177403,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,82,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177403,5.9,roman-commissioning-pfac-galaxy-pair-search-limits,table,81,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2177403,8.5,roman-commissioning-pfac-galaxy-pair-search-limits,table,80,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346050,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,18,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346050,7.6,roman-commissioning-pfac-galaxy-pair-search-limits,table,24,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346052,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,19,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346052,7.14,roman-commissioning-pfac-galaxy-pair-search-limits,table,16,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346060,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,20,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346060,3.27,roman-commissioning-pfac-galaxy-pair-search-limits,table,21,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346060,3.79,roman-commissioning-pfac-galaxy-pair-search-limits,table,24,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346062,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,21,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346062,3.27,roman-commissioning-pfac-galaxy-pair-search-limits,table,20,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346062,5.74,roman-commissioning-pfac-galaxy-pair-search-limits,table,24,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346064,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,22,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346064,8.81,roman-commissioning-pfac-galaxy-pair-search-limits,table,23,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346072,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,23,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346072,8.81,roman-commissioning-pfac-galaxy-pair-search-limits,table,22,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346088,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,24,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346088,3.79,roman-commissioning-pfac-galaxy-pair-search-limits,table,20,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346088,5.74,roman-commissioning-pfac-galaxy-pair-search-limits,table,21,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2346088,7.6,roman-commissioning-pfac-galaxy-pair-search-limits,table,18,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2661827,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,63,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2661827,0.0,roman-commissioning-pfac-photoz-validation-limits,table,39633513275723144,photometric-redshift-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-photoz-validation-limits/validation_train_photoz.csv
+2661827,5.17,roman-commissioning-pfac-galaxy-pair-search-limits,table,65,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2661831,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,64,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2661836,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,65,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2661836,5.17,roman-commissioning-pfac-galaxy-pair-search-limits,table,63,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+2661836,5.17,roman-commissioning-pfac-photoz-validation-limits,table,39633513275723144,photometric-redshift-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-photoz-validation-limits/validation_train_photoz.csv
+3063833,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,33,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063833,3.91,roman-commissioning-pfac-galaxy-pair-search-limits,table,35,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063833,4.82,roman-commissioning-pfac-galaxy-pair-search-limits,table,34,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063840,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,34,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063840,4.82,roman-commissioning-pfac-galaxy-pair-search-limits,table,33,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063840,8.17,roman-commissioning-pfac-galaxy-pair-search-limits,table,35,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063840,10.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,36,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063842,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,35,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063842,3.91,roman-commissioning-pfac-galaxy-pair-search-limits,table,33,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063842,8.17,roman-commissioning-pfac-galaxy-pair-search-limits,table,34,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063889,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,36,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+3063889,10.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,34,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+699645,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,15,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+699652,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,16,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+699652,7.14,roman-commissioning-pfac-galaxy-pair-search-limits,table,19,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+749264,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,103,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+749264,6.8,roman-commissioning-pfac-galaxy-pair-search-limits,table,106,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+749284,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,104,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+749284,7.32,roman-commissioning-pfac-galaxy-pair-search-limits,table,106,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+749322,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,106,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+749322,6.79,roman-commissioning-pfac-galaxy-pair-search-limits,table,103,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+749322,7.32,roman-commissioning-pfac-galaxy-pair-search-limits,table,104,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+904190,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,71,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+904190,5.67,roman-commissioning-pfac-galaxy-pair-search-limits,table,73,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+904203,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,72,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+904212,0.0,roman-commissioning-pfac-galaxy-pair-search-limits,table,73,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+904212,5.67,roman-commissioning-pfac-galaxy-pair-search-limits,table,71,galaxy-pair-search-limits,"@pmcao, Anna Cao, Alex Cao",2026-12-12,,findings/code/roman-commissioning-pfac-galaxy-pair-search-limits/pixel_verdicts_checked.csv
+
+2346060: []
+2346062: []
+2346088: []
+3063833: []
+3063840: []
+3063842: []
+2177383: []
+2177396: []
+2177403: []
+1405590: [{'main_id': '[SPD2011] 15168', 'ra': '262.1568', 'dec': '72.8923', 'otype': 'ClG'}]
+1405608: [{'main_id': '[SPD2011] 15168', 'ra': '262.1568', 'dec': '72.8923', 'otype': 'ClG'}]
+1405654: [{'main_id': '[SPD2011] 15168', 'ra': '262.1568', 'dec': '72.8923', 'otype': 'ClG'}]
+2346050: []
+749264: []
+749284: []
+749322: []
+3148575: [{'main_id': 'NVSS J174640+731420', 'ra': '266.6688333333333', 'dec': '73.23897222222223', 'otype': 'Rad'}]
+3148576: []
+3148647: []
+749252: []
+749257: []
+749305: []
+2346064: []
+2346072: []
+3063889: []
+749255: []
+3201769: []
+3201788: []
+3201790: []
+1721886: []
+1721913: []
+1721917: []
+3148606: [{'main_id': 'NVSS J174640+731420', 'ra': '266.6688333333333', 'dec': '73.23897222222223', 'otype': 'Rad'}]
+904190: []
+904203: []
+904212: []
+2661827: []
+2661831: []
+2661836: []
+1498890: []
+1498914: []
+3130560: []
+699645: []
+699652: []
+2346052: []
+1405649: []
+2021695: []
+2021735: []
+2021765: []
+803592: []
+803613: []
+803623: []
+1546658: []
+1546676: []
+1546691: []
+2244325: []
+2244334: []
+2244339: []
+1546680: []
+3148622: []
+749286: []
+737194: []
+737198: []
+737222: []
+2159887: []
+2159904: []
+2159906: []
+2021722: []
+2021760: []
+3148630: []
+1564993: []
+1565027: []
+1565045: []
+
+known-group suspect triples (sysidx): [3, 20]

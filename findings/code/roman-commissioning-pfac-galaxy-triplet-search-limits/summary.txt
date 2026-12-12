@@ -1,0 +1,8 @@
+P21 rawN=2431 dedupN=2267 dupgroups>1=161 spatialpairs<40dedup=1131 primarypairsdedup=353
+P21 triangles<40dedup=461 diag_min0.5-1.5=0 primary_triples(real)=44 isolated(real)=3 components>=3_with_triangle=20
+C1 randomised-z x200 mean=43.36 sd=1.07 max=44 excess=0.64 sigma=0.60 isolated_C1mean=2.93 sd=0.26
+C2a displaced300as x20 mean=6.15 sd=2.46 max=10 values=[7, 9, 2, 6, 4, 6, 2, 8, 8, 5, 3, 8, 7, 3, 4, 6, 10, 8, 8, 9] triangles_mean=92.0
+C3 sigma0.086 mean=33.13 sd=3.83; sigma0.093 mean=31.20 sd=4.19
+Approx 95% upper bound on excess over randomised-z (max(0,excess)+1.645*sqrt(real+C1sd^2)) = 11.69 triples
+P22 rawN=7722 dedupN=7223 triangles<40=6311 primary(real)=626 C1mean=622.78 C1sd=5.10 C1max=632 C2a_mean=165.25 C2a_max=217 isolated_real=24 C1isolatedmean=23.52
+Interpretation: C1 preserves positions/clustering and destroys z correlation; C2a destroys clustering too. Real~C1 means no detectable photo-z-consistent triplet excess beyond chance assembly from clustered pairs given NMAD=0.086 and concentrated z_phot. Real>>C2a reflects ordinary clustering, not physical triplets.

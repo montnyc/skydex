@@ -1,0 +1,17 @@
+check,value,expected,ok
+sample_rows,54088.0,54088,True
+photoz_rows,54088.0,54088,True
+sid_set_equal,1.0,1,True
+z_finite,54088.0,54088,True
+z_min,0.06664840178784018,~0.067,True
+z_max,0.46325640231629606,~0.463,True
+test_NMAD,0.085846235760194,0.086,True
+test_n,61.0,61,True
+test_m21_n,49.0,49,True
+D_out,0.9227792071881127,0.923,True
+sep_unit_ra,10.525381370018524,10.525,True
+sep_unit_dec,36.00000000001842,36.0,True
+tier_P21,2431.0,,True
+tier_P22,7722.0,,True
+tier_m21_all,3059.0,,True
+tier_S_validz,54088.0,,True
