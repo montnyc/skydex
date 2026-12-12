@@ -1,0 +1,1023 @@
+{
+ "felder": [
+  {
+   "name": "D00",
+   "ra": 176.04232,
+   "dec": -64.64093,
+   "radius_deg": 0.07,
+   "quellen": 430,
+   "auswertbar": 245,
+   "besuche": 22,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60498.05035719
+  },
+  {
+   "name": "D01",
+   "ra": 111.26771,
+   "dec": -22.23317,
+   "radius_deg": 0.07,
+   "quellen": 388,
+   "auswertbar": 187,
+   "besuche": 20,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60395.89846375
+  },
+  {
+   "name": "D02",
+   "ra": 262.33733,
+   "dec": -27.15701,
+   "radius_deg": 0.07,
+   "quellen": 440,
+   "auswertbar": 196,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60382.94525418
+  },
+  {
+   "name": "D03",
+   "ra": 278.22973,
+   "dec": -9.2907,
+   "radius_deg": 0.07,
+   "quellen": 409,
+   "auswertbar": 143,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60396.90112354
+  },
+  {
+   "name": "D04",
+   "ra": 290.53744,
+   "dec": 6.78457,
+   "radius_deg": 0.07,
+   "quellen": 418,
+   "auswertbar": 226,
+   "besuche": 20,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60413.35255301
+  },
+  {
+   "name": "D05",
+   "ra": 297.96655,
+   "dec": 26.94756,
+   "radius_deg": 0.07,
+   "quellen": 422,
+   "auswertbar": 136,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60426.70617545
+  },
+  {
+   "name": "D06",
+   "ra": 243.28875,
+   "dec": -46.41895,
+   "radius_deg": 0.07,
+   "quellen": 421,
+   "auswertbar": 246,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 1,
+   "mjd_letzter": 60368.40083017
+  },
+  {
+   "name": "D07",
+   "ra": 11.16851,
+   "dec": 59.24092,
+   "radius_deg": 0.07,
+   "quellen": 419,
+   "auswertbar": 201,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60318.61379222
+  },
+  {
+   "name": "D08",
+   "ra": 12.35926,
+   "dec": 60.75751,
+   "radius_deg": 0.07,
+   "quellen": 488,
+   "auswertbar": 159,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60320.54907684
+  },
+  {
+   "name": "D09",
+   "ra": 264.55533,
+   "dec": -33.10303,
+   "radius_deg": 0.07,
+   "quellen": 461,
+   "auswertbar": 148,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60384.94089656
+  },
+  {
+   "name": "D10",
+   "ra": 297.36873,
+   "dec": 21.27076,
+   "radius_deg": 0.07,
+   "quellen": 437,
+   "auswertbar": 191,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60424.13974155
+  },
+  {
+   "name": "D11",
+   "ra": 175.12002,
+   "dec": -63.94693,
+   "radius_deg": 0.07,
+   "quellen": 394,
+   "auswertbar": 151,
+   "besuche": 22,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60496.77341323
+  },
+  {
+   "name": "H00",
+   "ra": 295.87016,
+   "dec": 77.79308,
+   "radius_deg": 0.25,
+   "quellen": 4133,
+   "auswertbar": 1132,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60344.22033646
+  },
+  {
+   "name": "H01",
+   "ra": 210.73479,
+   "dec": -48.63365,
+   "radius_deg": 0.25,
+   "quellen": 5041,
+   "auswertbar": 2273,
+   "besuche": 22,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60509.66918061
+  },
+  {
+   "name": "H02",
+   "ra": 104.37784,
+   "dec": 34.20675,
+   "radius_deg": 0.25,
+   "quellen": 2848,
+   "auswertbar": 1010,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60378.98809582
+  },
+  {
+   "name": "H03",
+   "ra": 3.05165,
+   "dec": -45.86774,
+   "radius_deg": 0.25,
+   "quellen": 2131,
+   "auswertbar": 461,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60459.86504334
+  },
+  {
+   "name": "H04",
+   "ra": 320.21609,
+   "dec": -37.82115,
+   "radius_deg": 0.25,
+   "quellen": 2196,
+   "auswertbar": 588,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60429.92750858
+  },
+  {
+   "name": "H05",
+   "ra": 298.538,
+   "dec": -59.67197,
+   "radius_deg": 0.25,
+   "quellen": 3297,
+   "auswertbar": 1064,
+   "besuche": 20,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60408.35237806
+  },
+  {
+   "name": "H06",
+   "ra": 185.58231,
+   "dec": -10.72253,
+   "radius_deg": 0.25,
+   "quellen": 1876,
+   "auswertbar": 396,
+   "besuche": 22,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60468.20873307
+  },
+  {
+   "name": "H07",
+   "ra": 149.42028,
+   "dec": 45.63616,
+   "radius_deg": 0.25,
+   "quellen": 2333,
+   "auswertbar": 487,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60411.46769632
+  },
+  {
+   "name": "H08",
+   "ra": 265.54418,
+   "dec": 55.85887,
+   "radius_deg": 0.25,
+   "quellen": 3306,
+   "auswertbar": 1011,
+   "besuche": 21,
+   "kand": 2,
+   "auft": 0,
+   "mjd_letzter": 60376.88014144
+  },
+  {
+   "name": "H09",
+   "ra": 326.0379,
+   "dec": -3.0249,
+   "radius_deg": 0.25,
+   "quellen": 2450,
+   "auswertbar": 634,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60447.8141585
+  },
+  {
+   "name": "H10",
+   "ra": 32.07903,
+   "dec": -75.27849,
+   "radius_deg": 0.25,
+   "quellen": 3203,
+   "auswertbar": 874,
+   "besuche": 21,
+   "kand": 2,
+   "auft": 0,
+   "mjd_letzter": 60428.90944122
+  },
+  {
+   "name": "H11",
+   "ra": 349.52748,
+   "dec": -55.38312,
+   "radius_deg": 0.25,
+   "quellen": 2266,
+   "auswertbar": 587,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60443.72253563
+  },
+  {
+   "name": "H12",
+   "ra": 144.56199,
+   "dec": 58.28503,
+   "radius_deg": 0.25,
+   "quellen": 2614,
+   "auswertbar": 549,
+   "besuche": 20,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60402.47203568
+  },
+  {
+   "name": "H13",
+   "ra": 27.79823,
+   "dec": -85.75952,
+   "radius_deg": 0.25,
+   "quellen": 3458,
+   "auswertbar": 1098,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60398.71581807
+  },
+  {
+   "name": "H14",
+   "ra": 329.42666,
+   "dec": -35.21884,
+   "radius_deg": 0.25,
+   "quellen": 2213,
+   "auswertbar": 480,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60440.12714899
+  },
+  {
+   "name": "H15",
+   "ra": 3.62668,
+   "dec": 3.62474,
+   "radius_deg": 0.25,
+   "quellen": 1842,
+   "auswertbar": 425,
+   "besuche": 22,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60486.08352804
+  },
+  {
+   "name": "H16",
+   "ra": 359.38344,
+   "dec": 6.28224,
+   "radius_deg": 0.25,
+   "quellen": 1720,
+   "auswertbar": 391,
+   "besuche": 22,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60483.39822763
+  },
+  {
+   "name": "H17",
+   "ra": 41.57273,
+   "dec": 19.47723,
+   "radius_deg": 0.25,
+   "quellen": 1856,
+   "auswertbar": 476,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60322.28303988
+  },
+  {
+   "name": "H18",
+   "ra": 313.69776,
+   "dec": -49.46858,
+   "radius_deg": 0.25,
+   "quellen": 2597,
+   "auswertbar": 768,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60420.94317557
+  },
+  {
+   "name": "H19",
+   "ra": 66.53032,
+   "dec": -11.94068,
+   "radius_deg": 0.25,
+   "quellen": 2499,
+   "auswertbar": 620,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60340.33270395
+  },
+  {
+   "name": "H20",
+   "ra": 194.95743,
+   "dec": 41.51909,
+   "radius_deg": 0.25,
+   "quellen": 2449,
+   "auswertbar": 532,
+   "besuche": 22,
+   "kand": 2,
+   "auft": 0,
+   "mjd_letzter": 60453.17267642
+  },
+  {
+   "name": "H21",
+   "ra": 325.52916,
+   "dec": 25.96706,
+   "radius_deg": 0.25,
+   "quellen": 3280,
+   "auswertbar": 1302,
+   "besuche": 21,
+   "kand": 2,
+   "auft": 0,
+   "mjd_letzter": 60458.6340681
+  },
+  {
+   "name": "H22",
+   "ra": 177.15989,
+   "dec": -11.71348,
+   "radius_deg": 0.25,
+   "quellen": 1784,
+   "auswertbar": 465,
+   "besuche": 22,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60461.29568495
+  },
+  {
+   "name": "H23",
+   "ra": 53.69857,
+   "dec": -20.32289,
+   "radius_deg": 0.25,
+   "quellen": 2156,
+   "auswertbar": 478,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60322.27552686
+  },
+  {
+   "name": "H24",
+   "ra": 172.63393,
+   "dec": -33.0368,
+   "radius_deg": 0.25,
+   "quellen": 2750,
+   "auswertbar": 810,
+   "besuche": 22,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60467.05326866
+  },
+  {
+   "name": "H25",
+   "ra": 359.91932,
+   "dec": -28.94848,
+   "radius_deg": 0.25,
+   "quellen": 1803,
+   "auswertbar": 404,
+   "besuche": 20,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60265.45409206
+  },
+  {
+   "name": "H26",
+   "ra": 308.64745,
+   "dec": -44.07668,
+   "radius_deg": 0.25,
+   "quellen": 2886,
+   "auswertbar": 805,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60419.14362838
+  },
+  {
+   "name": "H27",
+   "ra": 89.27125,
+   "dec": 70.20507,
+   "radius_deg": 0.25,
+   "quellen": 3052,
+   "auswertbar": 1096,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60367.72886678
+  },
+  {
+   "name": "H28",
+   "ra": 220.71668,
+   "dec": -87.18069,
+   "radius_deg": 0.25,
+   "quellen": 4289,
+   "auswertbar": 1348,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60384.69360612
+  },
+  {
+   "name": "H29",
+   "ra": 227.22685,
+   "dec": 26.58106,
+   "radius_deg": 0.25,
+   "quellen": 2468,
+   "auswertbar": 607,
+   "besuche": 22,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60495.32354414
+  },
+  {
+   "name": "H30",
+   "ra": 14.58828,
+   "dec": -41.70382,
+   "radius_deg": 0.25,
+   "quellen": 1965,
+   "auswertbar": 411,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60474.71162519
+  },
+  {
+   "name": "H31",
+   "ra": 109.83839,
+   "dec": 45.23009,
+   "radius_deg": 0.25,
+   "quellen": 2469,
+   "auswertbar": 813,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60381.62947001
+  },
+  {
+   "name": "H32",
+   "ra": 254.44262,
+   "dec": -70.24084,
+   "radius_deg": 0.25,
+   "quellen": 4718,
+   "auswertbar": 2050,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60382.24527714
+  },
+  {
+   "name": "H33",
+   "ra": 293.52135,
+   "dec": -6.83347,
+   "radius_deg": 0.25,
+   "quellen": 5184,
+   "auswertbar": 2520,
+   "besuche": 20,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60414.12600356
+  },
+  {
+   "name": "H34",
+   "ra": 101.55503,
+   "dec": 34.93348,
+   "radius_deg": 0.25,
+   "quellen": 3195,
+   "auswertbar": 1118,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60376.80017296
+  },
+  {
+   "name": "H35",
+   "ra": 259.31931,
+   "dec": 22.31864,
+   "radius_deg": 0.25,
+   "quellen": 3105,
+   "auswertbar": 1055,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60376.50041947
+  },
+  {
+   "name": "H36",
+   "ra": 90.95848,
+   "dec": -14.19324,
+   "radius_deg": 0.25,
+   "quellen": 3069,
+   "auswertbar": 1138,
+   "besuche": 21,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60369.19427411
+  },
+  {
+   "name": "H37",
+   "ra": 228.02413,
+   "dec": -12.44846,
+   "radius_deg": 0.25,
+   "quellen": 2445,
+   "auswertbar": 648,
+   "besuche": 22,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60511.65348382
+  },
+  {
+   "name": "H38",
+   "ra": 142.32089,
+   "dec": 12.10229,
+   "radius_deg": 0.25,
+   "quellen": 2132,
+   "auswertbar": 565,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60419.87735635
+  },
+  {
+   "name": "H39",
+   "ra": 82.65882,
+   "dec": 6.54243,
+   "radius_deg": 0.25,
+   "quellen": 3358,
+   "auswertbar": 1257,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60361.08461756
+  },
+  {
+   "name": "M00",
+   "ra": 280.88189,
+   "dec": 8.53864,
+   "radius_deg": 0.15,
+   "quellen": 2007,
+   "auswertbar": 1160,
+   "besuche": 20,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60403.13355679
+  },
+  {
+   "name": "M01",
+   "ra": 106.89847,
+   "dec": -28.74175,
+   "radius_deg": 0.15,
+   "quellen": 1658,
+   "auswertbar": 672,
+   "besuche": 20,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60392.42429972
+  },
+  {
+   "name": "M02",
+   "ra": 284.70262,
+   "dec": 14.89366,
+   "radius_deg": 0.15,
+   "quellen": 1965,
+   "auswertbar": 982,
+   "besuche": 20,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60408.53141566
+  },
+  {
+   "name": "M03",
+   "ra": 276.52695,
+   "dec": -23.60895,
+   "radius_deg": 0.15,
+   "quellen": 2046,
+   "auswertbar": 1193,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60394.65246111
+  },
+  {
+   "name": "M04",
+   "ra": 151.60276,
+   "dec": -68.05812,
+   "radius_deg": 0.15,
+   "quellen": 2050,
+   "auswertbar": 895,
+   "besuche": 22,
+   "kand": 1,
+   "auft": 0,
+   "mjd_letzter": 60492.68472229
+  },
+  {
+   "name": "M05",
+   "ra": 38.79993,
+   "dec": 66.14963,
+   "radius_deg": 0.15,
+   "quellen": 1835,
+   "auswertbar": 838,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60340.41139847
+  },
+  {
+   "name": "M06",
+   "ra": 121.91302,
+   "dec": -50.92863,
+   "radius_deg": 0.15,
+   "quellen": 1832,
+   "auswertbar": 728,
+   "besuche": 21,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60429.81506929
+  },
+  {
+   "name": "M07",
+   "ra": 104.87503,
+   "dec": -25.91379,
+   "radius_deg": 0.15,
+   "quellen": 1588,
+   "auswertbar": 650,
+   "besuche": 20,
+   "kand": 0,
+   "auft": 0,
+   "mjd_letzter": 60387.02134615
+  }
+ ],
+ "injektion": null,
+ "null": null,
+ "summe": {
+  "felder": 60,
+  "flaeche_deg2": 8.6,
+  "quellen": 132544,
+  "auswertbar_W1W2": 44093,
+  "rohkandidaten": 28,
+  "null_permutation_je_lauf": 1.0,
+  "null_bandverschiebung_je_lauf": 1.33
+ },
+ "injektion_amp": [
+  {
+   "kind": "dunkel",
+   "amp": 0.1,
+   "mean": 0.0,
+   "size": 431
+  },
+  {
+   "kind": "dunkel",
+   "amp": 0.15,
+   "mean": 0.003,
+   "size": 390
+  },
+  {
+   "kind": "dunkel",
+   "amp": 0.2,
+   "mean": 0.003,
+   "size": 386
+  },
+  {
+   "kind": "dunkel",
+   "amp": 0.3,
+   "mean": 0.189,
+   "size": 417
+  },
+  {
+   "kind": "dunkel",
+   "amp": 0.5,
+   "mean": 0.347,
+   "size": 380
+  },
+  {
+   "kind": "dunkel",
+   "amp": 1.0,
+   "mean": 0.511,
+   "size": 438
+  },
+  {
+   "kind": "hell",
+   "amp": 0.1,
+   "mean": 0.002,
+   "size": 420
+  },
+  {
+   "kind": "hell",
+   "amp": 0.15,
+   "mean": 0.0,
+   "size": 373
+  },
+  {
+   "kind": "hell",
+   "amp": 0.2,
+   "mean": 0.197,
+   "size": 401
+  },
+  {
+   "kind": "hell",
+   "amp": 0.3,
+   "mean": 0.595,
+   "size": 410
+  },
+  {
+   "kind": "hell",
+   "amp": 0.5,
+   "mean": 0.924,
+   "size": 380
+  },
+  {
+   "kind": "hell",
+   "amp": 1.0,
+   "mean": 0.989,
+   "size": 374
+  }
+ ],
+ "injektion_mag_ampge0.5": [
+  {
+   "kind": "dunkel",
+   "w1": "(8.0, 12.0]",
+   "anteil": 0.922,
+   "n": 102
+  },
+  {
+   "kind": "dunkel",
+   "w1": "(12.0, 13.0]",
+   "anteil": 0.962,
+   "n": 79
+  },
+  {
+   "kind": "dunkel",
+   "w1": "(13.0, 14.0]",
+   "anteil": 0.867,
+   "n": 143
+  },
+  {
+   "kind": "dunkel",
+   "w1": "(14.0, 15.0]",
+   "anteil": 0.23,
+   "n": 252
+  },
+  {
+   "kind": "dunkel",
+   "w1": "(15.0, 15.5]",
+   "anteil": 0.014,
+   "n": 142
+  },
+  {
+   "kind": "dunkel",
+   "w1": "(15.5, 16.0]",
+   "anteil": 0.0,
+   "n": 86
+  },
+  {
+   "kind": "dunkel",
+   "w1": "(16.0, 17.0]",
+   "anteil": 0.0,
+   "n": 11
+  },
+  {
+   "kind": "hell",
+   "w1": "(8.0, 12.0]",
+   "anteil": 1.0,
+   "n": 102
+  },
+  {
+   "kind": "hell",
+   "w1": "(12.0, 13.0]",
+   "anteil": 1.0,
+   "n": 70
+  },
+  {
+   "kind": "hell",
+   "w1": "(13.0, 14.0]",
+   "anteil": 0.991,
+   "n": 114
+  },
+  {
+   "kind": "hell",
+   "w1": "(14.0, 15.0]",
+   "anteil": 0.995,
+   "n": 216
+  },
+  {
+   "kind": "hell",
+   "w1": "(15.0, 15.5]",
+   "anteil": 0.925,
+   "n": 160
+  },
+  {
+   "kind": "hell",
+   "w1": "(15.5, 16.0]",
+   "anteil": 0.807,
+   "n": 88
+  },
+  {
+   "kind": "hell",
+   "w1": "(16.0, 17.0]",
+   "anteil": 0.333,
+   "n": 3
+  }
+ ],
+ "positivkontrolle": [
+  {
+   "feld": "K00",
+   "objekt": "WTP17aakzqt",
+   "abstand_as": 0.82,
+   "w1": 14.301,
+   "gueltige_besuche_w1": 21,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K01",
+   "objekt": "WTP18aampwj",
+   "abstand_as": 0.19,
+   "w1": 11.903437499999999,
+   "gueltige_besuche_w1": 22,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K02",
+   "objekt": "WTP14adauec",
+   "abstand_as": 0.27,
+   "w1": 14.012,
+   "gueltige_besuche_w1": 21,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K03",
+   "objekt": "WTP15abwlqq",
+   "abstand_as": 0.18,
+   "w1": 15.636,
+   "gueltige_besuche_w1": 20,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K04",
+   "objekt": "WTP17aanbso",
+   "abstand_as": 0.19,
+   "w1": 14.5815,
+   "gueltige_besuche_w1": 21,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K05",
+   "objekt": "WTP14adbwvs",
+   "abstand_as": 1.01,
+   "w1": 12.808499999999999,
+   "gueltige_besuche_w1": 21,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K06",
+   "objekt": "WTP16aapkfo",
+   "abstand_as": 0.99,
+   "w1": 15.294,
+   "gueltige_besuche_w1": 21,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K07",
+   "objekt": "WTP17aaldjb",
+   "abstand_as": 0.35,
+   "w1": 12.7615,
+   "gueltige_besuche_w1": 22,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K08",
+   "objekt": "MIRONG_J152438.13+531458.7",
+   "abstand_as": 0.21,
+   "w1": 14.617750000000001,
+   "gueltige_besuche_w1": 22,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K09",
+   "objekt": "MIRONG_J153711.29+581420.2",
+   "abstand_as": 0.26,
+   "w1": 13.84,
+   "gueltige_besuche_w1": 22,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K10",
+   "objekt": "MIRONG_J115326.76+403719.1",
+   "abstand_as": 0.33,
+   "w1": 14.281500000000001,
+   "gueltige_besuche_w1": 21,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K11",
+   "objekt": "MIRONG_J012100.67+140517.3",
+   "abstand_as": 0.32,
+   "w1": 13.918375000000001,
+   "gueltige_besuche_w1": 22,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  },
+  {
+   "feld": "K12",
+   "objekt": "MIRONG_J105801.52+544437.0",
+   "abstand_as": 0.08,
+   "w1": 14.1805,
+   "gueltige_besuche_w1": 21,
+   "gefunden": true,
+   "kandidaten_im_feld": 2
+  },
+  {
+   "feld": "K13",
+   "objekt": "MIRONG_J010320.42+140149.8",
+   "abstand_as": 2.82,
+   "w1": 11.7645,
+   "gueltige_besuche_w1": 22,
+   "gefunden": true,
+   "kandidaten_im_feld": 1
+  }
+ ]
+}
