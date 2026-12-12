@@ -1,0 +1,374 @@
+### summary.txt
+real: n=2649 screen_pass=3 single_diag=218 maxSNR=142.00 p99SNR=50.34 maxdepth=0.846
+ passers: rid61772(P2.340,SNR142.0,d0.75,ndates3); rid78397(P1.564,SNR39.4,d0.22,ndates3); rid819559(P0.377,SNR105.4,d0.78,ndates3)
+scramble: n=2649 screen_pass=4 single_diag=192 maxSNR=136.88 p99SNR=42.81 maxdepth=0.874
+ passers: rid61772(P0.372,SNR136.9,d0.81,ndates4); rid72424(P0.496,SNR38.7,d0.25,ndates3); rid72429(P0.407,SNR40.7,d0.27,ndates3); rid99675(P0.743,SNR111.0,d0.57,ndates2)
+inverted: n=2649 screen_pass=0 single_diag=5 maxSNR=240.61 p99SNR=15.58 maxdepth=1.626
+
+INJECTION RECOVERY (BLS frozen screen):
+ P_inj  duty_inj  depth_inj   n  npass  nprec  nharm  pass_frac  prec_frac
+   0.8      0.02       0.15 150      0     57      8   0.000000   0.380000
+   0.8      0.02       0.30 150     19     44      7   0.126667   0.293333
+   0.8      0.02       0.50 150     23     52      2   0.153333   0.346667
+   0.8      0.05       0.15 150      0     67      9   0.000000   0.446667
+   0.8      0.05       0.30 150     31     59      6   0.206667   0.393333
+   0.8      0.05       0.50 150     42     62      8   0.280000   0.413333
+   0.8      0.12       0.15 150      0     76      5   0.000000   0.506667
+   0.8      0.12       0.30 150     72     65      4   0.480000   0.433333
+   0.8      0.12       0.50 150     69     67      5   0.460000   0.446667
+   1.7      0.05       0.30 150     31     12      7   0.206667   0.080000
+   1.7      0.05       0.50 150     28     20      6   0.186667   0.133333
+   3.5      0.02       0.15 150      0      0      2   0.000000   0.000000
+   3.5      0.02       0.30 150      6      3      5   0.040000   0.020000
+   3.5      0.02       0.50 150      9      2      4   0.060000   0.013333
+   3.5      0.05       0.15 150      0      2      8   0.000000   0.013333
+   3.5      0.05       0.30 150     12      4     15   0.080000   0.026667
+   3.5      0.05       0.50 150     17      2     11   0.113333   0.013333
+   3.5      0.12       0.15 150      0     15     12   0.000000   0.100000
+   3.5      0.12       0.30 150     29     11      9   0.193333   0.073333
+   3.5      0.12       0.50 150     37     16      9   0.246667   0.106667
+   9.0      0.05       0.30 150      5      2      1   0.033333   0.013333
+   9.0      0.05       0.50 150      9      3      2   0.060000   0.020000
+  12.0      0.02       0.15 150      0      0      0   0.000000   0.000000
+  12.0      0.02       0.30 150      3      0      1   0.020000   0.000000
+  12.0      0.02       0.50 150      3      0      1   0.020000   0.000000
+  12.0      0.05       0.15 150      0      1      4   0.000000   0.006667
+  12.0      0.05       0.30 150     14      2      7   0.093333   0.013333
+  12.0      0.05       0.50 150     17      0      3   0.113333   0.000000
+  12.0      0.12       0.15 150      0      4      9   0.000000   0.026667
+  12.0      0.12       0.30 150     31      2     10   0.206667   0.013333
+  12.0      0.12       0.50 150     36      7     12   0.240000   0.046667
+
+DIRECT COMPARISON vs deepvar sine (duty 0.05, depth 0.5/0.3):
+deepvar sine:
+ P_inj  A_inj   n  npass  nprec
+   1.7    0.3 150      5      6
+   1.7    0.5 150     50      2
+   3.5    0.3 150     13      0
+   3.5    0.5 150     53      0
+   9.0    0.3 150     19      0
+   9.0    0.5 150     55      0
+BLS P=1.7 duty=0.05 depth=0.3: pass 0.207 (31/150) precise 0.080 harmonic 0.047
+BLS P=1.7 duty=0.05 depth=0.5: pass 0.187 (28/150) precise 0.133 harmonic 0.040
+BLS P=3.5 duty=0.05 depth=0.15: pass 0.000 (0/150) precise 0.013 harmonic 0.053
+BLS P=3.5 duty=0.05 depth=0.3: pass 0.080 (12/150) precise 0.027 harmonic 0.100
+BLS P=3.5 duty=0.05 depth=0.5: pass 0.113 (17/150) precise 0.013 harmonic 0.073
+BLS P=9.0 duty=0.05 depth=0.3: pass 0.033 (5/150) precise 0.013 harmonic 0.007
+BLS P=9.0 duty=0.05 depth=0.5: pass 0.060 (9/150) precise 0.020 harmonic 0.013
+
+DIAGNOSTIC decomposition (post-hoc, not a cut): fraction passing SNR>=10+depth>=0.20+depth_snr>=10 only:
+ P_inj  duty_inj  depth_inj  snrdepth
+   0.8      0.02       0.15  0.006667
+   0.8      0.02       0.30  0.673333
+   0.8      0.02       0.50  0.746667
+   0.8      0.05       0.15  0.000000
+   0.8      0.05       0.30  0.833333
+   0.8      0.05       0.50  0.866667
+   0.8      0.12       0.15  0.000000
+   0.8      0.12       0.30  0.933333
+   0.8      0.12       0.50  0.953333
+   1.7      0.05       0.30  0.760000
+   1.7      0.05       0.50  0.820000
+   3.5      0.02       0.15  0.000000
+   3.5      0.02       0.30  0.346667
+   3.5      0.02       0.50  0.340000
+   3.5      0.05       0.15  0.000000
+   3.5      0.05       0.30  0.493333
+   3.5      0.05       0.50  0.473333
+   3.5      0.12       0.15  0.000000
+   3.5      0.12       0.30  0.766667
+   3.5      0.12       0.50  0.760000
+   9.0      0.05       0.30  0.393333
+   9.0      0.05       0.50  0.446667
+  12.0      0.02       0.15  0.000000
+  12.0      0.02       0.30  0.220000
+  12.0      0.02       0.50  0.226667
+  12.0      0.05       0.15  0.000000
+  12.0      0.05       0.30  0.466667
+  12.0      0.05       0.50  0.453333
+  12.0      0.12       0.15  0.000000
+  12.0      0.12       0.30  0.686667
+  12.0      0.12       0.50  0.733333
+
+95% LIMITS (0 claim-ready, Poisson <3.0 expected / (2649*eff_pass); eff_pass is the frozen-screen injection pass fraction, vetting assumed passed by a true eclipse):
+ P=0.8 duty=0.02 depth=0.15: eff_pass=0.000 eff_precise=0.380 fraction<inf% (pass-based)
+ P=0.8 duty=0.02 depth=0.3: eff_pass=0.127 eff_precise=0.293 fraction<0.894% (pass-based)
+ P=0.8 duty=0.02 depth=0.5: eff_pass=0.153 eff_precise=0.347 fraction<0.739% (pass-based)
+ P=0.8 duty=0.05 depth=0.15: eff_pass=0.000 eff_precise=0.447 fraction<inf% (pass-based)
+ P=0.8 duty=0.05 depth=0.3: eff_pass=0.207 eff_precise=0.393 fraction<0.548% (pass-based)
+ P=0.8 duty=0.05 depth=0.5: eff_pass=0.280 eff_precise=0.413 fraction<0.404% (pass-based)
+ P=0.8 duty=0.12 depth=0.15: eff_pass=0.000 eff_precise=0.507 fraction<inf% (pass-based)
+ P=0.8 duty=0.12 depth=0.3: eff_pass=0.480 eff_precise=0.433 fraction<0.236% (pass-based)
+ P=0.8 duty=0.12 depth=0.5: eff_pass=0.460 eff_precise=0.447 fraction<0.246% (pass-based)
+ P=1.7 duty=0.05 depth=0.3: eff_pass=0.207 eff_precise=0.080 fraction<0.548% (pass-based)
+ P=1.7 duty=0.05 depth=0.5: eff_pass=0.187 eff_precise=0.133 fraction<0.607% (pass-based)
+ P=3.5 duty=0.02 depth=0.15: eff_pass=0.000 eff_precise=0.000 fraction<inf% (pass-based)
+ P=3.5 duty=0.02 depth=0.3: eff_pass=0.040 eff_precise=0.020 fraction<2.831% (pass-based)
+ P=3.5 duty=0.02 depth=0.5: eff_pass=0.060 eff_precise=0.013 fraction<1.888% (pass-based)
+ P=3.5 duty=0.05 depth=0.15: eff_pass=0.000 eff_precise=0.013 fraction<inf% (pass-based)
+ P=3.5 duty=0.05 depth=0.3: eff_pass=0.080 eff_precise=0.027 fraction<1.416% (pass-based)
+ P=3.5 duty=0.05 depth=0.5: eff_pass=0.113 eff_precise=0.013 fraction<0.999% (pass-based)
+ P=3.5 duty=0.12 depth=0.15: eff_pass=0.000 eff_precise=0.100 fraction<inf% (pass-based)
+ P=3.5 duty=0.12 depth=0.3: eff_pass=0.193 eff_precise=0.073 fraction<0.586% (pass-based)
+ P=3.5 duty=0.12 depth=0.5: eff_pass=0.247 eff_precise=0.107 fraction<0.459% (pass-based)
+ P=9.0 duty=0.05 depth=0.3: eff_pass=0.033 eff_precise=0.013 fraction<3.398% (pass-based)
+ P=9.0 duty=0.05 depth=0.5: eff_pass=0.060 eff_precise=0.020 fraction<1.888% (pass-based)
+ P=12.0 duty=0.02 depth=0.15: eff_pass=0.000 eff_precise=0.000 fraction<inf% (pass-based)
+ P=12.0 duty=0.02 depth=0.3: eff_pass=0.020 eff_precise=0.000 fraction<5.663% (pass-based)
+ P=12.0 duty=0.02 depth=0.5: eff_pass=0.020 eff_precise=0.000 fraction<5.663% (pass-based)
+ P=12.0 duty=0.05 depth=0.15: eff_pass=0.000 eff_precise=0.007 fraction<inf% (pass-based)
+ P=12.0 duty=0.05 depth=0.3: eff_pass=0.093 eff_precise=0.013 fraction<1.213% (pass-based)
+ P=12.0 duty=0.05 depth=0.5: eff_pass=0.113 eff_precise=0.000 fraction<0.999% (pass-based)
+ P=12.0 duty=0.12 depth=0.15: eff_pass=0.000 eff_precise=0.027 fraction<inf% (pass-based)
+ P=12.0 duty=0.12 depth=0.3: eff_pass=0.207 eff_precise=0.013 fraction<0.548% (pass-based)
+ P=12.0 duty=0.12 depth=0.5: eff_pass=0.240 eff_precise=0.047 fraction<0.472% (pass-based)
+
+folded figure shows 3 curves (passer)
+
+### vet.csv
+rid,ra,dec,P_best,snr_pow,depth,p_scramble50,scramble_maxsnr,pixel_pass,pixel_note,latent_note,claim_ready
+61772,264.1427306127605,73.26974098720551,2.339646180347374,142.00413549571053,0.7501431530452378,0.0196078431372549,140.70381007559675,0,pixel in/out dip fraction=-0.411 vs catalogue depth=0.750,latent_fail_points=0,0
+78397,263.6575681301036,73.2316219639836,1.5640505662331228,39.36106768956987,0.2186662064738891,0.0784313725490196,42.6773732328058,0,pixel in/out dip fraction=0.053 vs catalogue depth=0.219,latent_fail_points=0,0
+819559,265.28917427676225,73.28851186005167,0.3765565517611774,105.36206354105192,0.7827400931617564,0.11764705882352941,116.87029000092663,1,pixel in/out dip fraction=0.721 vs catalogue depth=0.783,latent_fail_points=0,0
+
+### vet_pixel.csv
+rid,phase,exp,date,filt,det,x_psf,y_psf,cat_flux,y,aper_nJy,cx,cy
+61772,in,r0108408001001001001_0002,2026-10-14,f087,11,3553.6474609375,812.7803344726562,4205.24072265625,-0.9522754984834259,249308.26448987995,3554.6794427963155,815.2223431962146
+61772,in,r0108405002001001001_0001,2026-10-07,f158,12,3547.850830078125,2491.138916015625,42921.03125,-0.9190725121010627,473321.006066628,3549.21920857709,2492.5175282124287
+61772,out,r0108408001001001001_0012,2026-10-14,f087,12,3561.15087890625,3354.81201171875,288392.125,2.272909047222599,254306.89415654587,3561.1529306354028,3354.871740808718
+61772,out,r0108408001001001001_0006,2026-10-14,f087,2,969.0968017578125,809.5677490234375,276685.0,2.140047044387168,257856.30304454904,969.0970423247397,809.6604808984381
+78397,in,r0108414003001001004_0002,2026-12-07,f158,2,490.5309753417969,1908.7899169921875,196957.07696243678,-0.3523265307525453,270181.428724155,490.2452240291758,1908.9324178320326
+78397,in,r0108405001001001001_0004,2026-10-07,f129,11,1744.580810546875,1176.819580078125,187522.109375,-0.32285326536483483,263695.7490574365,1744.6795996072196,1177.1247367299052
+78397,out,r0108402002001001001_0012,2026-10-01,f158,14,2091.7470703125,2102.6533203125,321842.84375,0.058347708946675514,280720.978355335,2091.866595371409,2102.7319451614508
+78397,out,r0108405002001001001_0004,2026-10-07,f158,11,1744.5933837890625,1177.0596923828125,314214.59375,0.033262978720255854,283022.4170490962,1744.6342590038423,1177.1809789142058
+819559,in,r0108408001001001001_0012,2026-10-14,f087,9,1014.897705078125,245.50013732910156,646.3253784179688,-0.9152242545048274,1309.810081780154,1015.4047017602458,245.0675823300417
+819559,in,r0108410001001002001_0010,2026-11-06,f184,9,1018.387939453125,242.61351013183594,1523.65185546875,-0.8656928154516926,2778.540456641794,1017.1572882532747,243.51905960770304
+819559,out,r0108408001001001001_0007,2026-10-14,f087,9,2931.5712890625,189.89337158203125,7895.70849609375,0.03564643493860742,7279.062092288933,2931.6352676525635,189.887165483588
+819559,out,r0108408001001001001_0008,2026-10-14,f087,9,2931.98046875,190.56072998046875,7856.27734375,0.030474418726189167,7374.419238898731,2932.0146075635434,190.55953281688022
+
+### toggle_pixel_check.csv
+exp,date,filt,det,mjd,cat_flux,sn,aper_nJy
+r0108408001001001001_0011,2026-10-14,f087,9,61327.23479004629,10286.083984375,8.759023666381836,1365.0578110091055
+r0108408001001001001_0012,2026-10-14,f087,9,61327.23837526042,646.3253784179688,10.517826080322266,1309.810081780154
+r0108409003001002001_0004,2026-10-29,f158,9,61342.67086351852,2015.5604248046875,26.633821487426758,2659.3211237993155
+r0108410001001002001_0010,2026-11-06,f184,9,61350.20186988426,1523.65185546875,36.01799011230469,2778.540456641794
+r0108410001001002001_0011,2026-11-06,f184,9,61350.2054550926,10274.1357421875,23.040346145629883,2902.9471456173833
+r0108410001001002001_0012,2026-11-06,f184,9,61350.2090403125,1781.879150390625,35.94137954711914,2569.132626349867
+
+### audit_pixel.csv
+rid,test,exp,date,filt,det,x_psf,y_psf,cat_fluxc,y,aper_nJy
+61772,A_in,r0108408001001001001_0002,2026-10-14,f087,11,3553.6474609375,812.7803344726562,4205.24072265625,-0.9522754984834259,249308.26448987995
+61772,A_out,r0108408001001001001_0011,2026-10-14,f087,12,3561.542724609375,3354.1181640625,78573.6796875,-0.10828179818436678,251012.9775802431
+61772,A_out,r0108414001001001001_0001,2026-12-06,f087,4,1325.083984375,3161.78173828125,10506.920839701976,-0.8807588928625834,227877.93663801235
+61772,B_in,r0108405002001001001_0001,2026-10-07,f158,12,3547.850830078125,2491.138916015625,42921.03125,-0.9190725121010627,473321.006066628
+61772,B_out_cluster,r0108404003001007001_0001,2026-10-05,f158,12,3550.899658203125,2492.941162109375,519587.375,-0.020319415024467324,462836.62818325154
+78397,A_in,r0108414003001001004_0002,2026-12-07,f158,2,490.5309753417969,1908.7899169921875,196957.07696243678,-0.3523265307525453,270181.428724155
+78397,A_out,r0108409003001002001_0001,2026-10-29,f158,14,3325.049072265625,837.6838989257812,304099.34375,0.0,280085.5237433715
+78397,A_out,r0108413002001002001_0007,2026-12-01,f158,12,3017.375732421875,2206.515625,304146.3270129172,0.0001544997182099106,269688.0842608286
+819559,A_in,r0108408001001001001_0012,2026-10-14,f087,9,1014.897705078125,245.50013732910156,646.3253784179688,-0.9152242545048274,1309.810081780154
+819559,A_out,r0108408001001001001_0002,2026-10-14,f087,9,989.2660522460938,2215.127197265625,7606.0126953125,-0.0023517286770093904,6991.848578344199
+819559,A_out,r0108414001001001006_0001,2026-12-06,f087,8,1136.7607421875,235.33563232421875,7656.573211400649,0.004280078748664096,6664.829082364115
+819559,B_in,r0108410001001002001_0010,2026-11-06,f184,9,1018.387939453125,242.61351013183594,1523.65185546875,-0.8656928154516926,2778.540456641794
+819559,B_out_cluster,r0108409001001002001_0012,2026-10-29,f184,9,1018.6016235351562,242.86575317382812,1665.984375,-0.8531464585531031,2496.275307761585
+819559,B_in,r0108410001001002001_0012,2026-11-06,f184,9,1018.62255859375,242.94503784179688,1781.879150390625,-0.8429305414912723,2569.132626349867
+819559,B_out_cluster,r0108409001001002001_0012,2026-10-29,f184,9,1018.6016235351562,242.86575317382812,1665.984375,-0.8531464585531031,2496.275307761585
+
+### injection_recovery.csv
+P_inj,duty_inj,depth_inj,n,npass,nprec,nharm,pass_frac,prec_frac
+0.8,0.02,0.15,150,0,57,8,0.0,0.38
+0.8,0.02,0.3,150,19,44,7,0.12666666666666668,0.29333333333333333
+0.8,0.02,0.5,150,23,52,2,0.15333333333333332,0.3466666666666667
+0.8,0.05,0.15,150,0,67,9,0.0,0.44666666666666666
+0.8,0.05,0.3,150,31,59,6,0.20666666666666667,0.3933333333333333
+0.8,0.05,0.5,150,42,62,8,0.28,0.41333333333333333
+0.8,0.12,0.15,150,0,76,5,0.0,0.5066666666666667
+0.8,0.12,0.3,150,72,65,4,0.48,0.43333333333333335
+0.8,0.12,0.5,150,69,67,5,0.46,0.44666666666666666
+1.7,0.05,0.3,150,31,12,7,0.20666666666666667,0.08
+1.7,0.05,0.5,150,28,20,6,0.18666666666666668,0.13333333333333333
+3.5,0.02,0.15,150,0,0,2,0.0,0.0
+3.5,0.02,0.3,150,6,3,5,0.04,0.02
+3.5,0.02,0.5,150,9,2,4,0.06,0.013333333333333334
+3.5,0.05,0.15,150,0,2,8,0.0,0.013333333333333334
+3.5,0.05,0.3,150,12,4,15,0.08,0.02666666666666667
+3.5,0.05,0.5,150,17,2,11,0.11333333333333333,0.013333333333333334
+3.5,0.12,0.15,150,0,15,12,0.0,0.1
+3.5,0.12,0.3,150,29,11,9,0.19333333333333333,0.07333333333333333
+3.5,0.12,0.5,150,37,16,9,0.24666666666666667,0.10666666666666667
+9.0,0.05,0.3,150,5,2,1,0.03333333333333333,0.013333333333333334
+9.0,0.05,0.5,150,9,3,2,0.06,0.02
+12.0,0.02,0.15,150,0,0,0,0.0,0.0
+12.0,0.02,0.3,150,3,0,1,0.02,0.0
+12.0,0.02,0.5,150,3,0,1,0.02,0.0
+12.0,0.05,0.15,150,0,1,4,0.0,0.006666666666666667
+12.0,0.05,0.3,150,14,2,7,0.09333333333333334,0.013333333333333334
+12.0,0.05,0.5,150,17,0,3,0.11333333333333333,0.0
+12.0,0.12,0.15,150,0,4,9,0.0,0.02666666666666667
+12.0,0.12,0.3,150,31,2,10,0.20666666666666667,0.013333333333333334
+12.0,0.12,0.5,150,36,7,12,0.24,0.04666666666666667
+
+### catalogue_checks.log (sanitised)
+catalogue checks run 2026-12-12 (muse_pfaceclipse, RULES sec.7)
+screen passers needing catalogue checks: 3
+on-disk ./work/bulge/ext/vsx_f0.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/bulge/ext/vsx_f1.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/bulge/ext/vsx_f2.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/bulge/ext/vsx_f3.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/bulge/ext/vsx_f4.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/bulge/ext/vsx_f5.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/lmcvar/ext/vsx.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/atnf_m13.html: header=['']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/clement_C1639p365.txt: header=['NGC 6205 / C1639+365 / Messier 13']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/deras2019_arxiv_positions.csv: header=['id_guess,ra,dec']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/deras2019_arxiv_tables.csv: header=['id,type,ra,dec']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_dr3_field.csv: header=['source_id,ra,dec,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,phot_g_mean_mag,bp_rp,ruwe,phot_variable_flag']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_agn.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,fractional_variability_g,structure_function_index,structure_function_index_scatter,qso_variability,non_qso_variability']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_cepheid.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,pf,pf_error,p1_o,p1_o_error,epoch_g,epoch_g_error,epoch_bp,epoch_bp_error,epoch_rp,epoch_rp_error,epoch_rv,epoch_rv_error,int_average_g,int_average_g_error,int_average_bp,int_average_bp_error,int_average_rp,int_average_rp_error,average_rv,average_rv_error,peak_to_peak_g,peak_to_peak_g_error,peak_to_peak_bp,peak_to_peak_bp_error,peak_to_peak_rp,peak_to_peak_rp_error,peak_to_peak_rv,peak_to_peak_rv_error,metallicity,metallicity_error,r21_g,r21_g_error,r31_g,r31_g_error,phi21_g,phi21_g_error,phi31_g,phi31_g_error,num_clean_epochs_g,num_clean_epochs_bp,num_clean_epochs_rp,num_clean_epochs_rv,zp_mag_g,zp_mag_bp,zp_mag_rp,num_harmonics_for_p1_g,num_harmonics_for_p1_bp,num_harmonics_for_p1_rp,num_harmonics_for_p1_rv,reference_time_g,reference_time_bp,reference_time_rp,reference_time_rv,fund_freq1,fund_freq1_error,fund_freq2,fund_freq2_error,fund_freq1_harmonic_ampl_g,fund_freq1_harmonic_ampl_g_error,fund_freq1_harmonic_phase_g,fund_freq1_harmonic_phase_g_error,fund_freq1_harmonic_ampl_bp,fund_freq1_harmonic_ampl_bp_error,fund_freq1_harmonic_phase_bp,fund_freq1_harmonic_phase_bp_error,fund_freq1_harmonic_ampl_rp,fund_freq1_harmonic_ampl_rp_error,fund_freq1_harmonic_phase_rp,fund_freq1_harmonic_phase_rp_error,fund_freq1_harmonic_ampl_rv,fund_freq1_harmonic_ampl_rv_error,fund_freq1_harmonic_phase_rv,fund_freq1_harmonic_phase_rv_error,p2_o,p2_o_error,type_best_classification,type2_best_sub_classification,mode_best_classification,multi_mode_best_classification']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_class.csv: header=['source_id,ra,dec,phot_g_mean_mag,bp_rp,pmra,pmdec,best_class_name,best_class_score']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_classifier_result.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,classifier_name,best_class_name,best_class_score']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_compact_companion.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,period,period_error,t0_g,t0_g_error,t0_bp,t0_bp_error,t0_rp,t0_rp_error,harmonic_model_params_g,harmonic_model_params_g_error,harmonic_model_params_bp,harmonic_model_params_bp_error,harmonic_model_params_rp,harmonic_model_params_rp_error,model_mean_g,model_mean_g_error,model_mean_bp,model_mean_bp_error,model_mean_rp,model_mean_rp_error,mod_min_mass_ratio,mod_min_mass_ratio_one_sigma,mod_min_mass_ratio_three_sigma,alpha']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_eclipsing_binary.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,global_ranking,reference_time,frequency,frequency_error,geom_model_reference_level,geom_model_reference_level_error,geom_model_gaussian1_phase,geom_model_gaussian1_phase_error,geom_model_gaussian1_sigma,geom_model_gaussian1_sigma_error,geom_model_gaussian1_depth,geom_model_gaussian1_depth_error,geom_model_gaussian2_phase,geom_model_gaussian2_phase_error,geom_model_gaussian2_sigma,geom_model_gaussian2_sigma_error,geom_model_gaussian2_depth,geom_model_gaussian2_depth_error,geom_model_cosine_half_period_amplitude,geom_model_cosine_half_period_amplitude_error,geom_model_cosine_half_period_phase,geom_model_cosine_half_period_phase_error,model_type,num_model_parameters,reduced_chi2,derived_primary_ecl_phase,derived_primary_ecl_phase_error,derived_primary_ecl_duration,derived_primary_ecl_duration_error,derived_primary_ecl_depth,derived_primary_ecl_depth_error,derived_secondary_ecl_phase,derived_secondary_ecl_phase_error,derived_secondary_ecl_duration,derived_secondary_ecl_duration_error,derived_secondary_ecl_depth,derived_secondary_ecl_depth_error']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_long_period_variable.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,frequency,frequency_error,amplitude,median_delta_wl_rp,is_cstar']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_ms_oscillator.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,frequency1,fap_g_freq1,amplitude_g_freq1,phase_g_freq1,num_harmonics,amplitude_g_freq1_harm2,phase_g_freq1_harm2,amplitude_g_freq1_harm3,phase_g_freq1_harm3']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_planetary_transit.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,transit_reference_time,transit_period,transit_depth,transit_duration,num_in_transit']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_rotation_modulation.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,num_segments,segments_start_time,segments_end_time,segments_colour_mag_intercept,segments_colour_mag_intercept_error,segments_colour_mag_slope,segments_colour_mag_slope_error,segments_correlation_coefficient,segments_correlation_significance,num_outliers,outliers_time,segments_rotation_period,segments_rotation_period_error,segments_rotation_period_fap,best_rotation_period,best_rotation_period_error,segments_g_unspotted,segments_g_unspotted_error,segments_bp_unspotted,segments_bp_unspotted_error,segments_rp_unspotted,segments_rp_unspotted_error,g_unspotted,g_unspotted_error,bp_unspotted,bp_unspotted_error,rp_unspotted,rp_unspotted_error,segments_g_cos_term,segments_g_cos_term_error,segments_g_sin_term,segments_g_sin_term_error,segments_g_a0_term,segments_g_a0_term_error,segments_bp_cos_term,segments_bp_cos_term_error,segments_bp_sin_term,segments_bp_sin_term_error,segments_bp_a0_term,segments_bp_a0_term_error,segments_rp_cos_term,segments_rp_cos_term_error,segments_rp_sin_term,segments_rp_sin_term_error,segments_rp_a0_term,segments_rp_a0_term_error,segments_g_activity_index,segments_g_activity_index_error,segments_bp_activity_index,segments_bp_activity_index_error,segments_rp_activity_index,segments_rp_activity_index_error,max_activity_index_g,max_activity_index_g_error,segments_bp_rp_corr_coeff,segments_bp_rp_corr_signif,segments_bp_rp_intercept,segments_bp_rp_intercept_error,segments_bp_rp_slope,segments_bp_rp_slope_error,segments_model_reference_time,segments_g_chi_square,segments_bp_chi_square,segments_rp_chi_square']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_rrlyrae.csv: header=['source_id,ra,dec,pf,p1_o,peak_to_peak_g,best_classification']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_short_timescale.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,amplitude_estimate,number_of_fov_transits,mean_of_fov_abbe_values,variogram_num_points,variogram_char_timescales,variogram_values,frequency']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/gaia_vari_summary.csv: header=['ra,dec,phot_g_mean_mag,solution_id,source_id,num_selected_g_fov,mean_obs_time_g_fov,time_duration_g_fov,min_mag_g_fov,max_mag_g_fov,mean_mag_g_fov,median_mag_g_fov,range_mag_g_fov,trimmed_range_mag_g_fov,std_dev_mag_g_fov,skewness_mag_g_fov,kurtosis_mag_g_fov,mad_mag_g_fov,abbe_mag_g_fov,iqr_mag_g_fov,stetson_mag_g_fov,std_dev_over_rms_err_mag_g_fov,outlier_median_g_fov,num_selected_bp,mean_obs_time_bp,time_duration_bp,min_mag_bp,max_mag_bp,mean_mag_bp,median_mag_bp,range_mag_bp,trimmed_range_mag_bp,std_dev_mag_bp,skewness_mag_bp,kurtosis_mag_bp,mad_mag_bp,abbe_mag_bp,iqr_mag_bp,stetson_mag_bp,std_dev_over_rms_err_mag_bp,outlier_median_bp,num_selected_rp,mean_obs_time_rp,time_duration_rp,min_mag_rp,max_mag_rp,mean_mag_rp,median_mag_rp,range_mag_rp,trimmed_range_mag_rp,std_dev_mag_rp,skewness_mag_rp,kurtosis_mag_rp,mad_mag_rp,abbe_mag_rp,iqr_mag_rp,stetson_mag_rp,std_dev_over_rms_err_mag_rp,outlier_median_rp,in_vari_classification_result,in_vari_rrlyrae,in_vari_cepheid,in_vari_planetary_transit,in_vari_short_timescale,in_vari_long_period_variable,in_vari_eclipsing_binary,in_vari_rotation_modulation,in_vari_ms_oscillator,in_vari_agn,in_vari_microlensing,in_vari_compact_companion']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/known_all.csv: header=['src,name,ra,dec,type,period_d,mag,amp,note,r_arcmin']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/known_clement.csv: header=['src,name,ra,dec,type,period_d,mag,amp,note']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/known_gaia.csv: header=['src,name,ra,dec,type,period_d,mag,amp,note']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/known_psr.csv: header=['src,name,ra,dec,type,period_d,mag,amp,note']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/known_simbad.csv: header=['src,name,ra,dec,type,period_d,mag,amp,note']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/known_vsx.csv: header=['src,name,ra,dec,type,period_d,mag,amp,note']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/query_log.txt: header=['[2026-12-11T19:39:33Z] Clement parsed                         OK n=75 (61 not CST)']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/query_log_retry.txt: header=['2026-12-12T02:09:20Z', 'VizieR J/MNRAS/486/2791 via vizier.cds.unistra.fr', 'HTTP 404, 144 non-comment lines; first comment:']
+  no RA/Dec columns recognised; rows=21
+on-disk ./work/m13/ext/simbad_field_0p75deg.csv: header=['main_id,ra,dec,otype,sp_type']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_4xmm_dr13.csv: header=['_r,recno,Source,4XMM,RA_ICRS,DE_ICRS,ePos,srcML,Flux1,e_Flux1,Flux2,e_Flux2,Flux3,e_Flux3,Flux4,e_Flux4,Flux5,e_Flux5,Flux8,e_Flux8,Flux9,e_Flux9,HR1,e_HR1,HR2,e_HR2,HR3,e_HR3,HR4,e_HR4,ext,e_ext,extML,Cst,Fvar,e_Fvar,V,S,F8min,e_F8min,F8max,e_F8max,MJD0,MJD1,Nd,c,uIRAP,xcatDB']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_asassn_var.csv: header=['']
+on-disk ./work/m13/ext/viz_asassn_var.csv: UNREADABLE EmptyDataError: No columns to parse from file
+on-disk ./work/m13/ext/viz_atlas_heinze2018.csv: header=['_r,recno,ATOID,RAJ2000,DEJ2000,fp-c-pts,fp-o-pts,fp-LSper,fp-origLogFAP,fp-origRMS,fp-magrms-c,fp-magrms-o,fp-lngfitper,fp-lngfitrms,fp-lngfitchi,fp-Nfourl,fp-lngmin-c,fp-lngmax-c,fp-lngmin-o,fp-lngmax-o,fp-lngfitrms-c,fp-lngfitrms-o,fp-lngfitchi-c,fp-lngfitchi-o,fp-lngconst-c,fp-lngconst-o,fp-sin1-c,fp-cos1-c,fp-sin1-o,fp-cos1-o,fp-PPFAPlong1,fp-sin2-c,fp-cos2-c,fp-sin2-o,fp-cos2-o,fp-PPFAPlong2,fp-sin3-c,fp-cos3-c,fp-sin3-o,fp-cos3-o,fp-PPFAPlong3,fp-sin4-c,fp-cos4-c,fp-sin4-o,fp-cos4-o,fp-PPFAPlong4,fp-hifreq-c,fp-hifreq-o,fp-timerev-c,fp-timerev-o,fp-phase180-c,fp-phase180-o,fp-power-c,fp-power-o,fp-domper-c,fp-domper-o,f_fp-domper-o,fp-fit,fp-period,fp-fitrms,fp-fitchi,fp-Nfours,fp-alias,fp-mult,fp-phaseoff,fp-min-c,fp-max-c,fp-min-o,fp-max-o,fp-fitrms-c,fp-fitrms-o,fp-fitchi-c,fp-fitchi-o,fp-const-c,fp-const-o,fp-sin1,fp-cos1,fp-PPFAPshort1,fp-sin2,fp-cos2,fp-PPFAPshort2,fp-sin3,fp-cos3,fp-PPFAPshort3,fp-sin4,fp-cos4,fp-PPFAPshort4,fp-sin5,fp-cos5,fp-PPFAPshort5,fp-sin6,fp-cos6,fp-PPFAPshort6,fp-hifreq,fp-timerev,fp-phase180,fp-power,fp-domperiod,vf-Nc,vf-No,vf-c-med,vf-o-med,vf-per5,vf-per10,vf-per25,vf-per75,vf-per90,vf-per95,vf-Hday,vf-Hlong,vf-wsd,vf-iqr,vf-chin,vf-roms,vf-nxs,vf-nppa,vf-inu,vf-WS-I,vf-S-J,vf-S-K,df-Ndet,df-medmag,df-meanmag,df-medsig,df-meansig,df-r2sig,df-r1sig,df-medchin,df-Nbright,df-medPvar,df-meanPvar,df-r2Pvar,df-r1Pvar,df-medPscar,df-meanPscar,ps-dist,ps-dist0,ps-dist2,ps-dist4,ls-Npt,ls-Nuse,ls-c-med,ls-o-med,ls-Pday,ls-PPFAP,ls-Chin,ls-Cchin,ls-Pchin,ls-Xchin,ls-Fraclo,ls-Frachi,ls-txclo,ls-txchi,ls-Chin-minus-1,ls-Chin-minus-h,ls-Chin-plus-h,ls-Chin-plus-1,ls-Ply1,ls-Ply2,ls-Phgap,ls-D,ls-RMS,ls-F0,ls-F1cos,ls-F1sin,ls-F2cos,ls-F2sin,ls-F3cos,ls-F3sin,ls-F4cos,ls-F4sin,Class,ddc,prox,P(CBF),P(CBH),P(DBF),P(DBH),P(HARD),P(MIRA),P(MPULSE),P(MSINE),P(NSINE),P(PULSE),P(SINE),P(IRR),P(LPV),P(dubious),gmag,e_gmag,rmag,e_rmag,imag,e_imag,zmag,e_zmag,ymag,e_ymag,starID,objID,SimbadName']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_catalina_drake2014.csv: header=['_r,recno,CRTS,RAJ2000,DEJ2000,<Vmag>,Per,Vamp,Cl,f_Cl,Simbad']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_csc2.csv: header=['_r,recno,2CXO,RAICRS,DEICRS,r0,r1,PA,GLON,GLAT,fe,fc,fp,fv,fst,fs,fa,fi,fr,fm,ff,fVi,majb,majh,majm,majs,maju,majw,b_majb,b_majh,b_majm,b_majs,b_maju,b_majw,B_majb,B_majh,B_majm,B_majs,B_maju,B_majw,minb,minh,minm,mins,minu,minw,b_minb,b_minh,b_minm,b_mins,b_minu,b_minw,B_minb,B_minh,B_minm,B_mins,B_minu,B_minw,Areab,Areah,Aream,Areas,Areau,Areaw,Ns,PFluxb,PFluxh,PFluxm,PFluxs,PFluxu,PFluxw,b_PFluxb,b_PFluxh,b_PFluxm,b_PFluxs,b_PFluxu,b_PFluxw,B_PFluxb,B_PFluxh,B_PFluxm,B_PFluxs,B_PFluxu,B_PFluxw,PF90b,PF90h,PF90m,PF90s,PF90u,PF90w,b_PF90b,b_PF90h,b_PF90m,b_PF90s,b_PF90u,b_PF90w,B_PF90b,B_PF90h,B_PF90m,B_PF90s,B_PF90u,B_PF90w,Fluxb,Fluxh,Fluxm,Fluxs,Fluxu,Fluxw,b_Fluxb,b_Fluxh,b_Fluxm,b_Fluxs,b_Fluxu,b_Fluxw,B_Fluxb,B_Fluxh,B_Fluxm,B_Fluxs,B_Fluxu,B_Fluxw,F90b,F90h,F90m,F90s,F90u,F90w,b_F90b,b_F90h,b_F90m,b_F90s,b_F90u,b_F90w,B_F90b,B_F90h,B_F90m,B_F90s,B_F90u,B_F90w,PFavgb,PFavgh,PFavgm,PFavgs,PFavgu,PFavgw,b_PFavgb,b_PFavgh,b_PFavgm,b_PFavgs,b_PFavgu,b_PFavgw,B_PFavgb,B_PFavgh,B_PFavgm,B_PFavgs,B_PFavgu,B_PFavgw,PF90avgb,PF90avgh,PF90avgm,PF90avgs,PF90avgu,PF90avgw,b_PF90avgb,b_PF90avgh,b_PF90avgm,b_PF90avgs,b_PF90avgu,b_PF90avgw,B_PF90avgb,B_PF90avgh,B_PF90avgm,B_PF90avgs,B_PF90avgu,B_PF90avgw,Favgb,Favgh,Favgm,Favgs,Favgu,Favgw,b_Favgb,b_Favgh,b_Favgm,b_Favgs,b_Favgu,b_Favgw,B_Favgb,B_Favgh,B_Favgm,B_Favgs,B_Favgu,B_Favgw,F90avgb,F90avgh,F90avgm,F90avgs,F90avgu,F90avgw,b_F90avgb,b_F90avgh,b_F90avgm,b_F90avgs,b_F90avgu,b_F90avgw,B_F90avgb,B_F90avgh,B_F90avgm,B_F90avgs,B_F90avgu,B_F90avgw,FPLb,FPLh,FPLm,FPLs,FPLu,FPLw,b_FPLb,b_FPLh,b_FPLm,b_FPLs,b_FPLu,b_FPLw,B_FPLb,B_FPLh,B_FPLm,B_FPLs,B_FPLu,B_FPLw,FPL90b,FPL90h,FPL90m,FPL90s,FPL90u,FPL90w,b_FPL90b,b_FPL90h,b_FPL90m,b_FPL90s,b_FPL90u,b_FPL90w,B_FPL90b,B_FPL90h,B_FPL90m,B_FPL90s,B_FPL90u,B_FPL90w,FBBb,FBBh,FBBm,FBBs,FBBu,FBBw,b_FBBb,b_FBBh,b_FBBm,b_FBBs,b_FBBu,b_FBBw,B_FBBb,B_FBBh,B_FBBm,B_FBBs,B_FBBu,B_FBBw,FBB90b,FBB90h,FBB90m,FBB90s,FBB90u,FBB90w,b_FBB90b,b_FBB90h,b_FBB90m,b_FBB90s,b_FBB90u,b_FBB90w,B_FBB90b,B_FBB90h,B_FBB90m,B_FBB90s,B_FBB90u,B_FBB90w,FBSb,FBSh,FBSm,FBSs,FBSu,FBSw,b_FBSb,b_FBSh,b_FBSm,b_FBSs,b_FBSu,b_FBSw,B_FBSb,B_FBSh,B_FBSm,B_FBSs,B_FBSu,B_FBSw,FBS90b,FBS90h,FBS90m,FBS90s,FBS90u,FBS90w,b_FBS90b,b_FBS90h,b_FBS90m,b_FBS90s,b_FBS90u,b_FBS90w,B_FBS90b,B_FBS90h,B_FBS90m,B_FBS90s,B_FBS90u,B_FBS90w,FAPb,FAPh,FAPm,FAPs,FAPu,FAPw,b_FAPb,b_FAPh,b_FAPm,b_FAPs,b_FAPu,b_FAPw,B_FAPb,B_FAPh,B_FAPm,B_FAPs,B_FAPu,B_FAPw,FAP90b,FAP90h,FAP90m,FAP90s,FAP90u,FAP90w,b_FAP90b,b_FAP90h,b_FAP90m,b_FAP90s,b_FAP90u,b_FAP90w,B_FAP90b,B_FAP90h,B_FAP90m,B_FAP90s,B_FAP90u,B_FAP90w,Ldet,LClass,S/N,FPL0.5-7,b_FPL0.5-7,B_FPL0.5-7,GamPL,b_GamPL,B_GamPL,NHPL,b_NHPL,B_NHPL,AmpPL,b_AmpPL,B_AmpPL,Chi2PL,FBB0.5-7,b_FBB0.5-7,B_FBB0.5-7,kTBB,b_kTBB,B_kTBB,NHBB,b_NHBB,B_NHBB,AmpBB,b_AmpBB,B_AmpBB,Chi2BB,FBS0.5-7,b_FBS0.5-7,B_FBS0.5-7,kTBS,b_kTBS,B_kTBS,NHBS,b_NHBS,B_NHBS,AmpBS,b_AmpBS,B_AmpBS,Chi2BS,NHGal,HRhm,b_HRhm,B_HRhm,ViPhm,ViShm,HRhs,b_HRhs,B_HRhs,ViPhs,ViShs,HRms,b_HRms,B_HRms,ViPms,ViSms,VaKSb,VaKSh,VaKSm,VaKSs,VaKSu,VaKSw,VaKPb,VaKPh,VaKPm,VaKPs,VaKPu,VaKPw,VaGLb,VaGLh,VaGLm,VaGLs,VaGLu,VaGLw,VaGLIb,VaGLIh,VaGLIm,VaGLIs,VaGLIu,VaGLIw,Vib,Vih,Vim,Vis,Viu,Viw,ViIb,ViIh,ViIm,ViIs,ViIu,ViIw,ViSb,ViSh,ViSm,ViSs,ViSu,ViSw,fdw,Nac,ExpAC,Nhrc,ExpHRC']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_gaia_varisum.csv: header=['_r,Source,RA_ICRS,DE_ICRS,NG,TimeG,DurG,Gmagmin,Gmagmax,Gmagmean,Gmagmed,dGmag,tdGmag,s_Gmagmean,GmagSkew,GmagKur,GmagMAD,GmagAbbe,iqrGmag,GmagStet,GmagS/N,RGmag,NBP,TimeBP,DurBP,BPmagmin,BPmagmax,BPmagmean,BPmagmed,dBPmag,tdBPmag,s_BPmag,BPmagSkew,BPmagKur,BPmagMAD,BPmagAbbe,iqrBPmag,BPmagStet,BPmagS/N,RBPmag,NRP,TimeRP,DurRP,RPmagmin,RPmagmax,RPmagmean,RPmagmed,dRPmag,tdRPmag,s_RPmag,RPmagSkew,RPmagKur,RPmagMAD,RPmagAbbe,iqrRPmag,RPmagStet,RPmagS/N,RRPmag,VCR,VRRLyr,VCep,VPN,VST,VLPV,VEB,VRM,VMSO,VAGN,Vmicro,VCC']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_gaia_vclassre.csv: header=['_r,recno,Source,SolID,Classifier,Class,ClassSc,RA_ICRS,DE_ICRS']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_gcvs.csv: header=['_r,recno,VarNum,m_VarNum,GCVS,n_GCVS,RAJ2000,DEJ2000,u_DEJ2000,VarType,l_magMax,magMax,u_magMax,l_Min1,Min1,u_Min1,n_Min1,l_Min2,Min2,u_Min2,n_Min2,flt,Epoch,u_Epoch,Year,u_Year,l_Period,Period,u_Period,n_Period,M-m/D,u_M-m/D,n_M-m/D,SpType,Ref1,Ref2,Exists,pmRA,pmDE,Ep-coor,u_Ident,Ident,VarTypeII,VarName,AFOEV,Simbad']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_kopacki2003.csv: header=['_r,recno,Saw,Lud,VType,RAJ2000,DEJ2000,Vflux,Iflux']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_ps1_rrl_sesar2017.csv: header=['_r,recno,RAJ2000,DEJ2000,S3ab,S3c,DM,Per,phi0,gAmp,rAmp,iAmp,zAmp,gmag,rmag,imag,zmag,Tg,Tr,Ti,Tz,<gmag>,<rmag>,<imag>,<zmag>,E(B-V),S10,PS1,Sloan,SimbadName']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_vsx.csv: header=['_r,recno,OID,Name,V,RAJ2000,DEJ2000,Type,l_max,max,u_max,n_max,f_min,l_min,min,u_min,n_min,Epoch,u_Epoch,l_Period,Period,u_Period,Sp,n_OID']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/viz_ztf_chen2020.csv: header=['_r,recno,ID,Seq,RAJ2000,DEJ2000,Per,R21,phi21,T0,gmag,rmag,Per-g,Per-r,Ng,Nr,R21-g,R21-r,phi21-g,phi21-r,R2-g,R2-r,gAmp,rAmp,log(FAP-g),log(FAP-r),Type,Dmin-g,Dmin-r,Simbad']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/vsx_api_control.txt: header=['HTTP 200']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/m13/ext/vsx_vizier.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/highz/known/known_outside.csv: header=['field,ra,dec,name,z,zflag,type,ref']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/highz/known/known_positions.csv: header=['field,ra,dec,name,z,zflag,type,ref,cid,prog,cell,x,y']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/highz/known/known_recovery.csv: header=['cid,prog,name,ra,dec,z,zflag,type,ref,f_f062,e_f062,f_f158,e_f158,f_f062_blank,e_f062_blank,f_f158_blank,e_f158_blank,f_f087,e_f087,f_f106,e_f106,f_f129,e_f129,f_f184,e_f184,f_f213,e_f213,f_f087_blank,e_f087_blank,f_f106_blank,e_f106_blank,f_f129_blank,e_f129_blank,f_f184_blank,e_f184_blank,f_f213_blank,e_f213_blank,sn_f062,sn_f158,mag_f158,break_f062_f158']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/highz/known/ned_log.txt: header=['NED queries, UTC 2026-12-12T02:15:52+00:00']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/highz/known/ned_z6.csv: header=['field,prefname,ra,dec,z,zflag,prefphytype,z_bibcode']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/highz/known/simbad_log.txt: header=['SIMBAD queries, UTC 2026-12-12T02:20:53+00:00']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/highz/known/simbad_z6.csv: header=['field,main_id,ra,dec,rvz_redshift,rvz_type,otype']
+  no RA/Dec columns recognised; rows=0
+on-disk ./work/highz/known/vizier_J_MNRAS_440_2810.tsv: header=['#']
+  no RA/Dec columns recognised; rows=0
+SIMBAD TAP control (Sirius): HTTP 400, bytes=825, head='<?xml version="1.0" encoding="utf-8"?>\n<VOTABLE version="1.3" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net'
+SIMBAD TAP control_ok=False
+catalogue lookups for: passers
+Skydex match rid 61772 ra=264.14273 dec=73.26974 rc=0: skydex commit: 901c0603ed23184a35b0c01d5303fbd49724cc23 2026-12-12T17:29:27Z
+1 query position(s), radius 10.0 arcsec: 2 match(es) in 2 Skydex finding(s)
+query  sep_arcsec                                         finding_id origin label                            kind                               discoverer       date reported_to                                                                                source_file
+query        0.02                      roman-pfac-t-dwarf-candidates  table    14          brown-dwarf-candidates @lbillings-pixel with Claude (Anthropic) 2026-12-11     not yet                findings/code/roman-pfac-t-dwarf-candidates/spec_s10_fm_p1084w04_widths.csv
+query        8.41 roman-commissioning-grism-emission-line-candidates  table  1029 emission-line-galaxy-candid
+SIMBAD TAP rid 61772: NOT CHECKED (control failed)
+Skydex match rid 78397 ra=263.65757 dec=73.23162 rc=0: skydex commit: 901c0603ed23184a35b0c01d5303fbd49724cc23 2026-12-12T17:29:27Z
+1 query position(s), radius 10.0 arcsec: 1 match(es) in 1 Skydex finding(s)
+query  sep_arcsec                    finding_id origin label                   kind                               discoverer       date reported_to                                                                 source_file
+query        0.01 roman-pfac-t-dwarf-candidates  table    19 brown-dwarf-candidates @lbillings-pixel with Claude (Anthropic) 2026-12-11     not yet findings/code/roman-pfac-t-dwarf-candidates/spec_s10_fm_p1084w02_widths.csv
+
+SIMBAD TAP rid 78397: NOT CHECKED (control failed)
+Skydex match rid 819559 ra=265.28917 dec=73.28851 rc=0: skydex commit: 901c0603ed23184a35b0c01d5303fbd49724cc23 2026-12-12T17:29:27Z
+1 query position(s), radius 10.0 arcsec: 0 match(es) in 0 Skydex finding(s)
+
+SIMBAD TAP rid 819559: NOT CHECKED (control failed)
+VSX: see on-disk coverage above; TAP VSX not attempted beyond SIMBAD TAP unless on-disk table covers PFAC (nothing sent to VSX)
+work/bulge/ext/vsx_f0.tsv ERR TypeError("'>=' not supported between instances of 'str' and 'float'")
+work/bulge/ext/vsx_f1.tsv ERR TypeError("'>=' not supported between instances of 'str' and 'float'")
+work/bulge/ext/vsx_f2.tsv ERR TypeError("'>=' not supported between instances of 'str' and 'float'")
+work/bulge/ext/vsx_f3.tsv ERR TypeError("'>=' not supported between instances of 'str' and 'float'")
+work/bulge/ext/vsx_f4.tsv ERR TypeError("'>=' not supported between instances of 'str' and 'float'")
+work/bulge/ext/vsx_f5.tsv ERR TypeError("'>=' not supported between instances of 'str' and 'float'")
+work/lmcvar/ext/vsx.tsv ERR TypeError("'>=' not supported between instances of 'str' and 'float'")
+VSX on-disk work/m13/ext/viz_vsx.csv: rows=159 PFAC-box rows=0 (cols RAJ2000,DEJ2000)
+VSX on-disk work/bulge/ext/vsx_f0.tsv: rows=3613 PFAC-box rows=0 (cols RAJ2000,DEJ2000)
+VSX on-disk work/bulge/ext/vsx_f1.tsv: rows=62239 PFAC-box rows=0 (cols RAJ2000,DEJ2000)
+VSX on-disk work/bulge/ext/vsx_f2.tsv: rows=72691 PFAC-box rows=0 (cols RAJ2000,DEJ2000)
+VSX on-disk work/bulge/ext/vsx_f3.tsv: rows=78197 PFAC-box rows=0 (cols RAJ2000,DEJ2000)
+VSX on-disk work/bulge/ext/vsx_f4.tsv: rows=74322 PFAC-box rows=0 (cols RAJ2000,DEJ2000)
+VSX on-disk work/bulge/ext/vsx_f5.tsv: rows=70645 PFAC-box rows=0 (cols RAJ2000,DEJ2000)
+VSX on-disk work/lmcvar/ext/vsx.tsv: rows=6863 PFAC-box rows=0 (cols _RAJ2000,_DEJ2000)
+
+### log_vet.txt
+screen passers: 3
+single-event diagnostics (SNR>=10, depth>=0.20, failing date/cycle cuts): 218
+top single_diag rids: 99675,134116,18560,72628,72551,72523,89205,140633,52577,119148,72424,29710,29675,88883,41929
+rid 61772: P=2.3396 SNR=142.0 depth=0.750 scramble50 max=140.7 p=0.020
+  pixel rid 61772: pixel in/out dip fraction=-0.411 vs catalogue depth=0.750 pass=0
+  latent rid 61772: latent_fail_points=0
+rid 78397: P=1.5641 SNR=39.4 depth=0.219 scramble50 max=42.7 p=0.078
+  pixel rid 78397: pixel in/out dip fraction=0.053 vs catalogue depth=0.219 pass=0
+  latent rid 78397: latent_fail_points=0
+rid 819559: P=0.3766 SNR=105.4 depth=0.783 scramble50 max=116.9 p=0.118
+  pixel rid 819559: pixel in/out dip fraction=0.721 vs catalogue depth=0.783 pass=1
+  latent rid 819559: latent_fail_points=0
+DONE vet passers=3 claim_ready=0
