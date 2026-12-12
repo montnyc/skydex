@@ -1,0 +1,111 @@
+{
+ "search": {
+  "data": {
+   "quelle": "cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry (VOParquet)",
+   "dateien": 400,
+   "dateiliste": "tools/sample400.txt",
+   "lichtkurven": 12434191,
+   "davon_G_lt_16": 961108,
+   "davon_G_lt_18": 3714458,
+   "median_transits": 77,
+   "auswahl": ">=30 gute G-Transits (g_n_obs>=5, kein Mehrfachquellen-IPD, keine Lage-/Zentroidprobleme), G<20"
+  },
+  "funnel": {
+   "stufe1": {
+    "n_files": 400,
+    "n_src": 12434191,
+    "n_G16": 961108,
+    "n_G18": 3714458,
+    "n_lt": 77,
+    "n_dip": 29406,
+    "n_dip_null": 8908,
+    "n_bur": 146007,
+    "n_bur_null": 78604,
+    "n_ev_dip2": 2989,
+    "n_ev_dip2_null": 107,
+    "n_ev_bur2": 1293,
+    "n_ev_bur2_null": 391
+   },
+   "stufe3": {
+    "TRA": 69,
+    "TRA_null": 9,
+    "ECL": 604,
+    "ECL_null": 103,
+    "DIP_all_events": 2989,
+    "DIP_periodic": 2150,
+    "DIP": 837,
+    "BUR": 729
+   },
+   "kurzliste": "TRA 69 → 25 nicht Gaia-klassifiziert; DIP 44 → 3; BUR 210 → 116 → 7 nach RUWE<1,4, ipd_frac_multi_peak<=5, BP-Blend<=2",
+   "ztf_test": "4 TRA-Kandidaten mit ausreichend ZTF: 1 bestätigt, 3 widerlegt"
+  },
+  "null_controls": {
+   "dip": "BP/RP aus zufälligem anderem Transit derselben Quelle: Mehrfachereignisse 2989 echt vs 107 Null",
+   "burst": "dito: 1293 echt vs 391 Null",
+   "transit": "invertierte Lichtkurve mit identischen Kriterien: TRA 69 vs 9, ECL 604 vs 103"
+  },
+  "injection_recovery": {
+   "transit_rec_final": {
+    "0.3%": 0.0,
+    "0.5%": 0.0,
+    "1%": 0.015,
+    "2%": 0.165,
+    "5%": 0.295
+   },
+   "transit_rec_final_mit_mind_5_Punkten_im_Transit": {
+    "1%": 0.029,
+    "2%": 0.316,
+    "5%": 0.548
+   },
+   "transit_n_injektionen": 11045,
+   "dip_rec_wenn_>=2_Transits_im_Ereignis": {
+    "5%": 0.14,
+    "10%": 0.27,
+    "20%": 0.39,
+    "50%": 0.61
+   },
+   "dip_rec_G<16_wenn_abgedeckt": {
+    "5%": 0.44,
+    "10%": 0.74,
+    "20%": 0.79,
+    "50%": 0.8
+   },
+   "dip_anteil_ereignisse_mit_>=2_Transits": 0.1,
+   "ausbruch_rec_wenn_>=2_Transits": {
+    "5%": 0.15,
+    "10%": 0.25,
+    "20%": 0.41,
+    "50%": 0.53
+   },
+   "dip_burst_n_injektionen": 24000,
+   "quelle": "6 000 ruhige echte DR4-Lichtkurven (25 je Datei aus 100 Dateien), tools/inject.py"
+  }
+ },
+ "candidate": {
+  "gaia_dr4_id": "5873531711922525568",
+  "ra": 228.677587,
+  "dec": -62.895291,
+  "neighbours_6arcsec": [],
+  "common_mode": [
+   {
+    "t_a": 2475.901,
+    "t_b": 2475.975,
+    "frac_file": 0.0198,
+    "baseline": 0.026,
+    "n_local": 20,
+    "n_local_hit": 2,
+    "systematic": false
+   },
+   {
+    "t_a": 3233.859,
+    "t_b": 3234.536,
+    "frac_file": 0.0264,
+    "baseline": 0.026,
+    "n_local": 20,
+    "n_local_hit": 4,
+    "systematic": false
+   }
+  ]
+ },
+ "note": "Funnel/null/injection keys are in German as produced by the search pipeline."
+}
