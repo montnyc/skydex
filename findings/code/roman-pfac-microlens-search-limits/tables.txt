@@ -1,0 +1,267 @@
+### summary.txt
+real: n=2649 pass=2 A=1 B=1 vet234=0 max_snr_all=86.55 max_snr_best=86.55 n_snr8_a015=52
+ passers: rid61772(264.14273,73.26974) tE0.7 u00.2 t061327.10 a0.424 SNR86.5 A0B1 sym0 achr0 loo65.7 n50=22 dates=2026-10-14 filts=f087;f158;f184; rid202038(263.12676,73.36423) tE1.5 u00.9 t061379.95 a0.156 SNR10.0 A1B0 sym0 achr0 loo5.9 n50=3 dates=2026-12-06;2026-12-07 filts=f087;f158
+scramble: n=2649 pass=0 A=0 B=0 vet234=0 max_snr_all=100.92 max_snr_best=100.92 n_snr8_a015=11
+inverted: n=2649 pass=7 A=2 B=5 vet234=2 max_snr_all=86.39 max_snr_best=86.39 n_snr8_a015=274
+ passers: rid18560(264.71472,72.97070) tE0.7 u00.2 t061320.28 a0.701 SNR86.4 A0B1 sym0 achr1 loo69.2 n50=6 dates=2026-10-07 filts=f158;f184; rid61772(264.14273,73.26974) tE0.7 u00.2 t061320.28 a0.364 SNR64.5 A0B1 sym0 achr0 loo50.7 n50=11 dates=2026-10-07 filts=f158;f184; rid72551(263.41378,73.16026) tE1.5 u00.5 t061315.08 a0.152 SNR28.8 A0B1 sym0 achr0 loo18.0 n50=22 dates=2026-10-01 filts=f158;f184; rid89205(262.87650,73.12253) tE0.7 u00.2 t061375.23 a0.239 SNR32.8 A0B1 sym1 achr1 loo-1.2 n50=7 dates=2026-12-01 filts=f106;f184; rid99675(263.54917,73.36847) tE24.0 u00.9 t061344.33 a0.363 SNR65.6 A1B0 sym1 achr1 loo52.5 n50=37 dates=2026-10-14;2026-10-29;2026-11-06 filts=f087;f129;f158;f184; rid134116(263.77965,73.20992) tE0.7 u00.2 t061323.78 a0.331 SNR44.7 A0B1 sym0 achr0 loo29.8 n50=10 dates=2026-10-10 filts=f158;f184; rid819559(265.28917,73.28851) tE24.0 u00.9 t061343.33 a0.224 SNR42.8 A1B0 sym1 achr1 loo34.8 n50=82 dates=2026-10-10;2026-10-14;2026-10-29;2026-11-06;2026-11-07 filts=f087;f106;f129;f158;f184
+
+INJECTION RECOVERY:
+ tE_inj  u0_inj  a_inj   n  npass  nA  nB  nvet  nprecvet  nprec_vet  eff_pass  eff_vet234  eff_prec_vet
+    1.0     0.3    0.2 150      8   0   8     2        24          2  0.053333    0.013333      0.013333
+    1.0     0.3    0.5 150      8   0   8     0        17          0  0.053333    0.000000      0.000000
+    1.0     0.7    0.2 150     10   0  10     0        31          0  0.066667    0.000000      0.000000
+    1.0     0.7    0.5 150     16   0  16     1        27          0  0.106667    0.006667      0.000000
+    2.0     0.3    0.2 150     14   2  12     5        16          4  0.093333    0.033333      0.026667
+    2.0     0.3    0.5 150     24   2  22     6        31          6  0.160000    0.040000      0.040000
+    2.0     0.7    0.2 150     24   1  23     4        28          4  0.160000    0.026667      0.026667
+    2.0     0.7    0.5 150     34   1  33     5        46          4  0.226667    0.033333      0.026667
+    4.0     0.3    0.2 150     21   1  20     6        39          5  0.140000    0.040000      0.033333
+    4.0     0.3    0.5 150     37   0  37     5        55          3  0.246667    0.033333      0.020000
+    4.0     0.7    0.2 150     45  10  35    15        44         10  0.300000    0.100000      0.066667
+    4.0     0.7    0.5 150     43  13  30    18        76         14  0.286667    0.120000      0.093333
+    9.0     0.3    0.2 150     49  17  32    21        97         18  0.326667    0.140000      0.120000
+    9.0     0.3    0.5 150     66  26  40    27       127         24  0.440000    0.180000      0.160000
+    9.0     0.7    0.2 150     73  40  33    38        91         22  0.486667    0.253333      0.146667
+    9.0     0.7    0.5 150     80  35  45    29       117         19  0.533333    0.193333      0.126667
+
+vet claim_ready=0
+   rid         ra       dec  tE  u0           t0        a  snr_best  classA  classB  symmetry  achrom   loo_snr  p_scramble50  scramble50_maxsnr  nscr_ge  pixel_pass  pixel_frac  pixel_expected  cent_off_arcsec                                                                                                                                                                          pixel_note                                        latent_note  latent_fail_points  claim_ready                                                                            fail_reasons
+ 61772 264.142731 73.269741 0.7 0.2 61327.102788 0.423806 86.549607       0       1         0       0 65.687017      0.764706         204.429712       38           0    0.547641        0.268605       151.526695  pixel frac=0.548 expected a*hmed=0.269 within50=False cent_off_arcsec=151.527 peak_aper=[254306.89415654587, 446403.1453778517] base_aper=[227877.93663801235, 224882.00471829134] latent_fail_points=0 max_frac=0.010353351779093576                   0            0 symmetry_fail;achrom_fail;scramble50_fail;pixel_fail_or_notchecked;known_bad_documented
+202038 263.126756 73.364227 1.5 0.9 61379.952788 0.156263 10.015130       1       0         0       0  5.866299      0.176471          17.300442        8           0   -0.912625        0.100631       181.346413 pixel frac=-0.913 expected a*hmed=0.101 within50=False cent_off_arcsec=181.346 peak_aper=[40960.193223718066, 15999.96760068018] base_aper=[322318.36697760056, 329582.78800624586]                  latent_fail_points=0 max_frac=nan                   0            0                      symmetry_fail;achrom_fail;scramble50_fail;pixel_fail_or_notchecked
+
+95% upper limits (0 claim-ready): 1-0.05^(1/(2649*eff_headline)), eff_headline=vet234 fraction; eff=0 => no finite limit
+ tE=1.0 u0=0.3 a=0.2: eff_screen=0.053 eff_vet234=0.013 eff_precvet=0.013 limit_frac=0.081320 (8.132%)
+ tE=1.0 u0=0.3 a=0.5: eff_screen=0.053 eff_vet234=0.000 eff_precvet=0.000 limit_frac=inf (inf%)
+ tE=1.0 u0=0.7 a=0.2: eff_screen=0.067 eff_vet234=0.000 eff_precvet=0.000 limit_frac=inf (inf%)
+ tE=1.0 u0=0.7 a=0.5: eff_screen=0.107 eff_vet234=0.007 eff_precvet=0.000 limit_frac=0.156026 (15.603%)
+ tE=2.0 u0=0.3 a=0.2: eff_screen=0.093 eff_vet234=0.033 eff_precvet=0.027 limit_frac=0.033358 (3.336%)
+ tE=2.0 u0=0.3 a=0.5: eff_screen=0.160 eff_vet234=0.040 eff_precvet=0.040 limit_frac=0.027876 (2.788%)
+ tE=2.0 u0=0.7 a=0.2: eff_screen=0.160 eff_vet234=0.027 eff_precvet=0.027 limit_frac=0.041522 (4.152%)
+ tE=2.0 u0=0.7 a=0.5: eff_screen=0.227 eff_vet234=0.033 eff_precvet=0.027 limit_frac=0.033358 (3.336%)
+ tE=4.0 u0=0.3 a=0.2: eff_screen=0.140 eff_vet234=0.040 eff_precvet=0.033 limit_frac=0.027876 (2.788%)
+ tE=4.0 u0=0.3 a=0.5: eff_screen=0.247 eff_vet234=0.033 eff_precvet=0.020 limit_frac=0.033358 (3.336%)
+ tE=4.0 u0=0.7 a=0.2: eff_screen=0.300 eff_vet234=0.100 eff_precvet=0.067 limit_frac=0.011245 (1.125%)
+ tE=4.0 u0=0.7 a=0.5: eff_screen=0.287 eff_vet234=0.120 eff_precvet=0.093 limit_frac=0.009380 (0.938%)
+ tE=9.0 u0=0.3 a=0.2: eff_screen=0.327 eff_vet234=0.140 eff_precvet=0.120 limit_frac=0.008045 (0.805%)
+ tE=9.0 u0=0.3 a=0.5: eff_screen=0.440 eff_vet234=0.180 eff_precvet=0.160 limit_frac=0.006263 (0.626%)
+ tE=9.0 u0=0.7 a=0.2: eff_screen=0.487 eff_vet234=0.253 eff_precvet=0.147 limit_frac=0.004454 (0.445%)
+ tE=9.0 u0=0.7 a=0.5: eff_screen=0.533 eff_vet234=0.193 eff_precvet=0.127 limit_frac=0.005832 (0.583%)
+
+event figure: 2 curves (passer)
+
+### vet.csv
+rid,ra,dec,tE,u0,t0,a,snr_best,classA,classB,symmetry,achrom,loo_snr,p_scramble50,scramble50_maxsnr,nscr_ge,pixel_pass,pixel_frac,pixel_expected,cent_off_arcsec,pixel_note,latent_note,latent_fail_points,claim_ready,fail_reasons
+61772,264.1427306127605,73.26974098720551,0.7,0.2,61327.10278758123,0.4238057948318916,86.54960670371088,0,1,0,0,65.68701726744402,0.7647058823529411,204.42971175859526,38,0,0.5476414221525998,0.2686047457218404,151.52669475842848,"pixel frac=0.548 expected a*hmed=0.269 within50=False cent_off_arcsec=151.527 peak_aper=[254306.89415654587, 446403.1453778517] base_aper=[227877.93663801235, 224882.00471829134]",latent_fail_points=0 max_frac=0.010353351779093576,0,0,symmetry_fail;achrom_fail;scramble50_fail;pixel_fail_or_notchecked;known_bad_documented
+202038,263.1267559249622,73.36422742295895,1.5,0.9,61379.952787581016,0.1562625268702561,10.015130066900229,1,0,0,0,5.866298910543057,0.17647058823529413,17.300442237096455,8,0,-0.9126245437840808,0.10063098883511738,181.34641345367376,"pixel frac=-0.913 expected a*hmed=0.101 within50=False cent_off_arcsec=181.346 peak_aper=[40960.193223718066, 15999.96760068018] base_aper=[322318.36697760056, 329582.78800624586]",latent_fail_points=0 max_frac=nan,0,0,symmetry_fail;achrom_fail;scramble50_fail;pixel_fail_or_notchecked
+
+### vet_pixel.csv
+rid,phase,exp,date,filt,det,mjd,h,x_psf,y_psf,cat_fluxc,y,aper_nJy,cx,cy
+61772,peak,r0108408001001001001_0012,2026-10-14,f087,12,61327.23837526042,0.661462822753702,3561.15087890625,3354.81201171875,288392.125,2.272909047222599,254306.89415654587,3561.1529306354028,3354.871740808718
+61772,peak,r0108408001001002001_0005,2026-10-14,f184,2,61327.25714149306,0.6061212876919143,969.62939453125,809.4490966796875,491948.96875,0.021502310525699286,446403.1453778517,969.6763916084994,809.5409556360378
+61772,base,r0108414001001001001_0001,2026-12-06,f087,4,61380.83332145833,1.413000580186425e-08,1325.083984375,3161.78173828125,10506.920839701976,-0.8807588928625834,227877.93663801235,1323.102552545682,3162.1827261796725
+61772,base,r0108414001001001002_0001,2026-12-06,f087,4,61380.8372083912,1.412591916155408e-08,649.2557983398438,2015.7681884765625,3536.8570620671703,-0.9598608613977487,224882.00471829134,646.4946749007769,2017.2594976728983
+202038,peak,r0108414003001001003_0001,2026-12-07,f158,3,61381.017474050925,0.6000247575813288,2791.819091796875,816.3522338867188,406610.78312931745,0.1331316981718389,40960.193223718066,2790.3791898896206,815.2957845819911
+202038,peak,r0108414001001001003_0001,2026-12-06,f087,3,61380.84109533565,0.6879486401440356,2791.671142578125,816.4464111328125,222846.50638083194,0.1273878266839521,15999.96760068018,2790.3872572360137,815.6988199954072
+202038,base,r0108410002001001006_0004,2026-11-06,f158,1,61350.307186510414,3.050486880180093e-05,2728.082763671875,3227.786376953125,350705.3125,-0.022664123040180506,322318.36697760056,2728.047559463068,3227.9107182615544
+202038,base,r0108410002001001005_0002,2026-11-06,f158,6,61350.28308065972,3.0406555591993812e-05,153.05307006835938,296.18963623046875,352269.90625,-0.018303956398159404,329582.78800624586,153.0752892241408,296.09784659471404
+
+### vet_pixel_centroid.csv
+rid,phase,exp,date,filt,det,mjd,h,x_psf,y_psf,cat_fluxc,y,aper_nJy,cx,cy,cent_off_px,cent_off_arcsec
+61772,peak,r0108408001001001001_0012,2026-10-14,f087,12,61327.23837526042,0.661462822753702,3561.15087890625,3354.81201171875,288392.125,2.272909047222599,254306.89415654587,3561.1529306354028,3354.871740808718,0.059764318626953236,0.006574075048964856
+61772,peak,r0108408001001002001_0005,2026-10-14,f184,2,61327.25714149306,0.6061212876919143,969.62939453125,809.4490966796875,491948.96875,0.0215023105256992,446403.1453778517,969.6763916084994,809.5409556360378,0.10318329870552043,0.011350162857607248
+61772,base,r0108414001001001001_0001,2026-12-06,f087,4,61380.83332145833,1.4130005801864252e-08,1325.083984375,3161.78173828125,10506.920839701976,-0.8807588928625834,227877.93663801235,1323.102552545682,3162.1827261796725,2.0215992156991374,0.2223759137269051
+61772,base,r0108414001001001002_0001,2026-12-06,f087,4,61380.8372083912,1.412591916155408e-08,649.2557983398438,2015.7681884765625,3536.8570620671703,-0.9598608613977488,224882.0047182913,646.4946749007769,2017.2594976728983,3.1381213750969184,0.34519335126066103
+202038,peak,r0108414003001001003_0001,2026-12-07,f158,3,61381.017474050925,0.6000247575813288,2791.819091796875,816.3522338867188,406610.7831293175,0.1331316981718389,40960.19322371807,2790.3791898896206,815.2957845819911,1.785889872297328,0.19644788595270607
+202038,peak,r0108414001001001003_0001,2026-12-06,f087,3,61380.84109533565,0.6879486401440356,2791.671142578125,816.4464111328125,222846.50638083197,0.1273878266839521,15999.96760068018,2790.3872572360137,815.6988199954072,1.4856830349758492,0.16342513384734342
+202038,base,r0108410002001001006_0004,2026-11-06,f158,1,61350.307186510414,3.050486880180093e-05,2728.082763671875,3227.786376953125,350705.3125,-0.0226641230401805,322318.36697760056,2728.047559463068,3227.9107182615544,0.12922885629635336,0.01421517419259887
+202038,base,r0108410002001001005_0002,2026-11-06,f158,6,61350.28308065972,3.040655559199381e-05,153.05307006835938,296.18963623046875,352269.90625,-0.0183039563981594,329582.78800624586,153.0752892241408,296.09784659471404,0.09444060628575349,0.010388466691432884
+
+### vet_latent.csv
+prev_exp,prev_filt,back,brightest_flux_6px,brightest_ab_6px,brightest_x,brightest_y,status,rid,exp,date,filt,mjd,h,y,dev_nJy,latent_est_nJy,latent_frac_of_dev
+r0108408001001001001_0011,f087,1,78573.6796875,19.16180726978648,3561.542724609375,3354.1181640625,ok,61772,r0108408001001001001_0012,2026-10-14,f087,61327.23837526042,0.661462822753702,2.272909047222599,200277.203125,9.4288415625,4.7078955644368224e-05
+r0108408001001001001_0010,f087,2,274050.21875,17.805424617332122,3561.11083984375,3354.244384765625,ok,61772,r0108408001001001001_0012,2026-10-14,f087,61327.23837526042,0.661462822753702,2.272909047222599,200277.203125,6.2483449875,3.1198483352097694e-05
+r0108408001001001001_0005,f087,1,269904.625,17.821974183618252,969.4715576171875,809.5739135742188,ok,61772,r0108408001001001001_0006,2026-10-14,f087,61327.21634905093,0.7311084593249836,2.140047044387168,188570.078125,32.388555000000004,0.00017175871867927087
+r0108408001001001001_0004,f087,2,7437.6416015625,21.72141188216964,968.6569213867188,806.8820190429688,ok,61772,r0108408001001001001_0006,2026-10-14,f087,61327.21634905093,0.7311084593249836,2.140047044387168,188570.078125,0.169578228515625,8.992849247440752e-07
+r0108408001001001001_0008,f087,1,271105.21875,17.817155305527642,950.1046142578125,3350.093505859375,ok,61772,r0108408001001001001_0009,2026-10-14,f087,61327.22736215278,0.6957523266639108,2.1359678544798117,188210.640625,32.53262625,0.0001728522156981527
+r0108408001001001001_0007,f087,2,3270.326904296875,22.613522081930203,948.54150390625,3346.694580078125,ok,61772,r0108408001001001001_0009,2026-10-14,f087,61327.22736215278,0.6957523266639108,2.1359678544798117,188210.640625,0.07456345341796876,3.961702333638649e-07
+r0108408001001001001_0009,f087,1,,,,,ok,61772,r0108408001001001001_0010,2026-10-14,f087,61327.23120483797,0.6836526444809332,2.1101453978336173,185935.296875,,
+r0108408001001001001_0008,f087,2,,,,,ok,61772,r0108408001001001001_0010,2026-10-14,f087,61327.23120483797,0.6836526444809332,2.1101453978336173,185935.296875,,
+r0108408001001001001_0007,f087,1,3270.326904296875,22.613522081930203,948.54150390625,3346.694580078125,ok,61772,r0108408001001001001_0008,2026-10-14,f087,61327.22377694445,0.7071595266332927,2.0767231358905405,182990.296875,0.392439228515625,2.1445903701861242e-06
+r0108408001001001001_0006,f087,2,,,,,ok,61772,r0108408001001001001_0008,2026-10-14,f087,61327.22377694445,0.7071595266332927,2.0767231358905405,182990.296875,,
+r0108408001001001001_0004,f087,1,7437.6416015625,21.72141188216964,968.6569213867188,806.8820190429688,ok,61772,r0108408001001001001_0005,2026-10-14,f087,61327.21276384259,0.742793620082789,2.063097818810839,181789.703125,0.8925169921875,4.909612463439683e-06
+r0108408001001001001_0003,f087,2,,,,,ok,61772,r0108408001001001001_0005,2026-10-14,f087,61327.21276384259,0.742793620082789,2.063097818810839,181789.703125,,
+r0108408001001002001_0004,f184,1,484080.15625,17.187706799738205,969.2372436523438,808.8157348632812,ok,61772,r0108408001001002001_0005,2026-10-14,f184,61327.25714149306,0.6061212876919143,0.021502310525699286,10355.375,58.08961875,0.005609610347283416
+r0108408001001002001_0003,f184,2,,,,,ok,61772,r0108408001001002001_0005,2026-10-14,f184,61327.25714149306,0.6061212876919143,0.021502310525699286,10355.375,,
+r0108408001001002001_0002,f184,1,487227.65625,17.180670170109373,3554.601318359375,815.105224609375,ok,61772,r0108408001001002001_0003,2026-10-14,f184,61327.249713599536,0.6275248802697084,0.011726043646111073,5647.1875,58.467318750000004,0.010353351779093576
+r0108408001001002001_0001,f184,2,485345.46875,17.18487255163028,3554.1865234375,814.4765014648438,ok,61772,r0108408001001002001_0003,2026-10-14,f184,61327.249713599536,0.6275248802697084,0.011726043646111073,5647.1875,11.065876687500001,0.0019595376791544466
+r0108414003001001002_0002,f158,1,,,,,ok,202038,r0108414003001001003_0001,2026-12-07,f158,61381.017474050925,0.6000247575813288,0.1331316981718389,47772.72062931745,,
+r0108414003001001002_0001,f158,2,,,,,ok,202038,r0108414003001001003_0001,2026-12-07,f158,61381.017474050925,0.6000247575813288,0.1331316981718389,47772.72062931745,,
+r0108414001001001002_0001,f087,1,,,,,ok,202038,r0108414001001001003_0001,2026-12-06,f087,61380.84109533565,0.6879486401440356,0.1273878266839521,25180.27200583194,,
+r0108414001001001001_0001,f087,2,,,,,ok,202038,r0108414001001001003_0001,2026-12-06,f087,61380.84109533565,0.6879486401440356,0.1273878266839521,25180.27200583194,,
+r0108414001001001001_0001,f087,1,,,,,ok,202038,r0108414001001001002_0001,2026-12-06,f087,61380.8372083912,0.6899259159312061,0.022025077830287065,4353.614196529146,,
+r0108413003001016001_0001,f158,2,,,,,ok,202038,r0108414001001001002_0001,2026-12-06,f087,61380.8372083912,0.6899259159312061,0.022025077830287065,4353.614196529146,,
+
+### vet_perdate.csv
+rid,date,n50,n_tot,median_y50,filts50
+61772,2026-10-01,0,11,,
+61772,2026-10-03,0,21,,
+61772,2026-10-05,0,8,,
+61772,2026-10-07,0,26,,
+61772,2026-10-10,0,14,,
+61772,2026-10-14,22,31,0.006476869274177233,f087;f158;f184
+61772,2026-10-29,0,17,,
+61772,2026-11-06,0,25,,
+61772,2026-11-07,0,4,,
+61772,2026-12-01,0,25,,
+61772,2026-12-06,0,3,,
+61772,2026-12-07,0,2,,
+202038,2026-10-01,0,11,,
+202038,2026-10-03,0,5,,
+202038,2026-10-05,0,4,,
+202038,2026-10-07,0,6,,
+202038,2026-10-14,0,8,,
+202038,2026-10-29,0,4,,
+202038,2026-11-06,0,7,,
+202038,2026-12-01,0,2,,
+202038,2026-12-06,2,2,0.07470645225711958,f087
+202038,2026-12-07,1,1,0.1331316981718389,f158
+
+### injection_recovery.csv
+tE_inj,u0_inj,a_inj,n,npass,nA,nB,nvet,nprecvet,nprec_vet,eff_pass,eff_vet234,eff_prec_vet
+1.0,0.3,0.2,150,8,0,8,2,24,2,0.05333333333333334,0.013333333333333334,0.013333333333333334
+1.0,0.3,0.5,150,8,0,8,0,17,0,0.05333333333333334,0.0,0.0
+1.0,0.7,0.2,150,10,0,10,0,31,0,0.06666666666666667,0.0,0.0
+1.0,0.7,0.5,150,16,0,16,1,27,0,0.10666666666666667,0.006666666666666667,0.0
+2.0,0.3,0.2,150,14,2,12,5,16,4,0.09333333333333334,0.03333333333333333,0.02666666666666667
+2.0,0.3,0.5,150,24,2,22,6,31,6,0.16,0.04,0.04
+2.0,0.7,0.2,150,24,1,23,4,28,4,0.16,0.02666666666666667,0.02666666666666667
+2.0,0.7,0.5,150,34,1,33,5,46,4,0.22666666666666666,0.03333333333333333,0.02666666666666667
+4.0,0.3,0.2,150,21,1,20,6,39,5,0.14,0.04,0.03333333333333333
+4.0,0.3,0.5,150,37,0,37,5,55,3,0.24666666666666667,0.03333333333333333,0.02
+4.0,0.7,0.2,150,45,10,35,15,44,10,0.3,0.1,0.06666666666666667
+4.0,0.7,0.5,150,43,13,30,18,76,14,0.2866666666666667,0.12,0.09333333333333334
+9.0,0.3,0.2,150,49,17,32,21,97,18,0.32666666666666666,0.14,0.12
+9.0,0.3,0.5,150,66,26,40,27,127,24,0.44,0.18,0.16
+9.0,0.7,0.2,150,73,40,33,38,91,22,0.4866666666666667,0.25333333333333335,0.14666666666666667
+9.0,0.7,0.5,150,80,35,45,29,117,19,0.5333333333333333,0.19333333333333333,0.12666666666666668
+
+### catalogue_checks.log
+catalogue checks run 2026-12-12T20:16:42.089984+00:00 muse_microlens RULES sec.7
+screen passers: 2
+on-disk ./work/bulge/ext/vsx_f0.tsv: no RA/Dec cols rows=0
+on-disk ./work/bulge/ext/vsx_f1.tsv: no RA/Dec cols rows=0
+on-disk ./work/bulge/ext/vsx_f2.tsv: no RA/Dec cols rows=0
+on-disk ./work/bulge/ext/vsx_f3.tsv: no RA/Dec cols rows=0
+on-disk ./work/bulge/ext/vsx_f4.tsv: no RA/Dec cols rows=0
+on-disk ./work/bulge/ext/vsx_f5.tsv: no RA/Dec cols rows=0
+on-disk ./work/lmcvar/ext/vsx.tsv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/atnf_m13.html: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/clement_C1639p365.txt: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/deras2019_arxiv_positions.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/deras2019_arxiv_tables.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_dr3_field.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_agn.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_cepheid.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_class.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_classifier_result.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_compact_companion.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_eclipsing_binary.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_long_period_variable.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_ms_oscillator.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_planetary_transit.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_rotation_modulation.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_rrlyrae.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_short_timescale.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/gaia_vari_summary.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/known_all.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/known_clement.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/known_gaia.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/known_psr.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/known_simbad.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/known_vsx.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/query_log.txt: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/query_log_retry.txt: no RA/Dec cols rows=21
+on-disk ./work/m13/ext/simbad_field_0p75deg.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_4xmm_dr13.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_asassn_var.csv: UNREADABLE EmptyDataError: No columns to parse from file
+on-disk ./work/m13/ext/viz_atlas_heinze2018.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_catalina_drake2014.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_csc2.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_gaia_varisum.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_gaia_vclassre.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_gcvs.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_kopacki2003.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_ps1_rrl_sesar2017.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_vsx.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/viz_ztf_chen2020.csv: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/vsx_api_control.txt: no RA/Dec cols rows=0
+on-disk ./work/m13/ext/vsx_vizier.tsv: no RA/Dec cols rows=0
+on-disk ./work/highz/known/known_outside.csv: no RA/Dec cols rows=0
+on-disk ./work/highz/known/known_positions.csv: no RA/Dec cols rows=0
+on-disk ./work/highz/known/known_recovery.csv: no RA/Dec cols rows=0
+on-disk ./work/highz/known/ned_log.txt: no RA/Dec cols rows=0
+on-disk ./work/highz/known/ned_z6.csv: no RA/Dec cols rows=0
+on-disk ./work/highz/known/simbad_log.txt: no RA/Dec cols rows=0
+on-disk ./work/highz/known/simbad_z6.csv: no RA/Dec cols rows=0
+on-disk ./work/highz/known/vizier_J_MNRAS_440_2810.tsv: no RA/Dec cols rows=0
+SIMBAD TAP control Sirius HTTP=400 bytes=825 head='<?xml version="1.0" encoding="utf-8"?>\n<VOTABLE version="1.3" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net'
+SIMBAD control_ok=False
+lookups for passers
+Skydex rid 61772 ra=264.14273 dec=73.26974 rc=0: skydex commit: 1c822697b48f63bc536472e5e9cbb53243e26d50 2026-12-12T19:47:59Z
+1 query position(s), radius 10.0 arcsec: 3 match(es) in 3 Skydex finding(s)
+query  sep_arcsec                                          finding_id origin label                            kind                               discoverer       date reported_to                                                                                source_file
+query        0.02                       roman-pfac-t-dwarf-candidates  table    14          brown-dwarf-candidates @lbillings-pixel with Claude (Anthropic) 2026-12-11     not yet                findings/code/roman-pfac-t-dwarf-candidates/spec_s10_fm_p1084w04_widths.csv
+query        5.20 roman-commissioning-dust-lane-edge-on-search-limits  table    79 dust-lane-edge-on-search-limits               @pmcao, Anna Cao, Alex Cao 2026-12-12         NaN               findings/code/roman-commissioning-dust-lane-edge-on-search-limits/tables.txt
+query        8.41  roman-commissionin
+SIMBAD rid 61772 NOT CHECKED control failed
+Skydex rid 202038 ra=263.12676 dec=73.36423 rc=0: skydex commit: 1c822697b48f63bc536472e5e9cbb53243e26d50 2026-12-12T19:47:59Z
+1 query position(s), radius 10.0 arcsec: 0 match(es) in 0 Skydex finding(s)
+
+SIMBAD rid 202038 NOT CHECKED control failed
+VSX per-object: on-disk coverage above; if 0 in PFAC box then NOT CHECKED for PFAC (recorded, nothing sent)
+SIMBAD per-object: only if control_ok and passers; else NOT CHECKED as above
+TNS mirror control rc=0: # TNS mirror (Fink): 82360 objects from tns_2024.csv,tns_2025.csv,tns_2026.csv; latest discovery 2026-12-10 13:35:18.004; files written 2026-12-12T03:49Z
+263.039810 73.055400: 1 within 10 arcsec; nearest AT 2026amvp at 0.0 arcsec
+   fullname internalname type           discoverydate         ra  declination  sep_arcsec
+AT 2026amvp   PFAC-SN-R1  NaN 2026-12-01 03:32:15.000 263.039825    73.055394        0.03
+
+TNS mirror rid 61772 rc=0: # TNS mirror (Fink): 82360 objects from tns_2024.csv,tns_2025.csv,tns_2026.csv; latest discovery 2026-12-10 13:35:18.004; files written 2026-12-12T03:49Z
+264.142731 73.269741: 0 within 10 arcsec; nearest AT 2026amwd at 87.0 arcsec
+
+TNS mirror rid 202038 rc=0: # TNS mirror (Fink): 82360 objects from tns_2024.csv,tns_2025.csv,tns_2026.csv; latest discovery 2026-12-10 13:35:18.004; files written 2026-12-12T03:49Z
+263.126756 73.364227: 0 within 10 arcsec; nearest AT 2026amwe at 598.5 arcsec
+
+CORRECTED VSX on-disk PFAC-box count (comment-aware reparse; supersedes rows=0 above)
+./work/bulge/ext/vsx_f0.tsv: UNREADABLE TypeError: '>=' not supported between instances of 'str' and 'float'
+./work/bulge/ext/vsx_f1.tsv: UNREADABLE TypeError: '>=' not supported between instances of 'str' and 'float'
+./work/bulge/ext/vsx_f2.tsv: UNREADABLE TypeError: '>=' not supported between instances of 'str' and 'float'
+./work/bulge/ext/vsx_f3.tsv: UNREADABLE TypeError: '>=' not supported between instances of 'str' and 'float'
+./work/bulge/ext/vsx_f4.tsv: UNREADABLE TypeError: '>=' not supported between instances of 'str' and 'float'
+./work/bulge/ext/vsx_f5.tsv: UNREADABLE TypeError: '>=' not supported between instances of 'str' and 'float'
+./work/lmcvar/ext/vsx.tsv: UNREADABLE TypeError: '>=' not supported between instances of 'str' and 'float'
+TOTAL bulge+LMC VSX on-disk rows=0 in PFAC box (263.0-265.6,72.8-73.6)=0
+VSX per-object for PFAC passers: NOT CHECKED (on-disk tables do not cover PFAC; no rows in box)
+CORRECTED VSX on-disk PFAC-box count (comment-aware reparse; supersedes rows=0 above)
+./work/bulge/ext/vsx_f0.tsv: rows=3613 cols_ra=RAJ2000 cols_dec=DEJ2000 in_PFAC_box=0
+./work/bulge/ext/vsx_f1.tsv: rows=62239 cols_ra=RAJ2000 cols_dec=DEJ2000 in_PFAC_box=0
+./work/bulge/ext/vsx_f2.tsv: rows=72691 cols_ra=RAJ2000 cols_dec=DEJ2000 in_PFAC_box=0
+./work/bulge/ext/vsx_f3.tsv: rows=78197 cols_ra=RAJ2000 cols_dec=DEJ2000 in_PFAC_box=0
+./work/bulge/ext/vsx_f4.tsv: rows=74322 cols_ra=RAJ2000 cols_dec=DEJ2000 in_PFAC_box=0
+./work/bulge/ext/vsx_f5.tsv: rows=70645 cols_ra=RAJ2000 cols_dec=DEJ2000 in_PFAC_box=0
+./work/lmcvar/ext/vsx.tsv: rows=6863 cols_ra=RAJ2000 cols_dec=DEJ2000 in_PFAC_box=0
+TOTAL bulge+LMC VSX on-disk rows=368570 in PFAC box (263.0-265.6,72.8-73.6)=0
+VSX per-object for PFAC passers: NOT CHECKED (on-disk tables do not cover PFAC; no rows in box)
+
+### log_02_vet.txt
+screen passers real: 2
+scramble: pass=0 maxsnr_all=100.92 maxsnr_best=100.92
+inverted: pass=7 maxsnr_all=86.39 maxsnr_best=86.39
+diagnostics snr>=8&a>=0.15 at screen-best: 52 pass=2
+diag top: rid61772 snr86.5 a0.42 tE0.7 n50=22 clsA0B1; rid99675 snr52.2 a0.19 tE6.0 n50=51 clsA0B0; rid819559 snr36.5 a0.27 tE3.0 n50=0 clsA0B0; rid18560 snr22.3 a13.26 tE0.7 n50=0 clsA0B0; rid140633 snr22.0 a0.26 tE24.0 n50=0 clsA0B0; rid62029 snr20.0 a0.15 tE24.0 n50=0 clsA0B0; rid29749 snr19.1 a0.21 tE24.0 n50=0 clsA0B0; rid176868 snr18.6 a0.18 tE24.0 n50=0 clsA0B0; rid7417 snr18.0 a0.21 tE24.0 n50=0 clsA0B0; rid134116 snr16.6 a0.15 tE24.0 n50=0 clsA0B0; rid145844 snr16.3 a0.26 tE0.7 n50=0 clsA0B0; rid126949 snr14.3 a0.15 tE24.0 n50=0 clsA0B0; rid924680 snr13.7 a0.29 tE12.0 n50=0 clsA0B0; rid12694 snr12.7 a0.20 tE12.0 n50=0 clsA0B0; rid72628 snr12.2 a5489.30 tE0.7 n50=0 clsA0B0; rid192997 snr12.2 a0.19 tE1.5 n50=0 clsA0B0; rid171031 snr12.2 a0.17 tE0.7 n50=0 clsA0B0; rid72551 snr12.1 a0.21 tE12.0 n50=0 clsA0B0; rid890027 snr12.0 a0.22 tE12.0 n50=0 clsA0B0; rid132723 snr11.3 a31.03 tE0.7 n50=0 clsA0B0
+rid 61772 tE=0.7 u0=0.2 t0=61327.10 a=0.424 SNR=86.55 classA=0B=1 sym=0 achr=0 loo=65.69 scramble50max=204.43 nge=38 p=0.7647
+  pixel rid 61772: pixel frac=0.548 expected a*hmed=0.269 within50=False cent_off_arcsec=151.527 peak_aper=[254306.89415654587, 446403.1453778517] base_aper=[227877.93663801235, 224882.00471829134] pass=0
+  latent rid 61772: latent_fail_points=0 max_frac=0.010353351779093576
+rid 202038 tE=1.5 u0=0.9 t0=61379.95 a=0.156 SNR=10.02 classA=1B=0 sym=0 achr=0 loo=5.87 scramble50max=17.30 nge=8 p=0.1765
+  pixel rid 202038: pixel frac=-0.913 expected a*hmed=0.101 within50=False cent_off_arcsec=181.346 peak_aper=[40960.193223718066, 15999.96760068018] base_aper=[322318.36697760056, 329582.78800624586] pass=0
+  latent rid 202038: latent_fail_points=0 max_frac=nan
+DONE vet passers=2 claim_ready=0
