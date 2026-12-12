@@ -776,6 +776,10 @@
       "at": "2026-12-11T03:55:16Z",
       "sha": "161add1"
     },
+    "gaia-dr4-5873531711922525568-dwarf-nova-hendrik": {
+      "at": "2026-12-12T20:22:20Z",
+      "sha": "c88e798"
+    },
     "gaia-dr4-6211778390953898752": {
       "at": "2026-12-11T03:54:28Z",
       "sha": "224741b"
@@ -2503,6 +2507,10 @@
     "white-dwarf-pairs-gw-decay-factor-21-correction": {
       "at": "2026-12-11T20:45:25Z",
       "sha": "509a6ec"
+    },
+    "wise-j195159-ir-excess-fade-hendrik": {
+      "at": "2026-12-12T20:22:31Z",
+      "sha": "be1419f"
     },
     "wise-warm-dust-sun-like-stars": {
       "at": "2026-12-11T00:28:28Z",
